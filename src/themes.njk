@@ -1,0 +1,26 @@
+---
+title: Themes
+titleClass: h2 mb-2
+layout: layouts/default.njk
+permalink: /themes/
+---
+
+<p class="text-muted mb-5">Twelve curated gateways into Keith Dunstan's writing — organised by subject, place and period rather than by publication or date.</p>
+
+<div class="row g-4">
+{%- for theme in collections.theme | sort(false, false, "data.title") %}
+  <div class="col-md-6">
+    <div class="card h-100 border-0 bg-light">
+      <div class="card-body">
+        <h2 class="card-title h5 mb-2">
+          <a href="{{ theme.url | url }}" class="text-decoration-none">{{ theme.data.title }}</a>
+        </h2>
+        <p class="card-text text-muted small mb-0">{{ theme.data.intro_short }}</p>
+      </div>
+      <div class="card-footer bg-transparent border-0">
+        <a href="{{ theme.url | url }}" class="btn btn-sm btn-outline-secondary">Explore theme &rarr;</a>
+      </div>
+    </div>
+  </div>
+{%- endfor %}
+</div>

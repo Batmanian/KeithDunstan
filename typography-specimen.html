@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typography Specimen — Keith Dunstan Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Libre+Franklin:ital,wght@0,300;0,400;0,500;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,400&family=Source+Sans+3:ital,wght@0,300;0,400;0,500;1,400&family=Spectral:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,400&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&family=Lora:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+
+    /* ─── Specimen chrome ─────────────────────────────────────────────── */
+
+    body {
+      background: #e8e3dc;
+      color: #1e1c1a;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, sans-serif;
+    }
+
+    .specimen-nav {
+      position: sticky;
+      top: 0;
+      z-index: 200;
+      background: #1e1c1a;
+      color: #faf8f5;
+      padding: 0 1.5rem;
+      height: 2.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      flex-wrap: wrap;
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+    }
+
+    .specimen-nav .nav-title {
+      font-weight: 600;
+      opacity: 1;
+      margin-right: 1rem;
+      text-transform: uppercase;
+    }
+
+    .specimen-nav a {
+      color: #faf8f5;
+      text-decoration: none;
+      opacity: 0.55;
+      padding: 0 0.65rem;
+      line-height: 2.5rem;
+      white-space: nowrap;
+      transition: opacity 0.1s;
+    }
+
+    .specimen-nav a:hover { opacity: 1; background: rgba(255,255,255,0.08); }
+
+    /* ─── Per-option sections ─────────────────────────────────────────── */
+
+    .option {
+      border-bottom: 4px solid #d0cac2;
+    }
+
+    .option-label {
+      background: #d8d2c8;
+      padding: 0.6rem 1.5rem;
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      color: #6b6764;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-family: system-ui, sans-serif;
+    }
+
+    .option-label strong {
+      font-size: 0.95rem;
+      letter-spacing: 0;
+      text-transform: none;
+      color: #1e1c1a;
+    }
+
+    .option-label .tag-row {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .option-label .pill {
+      background: #1e1c1a;
+      color: #faf8f5;
+      border-radius: 2px;
+      padding: 0.1rem 0.5rem;
+      font-size: 0.65rem;
+      letter-spacing: 0.06em;
+    }
+
+    .option-label .pill.sans {
+      background: #5a5652;
+    }
+
+    /* ─── Article layout ──────────────────────────────────────────────── */
+
+    .article-layout {
+      background: #faf8f5;
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 62fr) minmax(0, 38fr);
+      gap: 0;
+    }
+
+    .article-col {
+      padding: 3rem 2.5rem 3rem 3rem;
+      border-right: 1px solid #dedad4;
+    }
+
+    .sidebar-col {
+      padding: 3rem 2rem 3rem 2rem;
+      background: #f4f2ef;
+    }
+
+    /* ─── Article elements ────────────────────────────────────────────── */
+
+    .pub-line {
+      font-size: 0.8rem;
+      letter-spacing: 0.03em;
+      margin: 0 0 0.75rem;
+      color: #7a7673;
+    }
+
+    .article-headline {
+      font-optical-sizing: auto;
+      font-size: clamp(2rem, 4vw, 3.75rem);
+      font-weight: 600;
+      line-height: 1.1;
+      margin: 0 0 1rem;
+      color: #1e1c1a;
+      letter-spacing: -0.01em;
+    }
+
+    .article-dateline {
+      font-size: 0.875rem;
+      color: #7a7673;
+      margin: 0 0 1.5rem;
+    }
+
+    .article-summary {
+      font-size: 1.0625rem;
+      line-height: 1.55;
+      color: #3e3c3a;
+      border-left: 3px solid #2a7a4b;
+      padding-left: 1rem;
+      margin: 0 0 2rem;
+    }
+
+    .article-body-text {
+      font-optical-sizing: auto;
+      font-size: 1.1875rem; /* 19px */
+      line-height: 1.65;
+      color: #1e1c1a;
+      letter-spacing: 0;
+    }
+
+    .article-body-text p { margin: 0 0 1.2em; }
+
+    .article-body-text em { font-style: italic; }
+
+    .article-body-text strong { font-weight: 600; }
+
+    /* ─── About this item DL (sans-serif always) ──────────────────────── */
+
+    .about-block {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #dedad4;
+    }
+
+    .about-block h2 {
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin: 0 0 1rem;
+      letter-spacing: 0.01em;
+    }
+
+    .about-dl {
+      display: grid;
+      grid-template-columns: 7rem 1fr;
+      gap: 0.35rem 0.75rem;
+      font-size: 0.8rem;
+      color: #3e3c3a;
+    }
+
+    .about-dl dt { color: #7a7673; }
+    .about-dl dd { margin: 0; }
+
+    /* ─── Sidebar elements ────────────────────────────────────────────── */
+
+    .sb-section-label {
+      font-size: 0.62rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #9b9896;
+      margin: 1.5rem 0 0.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid #dedad4;
+    }
+
+    .sb-section-label:first-child { margin-top: 0; border-top: none; padding-top: 0; }
+
+    .sb-entity-type {
+      font-size: 0.6rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #b0aeab;
+      margin: 0.75rem 0 0.2rem;
+    }
+
+    .sb-tag-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 0.5rem;
+    }
+
+    .sb-tag-list li {
+      font-size: 0.8rem;
+      padding: 0.2rem 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .sb-tag-list a { color: #3e3c3a; text-decoration: none; }
+    .sb-tag-list a:hover { color: #2a7a4b; }
+
+    .sb-theme-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .sb-theme-list li { font-size: 0.85rem; padding: 0.25rem 0; }
+    .sb-theme-list a { color: #3e3c3a; text-decoration: none; }
+    .sb-theme-list a:hover { color: #2a7a4b; }
+
+    /* ─── Font assignments per option ────────────────────────────────── */
+
+    /* Option 1: Newsreader + Libre Franklin */
+    #opt1 .article-headline,
+    #opt1 .article-body-text {
+      font-family: 'Newsreader', Georgia, serif;
+    }
+    #opt1 .pub-line,
+    #opt1 .article-dateline,
+    #opt1 .article-summary,
+    #opt1 .about-block,
+    #opt1 .sidebar-col {
+      font-family: 'Libre Franklin', system-ui, sans-serif;
+    }
+
+    /* Option 2: Source Serif 4 + Source Sans 3 */
+    #opt2 .article-headline,
+    #opt2 .article-body-text {
+      font-family: 'Source Serif 4', Georgia, serif;
+    }
+    #opt2 .pub-line,
+    #opt2 .article-dateline,
+    #opt2 .article-summary,
+    #opt2 .about-block,
+    #opt2 .sidebar-col {
+      font-family: 'Source Sans 3', system-ui, sans-serif;
+    }
+
+    /* Option 3: Spectral + IBM Plex Sans */
+    #opt3 .article-headline,
+    #opt3 .article-body-text {
+      font-family: 'Spectral', Georgia, serif;
+    }
+    #opt3 .pub-line,
+    #opt3 .article-dateline,
+    #opt3 .article-summary,
+    #opt3 .about-block,
+    #opt3 .sidebar-col {
+      font-family: 'IBM Plex Sans', system-ui, sans-serif;
+    }
+
+    /* Option 4: Crimson Pro + DM Sans */
+    #opt4 .article-headline,
+    #opt4 .article-body-text {
+      font-family: 'Crimson Pro', Georgia, serif;
+    }
+    #opt4 .article-headline {
+      font-size: clamp(2.25rem, 4.5vw, 4.25rem); /* Crimson runs narrower */
+    }
+    #opt4 .pub-line,
+    #opt4 .article-dateline,
+    #opt4 .article-summary,
+    #opt4 .about-block,
+    #opt4 .sidebar-col {
+      font-family: 'DM Sans', system-ui, sans-serif;
+    }
+
+    /* Option 5: Lora + Inter (current) */
+    #opt5 .article-headline,
+    #opt5 .article-body-text {
+      font-family: 'Lora', Georgia, serif;
+    }
+    #opt5 .pub-line,
+    #opt5 .article-dateline,
+    #opt5 .article-summary,
+    #opt5 .about-block,
+    #opt5 .sidebar-col {
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+
+    /* ─── Responsive ──────────────────────────────────────────────────── */
+
+    @media (max-width: 720px) {
+      .article-layout {
+        grid-template-columns: 1fr;
+      }
+      .article-col {
+        border-right: none;
+        border-bottom: 1px solid #dedad4;
+        padding: 2rem 1.25rem;
+      }
+      .sidebar-col {
+        padding: 1.5rem 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="specimen-nav">
+  <span class="nav-title">Typography specimen</span>
+  <a href="#opt1">1&hairsp;· Newsreader + Libre Franklin</a>
+  <a href="#opt2">2&hairsp;· Source Serif 4 + Source Sans 3</a>
+  <a href="#opt3">3&hairsp;· Spectral + IBM Plex Sans</a>
+  <a href="#opt4">4&hairsp;· Crimson Pro + DM Sans</a>
+  <a href="#opt5">5&hairsp;· Lora + Inter (current)</a>
+</nav>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     OPTION 1 — Newsreader + Libre Franklin
+     Newsreader: editorial serif designed for news reading, optical sizing,
+     newspaper-quality stroke contrast at body sizes. By Production Type.
+     Libre Franklin: based on ATF Franklin Gothic — classic American newspaper sans.
+     ═══════════════════════════════════════════════════════════════════ -->
+
+<section class="option" id="opt1">
+  <div class="option-label">
+    <div>
+      <strong>Option 1 — Newsreader + Libre Franklin</strong>
+      &emsp;Newsreader: news editorial serif with optical sizing, high stroke contrast at body sizes &ensp;·&ensp; Libre Franklin: American newspaper gothic lineage
+    </div>
+    <div class="tag-row">
+      <span class="pill">Newsreader</span>
+      <span class="pill sans">Libre Franklin</span>
+      <span class="pill sans" style="background:#3a7a4b;">Google Fonts</span>
+    </div>
+  </div>
+  <div class="article-layout">
+    <div class="article-col">
+      <p class="pub-line">The Age &middot; <em>Batman's Melbourne</em></p>
+      <h1 class="article-headline">What Happened to the Old Collins Street?</h1>
+      <p class="article-dateline"><strong>14 March 1976</strong> &ensp; <span>7&thinsp;min read</span></p>
+      <p class="article-summary">An account of a city in rapid transformation — as milliners, haberdashers and tobacconists retreat from the golden mile, leaving glass towers and finance companies in their wake.</p>
+      <div class="article-body-text">
+        <p>Collins Street in the 1970s was becoming a different creature from the gracious boulevard that had distinguished Melbourne since the gold rush. The old family-owned businesses — the milliners, the haberdashers, the tobacconists with their amber jars in the window — were retreating before the advance of banks and finance companies, all plate glass and marble lobbies where once there had been polished timber and ornate plasterwork.</p>
+        <p>There was a time, not so long ago, when a gentleman could walk the length of Collins Street from Swanston to Spring without feeling that he had somehow strayed into a foreign city. The buildings spoke of permanence, of civic pride, of a colony that had made something remarkable of itself in a remarkably short space of time. Now the remarkable thing was how quickly the remarkable had been unmade.</p>
+        <p>The ironwork balconies had come down first. Then the awnings. Then, finally, the businesses themselves — <em>a process so gradual that it was almost possible not to notice it was happening at all</em>, until one day you looked up and found yourself somewhere entirely different from the place you thought you knew.</p>
+      </div>
+      <div class="about-block">
+        <h2>About this item</h2>
+        <dl class="about-dl">
+          <dt>Author</dt><dd>Keith Dunstan</dd>
+          <dt>First published</dt><dd><em>The Age</em>, 14 March 1976</dd>
+          <dt>Column</dt><dd>Batman's Melbourne</dd>
+          <dt>Transcription</dt><dd>Keith Dunstan Archive</dd>
+          <dt>Rights</dt><dd>Literary Estate of Keith Dunstan</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="sidebar-col">
+      <p class="sb-section-label">Subjects</p>
+      <p class="sb-entity-type">Places</p>
+      <ul class="sb-tag-list">
+        <li><a href="#">Collins Street</a></li>
+        <li><a href="#">Melbourne CBD</a></li>
+        <li><a href="#">Spring Street</a></li>
+      </ul>
+      <p class="sb-entity-type">Organisations</p>
+      <ul class="sb-tag-list">
+        <li><a href="#">Australia and New Zealand Bank</a></li>
+        <li><a href="#">Melbourne City Council</a></li>
+      </ul>
+      <p class="sb-entity-type">Subjects</p>
+      <ul class="sb-tag-list">
+        <li><a href="#">Architecture &amp; planning</a></li>
+        <li><a href="#">Urban development</a></li>
+        <li><a href="#">Retail history</a></li>
+        <li><a href="#">Heritage</a></li>
+      </ul>
+      <p class="sb-section-label">Related themes</p>
+      <ul class="sb-theme-list">
+        <li><a href="#">Melbourne</a></li>
+        <li><a href="#">Architecture &amp; planning</a></li>
+        <li><a href="#">Cities &amp; suburbs</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     OPTION 2 — Source Serif 4 + Source Sans 3
+     Both by Adobe/Google. Variable fonts with optical sizing.
+     Source Serif 4 is used by The Atlantic, The Economist online, others.
+     Extremely versatile — works at caption sizes and display sizes equally.
+     ═══════════════════════════════════════════════════════════════════ -->
+
+<section class="option" id="opt2">
+  <div class="option-label">
+    <div>
+      <strong>Option 2 — Source Serif 4 + Source Sans 3</strong>
+      &emsp;Designed companions by Adobe — both variable fonts with optical sizing. Source Serif 4 used by The Atlantic, The Economist.
+    </div>
+    <div class="tag-row">
+      <span class="pill">Source Serif 4</span>
+      <span class="pill sans">Source Sans 3</span>
+      <span class="pill sans" style="background:#3a7a4b;">Google Fonts</span>
+    </div>
+  </div>
+  <div class="article-layout">
+    <div class="article-col">
+      <p class="pub-line">The Age &middot; <em>Batman's Melbourne</em></p>
+      <h1 class="article-headline">What Happened to the Old Collins Street?</h1>
+      <p class="article-dateline"><strong>14 March 1976</strong> &ensp; <span>7&thinsp;min read</span></p>
+      <p class="article-summary">An account of a city in rapid transformation — as milliners, haberdashers and tobacconists retreat from the golden mile, leaving glass towers and finance companies in their wake.</p>
+      <div class="article-body-text">
+        <p>Collins Street in the 1970s was becoming a different creature from the gracious boulevard that had distinguished Melbourne since the gold rush. The old family-owned businesses — the milliners, the haberdashers, the tobacconists with their amber jars in the window — were retreating before the advance of banks and finance companies, all plate glass and marble lobbies where once there had been polished timber and ornate plasterwork.</p>
+        <p>There was a time, not so long ago, when a gentleman could walk the length of Collins Street from Swanston to Spring without feeling that he had somehow strayed into a foreign city. The buildings spoke of permanence, of civic pride, of a colony that had made something remarkable of itself in a remarkably short space of time. Now the remarkable thing was how quickly the remarkable had been unmade.</p>
+        <p>The ironwork balconies had come down first. Then the awnings. Then, finally, the businesses themselves — <em>a process so gradual that it was almost possible not to notice it was happening at all</em>, until one day you looked up and found yourself somewhere entirely different from the place you thought you knew.</p>
+      </div>
+      <div class="about-block">
+        <h2>About this item</h2>
+        <dl class="about-dl">
+          <dt>Author</dt><dd>Keith Dunstan</dd>
+          <dt>First published</dt><dd><em>The Age</em>, 14 March 1976</dd>
+          <dt>Column</dt><dd>Batman's Melbourne</dd>
+          <dt>Transcription</dt><dd>Keith Dunstan Archive</dd>
+          <dt>Rights</dt><dd>Literary Estate of Keith Dunstan</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="sidebar-col">
+      <p class="sb-section-label">Subjects</p>
+      <p class="sb-entity-type">Places</p>
+      <ul class="sb-tag-list">
+        <li><a href="#">Collins Street</a></li>
+        <li><a href="#">Melbourne CBD</a></li>
+        <li><a href="#">Spring Street</a></li>
+      </ul>
+      <p class="sb-entity-type">Organisations</p>
+      <ul class="sb-tag-list">
+        <li><a href="#">Australia and New Zealand Bank</a></li>
+        <li><a href="#">Melbourne City Council</a></li>
+      </ul>
+      <p class="sb-entity-type">Subjects</p>
+      <ul class="sb-tag-list">
+        <li><a href="#">Architecture &amp; planning</a></li>
+        <li><a href="#">Urban development</a></li>
+        <li><a href="#">Retail history</a></li>
+        <li><a href="#">Heritage</a></li>
+      </ul>
+      <p class="sb-section-label">Related themes</p>
+      <ul class="sb-theme-list">
+        <li><a href="#">Melbourne</a></li>
+        <li><a href="#">Architecture &amp; planning</a></li>
+        <li><a href="#">Cities &amp; suburbs</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     OPTION 3 — Spectral + IBM Plex Sans
+     Spectral: designed by Production Type for digital-only publishing.
+     Narrow, high contrast — very editorial. Good at body and display.
+     IBM Plex Sans: institutional, slightly formal. Used by IBM, The Guardian.
+     Suits "cultural archive" framing.
+     ═══════════════════════════════════════════════════════════════════ -->
+
+<section class="option" id="opt3">
+  <div class="option-label">
+    <div>
+      <strong>Option 3 — Spectral + IBM Plex Sans</strong>
+      &emsp;Spectral: high-contrast digital editorial serif by Production Type &ensp;·&ensp; IBM Plex Sans: institutional, slightly formal — well-suited to archival contexts
+    </div>
+    <div class="tag-row">
+      <span class="pill">Spectral</span>
+      <span class="pill sans">IBM Plex Sans</span>
+      <span class="pill sans" style="background:#3a7a4b;">Google Fonts</span>
+    </div>
+  </div>
+  <div class="article-layout">
+    <div class="article-col">
+      <p class="pub-line">The Age &middot; <em>Batman's Melbourne</em></p>
+      <h1 class="article-headline">What Happened to the Old Collins Street?</h1>
+      <p class="article-dateline"><strong>14 March 1976</strong> &ensp; <span>7&thinsp;min read</span></p>
+      <p class="article-summary">An account of a city in rapid transformation — as milliners, haberdashers and tobacconists retreat from the golden mile, leaving glass towers and finance companies in their wake.</p>
+      <div class="article-body-text">
+        <p>Collins Street in the 1970s was becoming a different creature from the gracious boulevard that had distinguished Melbourne since the gold rush. The old family-owned businesses — the milliners, the haberdashers, the tobacconists with their amber jars in the window — were retreating before the advance of banks and finance companies, all plate glass and marble lobbies where once there had been polished timber and ornate plasterwork.</p>
+        <p>There was a time, not so long ago, when a gentleman could walk the length of Collins Street from Swanston to Spring without feeling that he had somehow strayed into a foreign city. The buildings spoke of permanence, of civic pride, of a colony that had made something remarkable of itself in a remarkably short space of time. Now the remarkable thing was how quickly the remarkable had been unmade.</p>
+        <p>The ironwork balconies had come down first. Then the awnings. Then, finally, the businesses themselves — <em>a process so gradual that it was almost possible not to notice it was happening at all</em>, until one day you looked up and found yourself somewhere entirely different from the place you thought you knew.</p>
+      </div>
+      <div class="about-block">
+        <h2>About this item</h2>
+        <dl class="about-dl">
+          <dt>Author</dt><dd>Keith Dunstan</dd>
+          <dt>First published</dt><dd><em>The Age</em>, 14 March 1976</dd>
+          <dt>Column</dt><dd>Batman's Melbourne</dd>
+          <dt>Transcription</dt><dd>Keith Dunstan Archive</dd>
+          <dt>Rights</dt><dd>Literary Estate of Keith Dunstan</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="sidebar-col">
+      <p class="sb-section-label">Subjects</p>
+      <p class="sb-entity-type">Places</p>
+      <ul class="sb-tag-list">
+        <li><a href="#">Collins Street</a></li>
+        <li><a href="#">Melbourne CBD</a></li>
+        <li><a href="#">Spring Street</a></li>
+      </ul>
+      <p class="sb-entity-type">Organisations</p>
+      <ul class="sb-tag-list">
+        <li><a href="#">Australia and New Zealand Bank</a></li>
+        <li><a href="#">Melbourne City Council</a></li>
+      </ul>
+      <p class="sb-entity-type">Subjects</p>
+      <ul class="sb-tag-list">
+        <li><a href="#">Architecture &amp; planning</a></li>
+        <li><a href="#">Urban development</a></li>
+        <li><a href="#">Retail history</a></li>
+        <li><a href="#">Heritage</a></li>
+      </ul>
+      <p class="sb-section-label">Related themes</p>
+      <ul class="sb-theme-list">
+        <li><a href="#">Melbourne</a></li>
+        <li><a href="#">Architecture &amp; planning</a></li>
+        <li><a href="#">Cities &amp; suburbs</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     OPTION 4 — Crimson Pro + DM Sans
+     Crimson Pro: old-style serif — warmest, most literary of the group.
+     Excellent italics. Runs slightly larger than the others at the same size.
+     DM Sans: clean geometric sans, contemporary, friendly.
+     Strongest contrast between serif body and sans interface.
+     ═══════════════════════════════════════════════════════════════════ -->
+
+<section class="option" id="opt4">
+  <div class="option-label">
+    <div>
+      <strong>Option 4 — Crimson Pro + DM Sans</strong>
+      &emsp;Crimson Pro: old-style serif, warmest and most literary of the group, excellent italics &ensp;·&ensp; DM Sans: contemporary geometric, clean contrast with serif body
+    </div>
+    <div class="tag-row">
+      <span class="pill">Crimson Pro</span>
+      <span class="pill sans">DM Sans</span>
+      <span class="pill sans" style="background:#3a7a4b;">Google Fonts</span>
+    </div>
+  </div>
+  <div class="article-layout">
+    <div class="article-col">
+      <p class="pub-line">The Age &middot; <em>Batman's Melbourne</em></p>
+      <h1 class="article-headline">What Happened to the Old Collins Street?</h1>
+      <p class="article-dateline"><strong>14 March 1976</strong> &ensp; <span>7&thinsp;min read</span></p>
+      <p class="article-summary">An account of a city in rapid transformation — as milliners, haberdashers and tobacconists retreat from the golden mile, leaving glass towers and finance companies in their wake.</p>
+      <div class="article-body-text">
+        <p>Collins Street in the 1970s was becoming a different creature from the gracious boulevard that had distinguished Melbourne since the gold rush. The old family-owned businesses — the milliners, the haberdashers, the tobacconists with their amber jars in the window — were retreating before the advance of banks and finance companies, all plate glass and marble lobbies where once there had been polished timber and ornate plasterwork.</p>
+        <p>There was a time, not so long ago, when a gentleman could walk the length of Collins Street from Swanston to Spring without feeling that he had somehow strayed into a foreign city. The buildings spoke of permanence, of civic pride, of a colony that had made something remarkable of itself in a remarkably short space of time. Now the remarkable thing was how quickly the remarkable had been unmade.</p>
+        <p>The ironwork balconies had come down first. Then the awnings. Then, finally, the businesses themselves — <em>a process so gradual that it was almost possible not to notice it was happening at all</em>, until one day you looked up and found yourself somewhere entirely different from the place you thought you knew.</p>
+      </div>
+      <div class="about-block">
+        <h2>About this item</h2>
+        <dl class="about-dl">
+          <dt>Author</dt><dd>Keith Dunstan</dd>
+          <dt>First published</dt><dd><em>The Age</em>, 14 March 1976</dd>
+          <dt>Column</dt><dd>Batman's Melbourne</dd>
+          <dt>Transcription</dt><dd>Keith Dunstan Archive</dd>
+          <dt>Rights</dt><dd>Literary Estate of Keith Dunstan</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="sidebar-col">
+      <p class="sb-section-label">Subjects</p>
+      <p class="sb-entity-type">Places</p>
+      <ul class="sb-tag-list">
+        <li><a href="#">Collins Street</a></li>
+        <li><a href="#">Melbourne CBD</a></li>
+        <li><a href="#">Spring Street</a></li>
+      </ul>
+      <p class="sb-entity-type">Organisations</p>
+      <ul class="sb-tag-list">
+        <li><a href="#">Australia and New Zealand Bank</a></li>
+        <li><a href="#">Melbourne City Council</a></li>
+      </ul>
+      <p class="sb-entity-type">Subjects</p>
+      <ul class="sb-tag-list">
+        <li><a href="#">Architecture &amp; planning</a></li>
+        <li><a href="#">Urban development</a></li>
+        <li><a href="#">Retail history</a></li>
+        <li><a href="#">Heritage</a></li>
+      </ul>
+      <p class="sb-section-label">Related themes</p>
+      <ul class="sb-theme-list">
+        <li><a href="#">Melbourne</a></li>
+        <li><a href="#">Architecture &amp; planning</a></li>
+        <li><a href="#">Cities &amp; suburbs</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     OPTION 5 — Lora + Inter (current)
+     Current implementation — reference comparison.
+     ═══════════════════════════════════════════════════════════════════ -->
+
+<section class="option" id="opt5">
+  <div class="option-label">
+    <div>
+      <strong>Option 5 — Lora + Inter &nbsp;(current implementation)</strong>
+      &emsp;Reference comparison — what the site renders now
+    </div>
+    <div class="tag-row">
+      <span class="pill">Lora</span>
+      <span class="pill sans">Inter</span>
+      <span class="pill sans" style="background:#888;">Current</span>
+    </div>
+  </div>
+  <div class="article-layout">
+    <div class="article-col">
+      <p class="pub-line">The Age &middot; <em>Batman's Melbourne</em></p>
+      <h1 class="article-headline">What Happened to the Old Collins Street?</h1>
+      <p class="article-dateline"><strong>14 March 1976</strong> &ensp; <span>7&thinsp;min read</span></p>
+      <p class="article-summary">An account of a city in rapid transformation — as milliners, haberdashers and tobacconists retreat from the golden mile, leaving glass towers and finance companies in their wake.</p>
+      <div class="article-body-text">
+        <p>Collins Street in the 1970s was becoming a different creature from the gracious boulevard that had distinguished Melbourne since the gold rush. The old family-owned businesses — the milliners, the haberdashers, the tobacconists with their amber jars in the window — were retreating before the advance of banks and finance companies, all plate glass and marble lobbies where once there had been polished timber and ornate plasterwork.</p>
+        <p>There was a time, not so long ago, when a gentleman could walk the length of Collins Street from Swanston to Spring without feeling that he had somehow strayed into a foreign city. The buildings spoke of permanence, of civic pride, of a colony that had made something remarkable of itself in a remarkably short space of time. Now the remarkable thing was how quickly the remarkable had been unmade.</p>
+        <p>The ironwork balconies had come down first. Then the awnings. Then, finally, the businesses themselves — <em>a process so gradual that it was almost possible not to notice it was happening at all</em>, until one day you looked up and found yourself somewhere entirely different from the place you thought you knew.</p>
+      </div>
+      <div class="about-block">
+        <h2>About this item</h2>
+        <dl class="about-dl">
+          <dt>Author</dt><dd>Keith Dunstan</dd>
+          <dt>First published</dt><dd><em>The Age</em>, 14 March 1976</dd>
+          <dt>Column</dt><dd>Batman's Melbourne</dd>
+          <dt>Transcription</dt><dd>Keith Dunstan Archive</dd>
+          <dt>Rights</dt><dd>Literary Estate of Keith Dunstan</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="sidebar-col">
+      <p class="sb-section-label">Subjects</p>
+      <p class="sb-entity-type">Places</p>
+      <ul class="sb-tag-list">
+        <li><a href="#">Collins Street</a></li>
+        <li><a href="#">Melbourne CBD</a></li>
+        <li><a href="#">Spring Street</a></li>
+      </ul>
+      <p class="sb-entity-type">Organisations</p>
+      <ul class="sb-tag-list">
+        <li><a href="#">Australia and New Zealand Bank</a></li>
+        <li><a href="#">Melbourne City Council</a></li>
+      </ul>
+      <p class="sb-entity-type">Subjects</p>
+      <ul class="sb-tag-list">
+        <li><a href="#">Architecture &amp; planning</a></li>
+        <li><a href="#">Urban development</a></li>
+        <li><a href="#">Retail history</a></li>
+        <li><a href="#">Heritage</a></li>
+      </ul>
+      <p class="sb-section-label">Related themes</p>
+      <ul class="sb-theme-list">
+        <li><a href="#">Melbourne</a></li>
+        <li><a href="#">Architecture &amp; planning</a></li>
+        <li><a href="#">Cities &amp; suburbs</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

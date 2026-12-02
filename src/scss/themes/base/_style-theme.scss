@@ -1,5 +1,109 @@
 body {
-  letter-spacing:-.02rem;
+  letter-spacing: -.02rem;
+}
+
+// Warm-tint the sidebar/panel background to match the page — Bootstrap's
+// default $light is a cool #f8f9fa which reads slightly blue against the
+// warm body background.
+.bg-light {
+  background-color: #f4f2ef !important;
+}
+
+// Archival article sidebar — sets a readable base from which all child
+// sizes are defined absolutely (not via compounding em units).
+.article-sidebar {
+  font-size: 0.9375rem; // 15px — readable but compact for a narrow column
+
+  // Section headings: "Subjects", "Related themes", "In this chapter"
+  .sidebar-section-head {
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: var(--bs-body-color);
+    margin-bottom: 0.5rem;
+  }
+
+  // Entity-type category labels within Subjects: "People", "Places", etc.
+  // Absolute rem so they don't compound from the sidebar base.
+  .sidebar-entity-type {
+    font-size: 0.65rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: var(--bs-secondary-color);
+    margin: 0.75rem 0 0.3rem;
+  }
+
+  // Topic jump items: the main readable content in the sidebar
+  .topic-jump-list .topic-jump-item {
+    padding: 0.2rem 0;
+  }
+
+  // "Browse all topics" footer link
+  .sidebar-browse-link {
+    font-size: 0.8rem;
+  }
+}
+
+// ── Shared prose mixin ──────────────────────────────────────────────────────
+// Newsreader at reading size — the canonical treatment for all editorial
+// long-form prose on the site. Included in three places:
+//   1. .article-post .article-body  (articles + book chapters)
+//   2. .theme-intro                 (theme editorial introductions)
+//   3. .page-prose                  (default layout — About, Licence, etc.)
+@mixin prose-text {
+  font-family: $font-family-serif;
+  font-size: 1.3125rem; // 21px @ 16px root
+  line-height: 1.65;
+  font-optical-sizing: auto;
+  letter-spacing: 0; // override global -.02rem — wrong for serif
+
+  p { margin-bottom: 1.2em; }
+
+  strong, b { font-weight: 600; }
+
+  em { font-style: italic; }
+
+  // Blockquotes get the italic register
+  blockquote { font-style: italic; }
+
+  // Subheadings within prose stay in the serif — applies on editorial pages
+  // (About, theme introductions) where markdown may produce h2/h3.
+  h2, h3, h4 {
+    font-family: $font-family-serif;
+    font-weight: 600;
+    font-optical-sizing: auto;
+  }
+}
+
+// ── Serif display heading mixin ──────────────────────────────────────────────
+// For editorial page titles and article display headlines.
+@mixin serif-heading {
+  font-family: $font-family-serif;
+  font-weight: 600;
+  font-optical-sizing: auto;
+}
+
+// ── Article / book chapter pages ─────────────────────────────────────────────
+.article-post {
+  h1 { @include serif-heading; }
+  .article-body { @include prose-text; }
+}
+
+// ── Theme editorial introduction ─────────────────────────────────────────────
+// The prose body of a theme page — not the section heads ("Representative
+// articles", "Related books", etc.), which stay in Libre Franklin.
+.theme-intro { @include prose-text; }
+
+// Theme page title also uses the serif
+.theme-page h1 { @include serif-heading; }
+
+// ── Default layout (About, Licence, editorial pages) ─────────────────────────
+// Wraps the full page content column in default.njk.
+.page-prose {
+  @include prose-text;
+  h1 { @include serif-heading; }
 }
 
 // Site-wide link and highlight colour — success green rather than
@@ -44,6 +148,22 @@ $accordion-btn-active-icon-success-dark: $accordion-btn-icon-success-dark;
   --bs-accordion-active-color: var(--bs-success-text-emphasis);
   --bs-accordion-btn-icon: #{escape-svg($accordion-btn-icon-success)};
   --bs-accordion-btn-active-icon: #{escape-svg($accordion-btn-active-icon-success)};
+}
+
+// Entity type pill — outline style on topic pages
+.entity-type-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2em 0.75em;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  border: 1.5px solid currentColor;
+  border-radius: 999px;
+  color: var(--bs-success-text-emphasis);
+  background: transparent;
 }
 
 .link-fancy {
@@ -167,7 +287,7 @@ $accordion-btn-active-icon-success-dark: $accordion-btn-icon-success-dark;
   }
 
   .bg-light {
-    background-color: var(--bs-tertiary-bg) !important;
+    background-color: var(--bs-secondary-bg) !important;
   }
 
   .text-dark,

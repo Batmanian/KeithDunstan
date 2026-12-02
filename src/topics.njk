@@ -11,6 +11,8 @@ permalink: /topics/
 
 <p class="text-muted mb-4">{{ collections.tagList.length }} topics drawn from Keith Dunstan's books and articles. Jump to a letter or scroll to browse.</p>
 
+<p class="mb-4">Browse by entity type: <a href="{{ '/people/' | url }}">People</a> &middot; <a href="{{ '/places/' | url }}">Places</a> &middot; <a href="{{ '/organisations/' | url }}">Organisations</a> &middot; <a href="{{ '/events/' | url }}">Events</a> &middot; <a href="{{ '/publications/' | url }}">Publications</a> &middot; <a href="{{ '/subjects/' | url }}">Subjects</a></p>
+
 <nav class="mb-5" aria-label="Alphabetical index">
   <div class="d-flex flex-wrap gap-1">
     {%- for letter in letters %}
@@ -40,6 +42,9 @@ permalink: /topics/
 
   <dt class="mb-1 mt-4">
     <a href="{{ '/topic/' | url }}{{ tag.tagName | slug }}/" class="text-decoration-none fs-6 fw-semibold">{{ tag.tagName }}</a>
+    {%- if topicData and topicData.entity_type %}
+      <a href="{{ ('/' + topicData.entity_type + '/') | url }}" class="badge bg-secondary text-decoration-none ms-2 small">{{ topicData.entity_type | capitalize }}</a>
+    {%- endif %}
   </dt>
   {%- if topicData and topicData.description %}
     <dd class="text-muted mb-1 ms-0">{{ topicData.description }}</dd>

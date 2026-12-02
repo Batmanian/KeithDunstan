@@ -1,42 +1,49 @@
-<article>
-      <!-- Header is a flex column so its pieces can be reordered per
-      breakpoint with order-*/order-md-* utilities: desktop keeps the
-      original title/time-to-read/published order, mobile reflows to
-      title/published/summary/time-to-read (summary is duplicated from
-      blogsidebar-single.njk here, mobile-only, since it needs to sit near
-      the top on small screens but stays in the sidebar box on desktop). -->
-      <header class="border-bottom pb-4 mb-4 d-flex flex-column">
-        <h1 class="display-3">{{ title }}</h1>
-        {% block extraArticleHeader %}
-          {% set wc = content | striptags | wordcount %}
-          {% set wPerMinute = (wc / 240) + 1 %}
-          <aside class="fw-bold order-3 order-md-1">
-            {{ wPerMinute | round }}
-            min read.
-          </aside>
-          <p class="order-1 order-md-2">First published
-            <time data-pagefind-meta="date" datetime="{{ page.date | htmlDateString }}">{{ page.date | postDate(tags) }}</time>
-          </p>
-          <p class="lead order-2 d-md-none">
-            {{ summary }}
-          </p>
-          {% set publication = categories[0] if categories and categories.length else (page.url | split('/'))[2] | humanizeSlug %}
-          <meta data-pagefind-meta="publication[content]" content="{{ publication }}">
-         <!-- {%- for tag in tags | filterTagList -%}
-            {%- set tagUrl %}/tags/{{ tag | slug }}/{% endset -%}
-            <a href="{{ tagUrl | url }}" class="btn btn-outline-dark btn-sm me-2">{{ tag }}</a>
-          {%- endfor %}-->
+<article class="article-post">
+      {%- set publication = categories[0] if categories and categories.length else (page.url | split('/'))[2] | humanizeSlug %}
+      {%- set wc = content | striptags | wordcount %}
+      {%- set readMins = ((wc / 240) + 1) | round %}
 
-        {% endblock %}
+      <!-- Publication provenance meta for Pagefind -->
+      <meta data-pagefind-meta="date" content="{{ page.date | htmlDateString }}">
+      <meta data-pagefind-meta="publication[content]" content="{{ publication }}">
+
+      <header class="mb-5">
+
+        <!-- Publication + column context (archival edition header) -->
+        <p class="text-muted small mb-2">
+          <span>{{ publication }}</span>
+          {%- if column %} &middot; <em>{{ column }}</em>{% endif %}
+        </p>
+
+        <!-- Title -->
+        <h1 class="display-3 mb-3">{{ title }}</h1>
+
+        <!-- Date + reading time -->
+        <p class="mb-3">
+          <time datetime="{{ page.date | htmlDateString }}" class="fw-semibold">{{ page.date | postDate(tags) }}</time>
+          <span class="text-muted small ms-3">{{ readMins }}&thinsp;min read</span>
+        </p>
+
+        <!-- Synopsis / editorial summary -->
+        {%- if summary %}
+        <p class="lead border-start border-3 ps-3 text-muted mb-0">{{ summary }}</p>
+        {%- endif %}
+
       </header>
+
+      <!-- Article body -->
       <div class="article-body">{{ content | safe }}</div>
-      {% set lastUpdated = page.inputPath | gitLastUpdated %}
-      {% if lastUpdated %}
-        <!-- Desktop-only: right after content, as before. Mobile shows its
-        own copy at the very end of blogsidebar-single.njk, after related
-        topics. -->
-        <footer class="pt-4 mt-4 border-top text-muted small d-none d-md-block">
-          Last updated <time datetime="{{ lastUpdated | htmlDateString }}">{{ lastUpdated | readableDate }}</time>
-        </footer>
-      {% endif %}
+
+      {%- set lastUpdated = page.inputPath | gitLastUpdated %}
+
+      <!-- About this item apparatus -->
+      {%- include 'snippets/article-about.njk' %}
+
+      <!-- Desktop-only last-updated line (mobile copy lives in blogsidebar-single.njk) -->
+      {%- if lastUpdated %}
+      <footer class="pt-3 mt-3 border-top text-muted small d-none d-md-block">
+        Last updated <time datetime="{{ lastUpdated | htmlDateString }}">{{ lastUpdated | readableDate }}</time>
+      </footer>
+      {%- endif %}
+
     </article>

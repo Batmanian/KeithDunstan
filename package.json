@@ -24,6 +24,7 @@
     "clean": "rm -rf dev/*",
     "clean-prod": "rm -rf docs/*",
     "generate-topics": "node scripts/generate-topics.js",
+    "classify-entities": "node scripts/classify-entities.js",
     "export:vault": "node scripts/export-obsidian-vault.js",
     "link:vault": "node scripts/link-vault-content.js",
     "link:vault-images": "node scripts/link-vault-images.js",

@@ -1,16 +1,27 @@
-//This is an example of how you can change BS5 variables. Just add the changed variables here and they will overwrite the defaults.
-// We changed the default font and the default $blue color (which is set as $primary as well)
-$font-family-sans-serif : "Inter",
+$font-family-sans-serif : "Libre Franklin",
 system-ui,
 -apple-system,
 "Segoe UI",
 Roboto,
 "Helvetica Neue",
 Arial,
-"Noto Sans",
 sans-serif,
 "Apple Color Emoji",
 "Segoe UI Emoji",
 "Segoe UI Symbol",
 "Noto Color Emoji" !default;
+
+$font-family-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+
+$body-bg:    #faf8f5; // warm off-white — not sepia, just barely tinted
+$body-color: #1e1c1a; // dark charcoal — softer than pure black
+
+// Heading scale — bumped up from Bootstrap defaults; h6 matches prose body size
+$h1-font-size: 3rem;
+$h2-font-size: 2.375rem;
+$h3-font-size: 2rem;
+$h4-font-size: 1.75rem;
+$h5-font-size: 1.5rem;
+$h6-font-size: 1.3125rem;
+
 $blue: #1717e5;

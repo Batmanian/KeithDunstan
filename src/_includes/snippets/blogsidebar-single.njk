@@ -1,75 +1,106 @@
-{% set pageTags = tags | filterTagList | sort %}
+{%- set pageTags = tags | filterTagList | sort %}
+{%- set groupedTopics = pageTags | groupTagsByEntityType(topics.topics) %}
+{%- set relatedThemes = tags | findRelatedThemes(collections.theme) %}
 
-{% macro relatedTopicsList() %}
-  <ul class="topic-jump-list list-unstyled small text-muted mb-3">
-    {%- for tag in pageTags %}
-    {% set tagUrl %}/topic/{{ tag | slug }}/{% endset %}
-    <li class="topic-jump-item">
-      <a href="{{ tagUrl | url | safe }}" class="link-secondary">{{ tag }}</a>
-      <a href="#" class="topic-jump-link" data-topic-jump="{{ tag }}">Jump to &rarr;</a>
-    </li>
-    {%- endfor %}
-  </ul>
-{% endmacro %}
+<!-- Desktop only: sticky archival sidebar -->
+<div class="bg-light p-4 rounded d-none d-md-block article-sidebar">
 
-<!-- Desktop only — unchanged from before. Mobile gets its own, differently
-ordered version below (see postcontent.njk for the mobile summary, which
-moves up into the article header there instead of appearing here). -->
-<div class="bg-light p-4 rounded d-none d-md-block">
-{% if bookContext and not excludeBookContext %}
+  {%- if bookContext and not excludeBookContext %}
   <p class="small text-muted fst-italic mb-2">{{ bookContext }} This is his column about {{ title }}.</p>
   <hr>
-{% endif %}
-  <p class="lead">
-        {{ summary }}
-      </p>
-{% if sections %}
-<hr>
-<h4 class="h6">In this chapter</h4>
-<ul class="list-unstyled small text-muted mb-3">
-  {%- for section in sections | uniqueSections %}
-  <li><a href="#{{ section.anchor }}" class="link-secondary">{{ section.title }}</a></li>
-  {%- endfor %}
-</ul>
-{% endif %}
-{% if pageTags.length %}
-<hr>
-<h4 class="h6">Topics in this item</h4>
-{{ relatedTopicsList() }}
-{% endif %}
+  {%- endif %}
 
-<br>
-<hr>
-<small><a href="{{ '/search/' | url }}" >View all topics</a></small>
-
-</div>
-
-<!-- Mobile only — related topics + view all topics, positioned after the
-article content; last updated trails at the very end. -->
-<div class="d-md-none">
-  {% if sections %}
-  <h4 class="h6">In this chapter</h4>
-  <ul class="list-unstyled small text-muted mb-3">
+  {%- if sections %}
+  <hr>
+  <h4 class="sidebar-section-head">In this chapter</h4>
+  <ul class="list-unstyled mb-3">
     {%- for section in sections | uniqueSections %}
     <li><a href="#{{ section.anchor }}" class="link-secondary">{{ section.title }}</a></li>
     {%- endfor %}
   </ul>
-  {% endif %}
-  {% if pageTags.length %}
-  <h4 class="h6">Related topics</h4>
-  {{ relatedTopicsList() }}
-  {% endif %}
-  <small><a href="{{ '/search/' | url }}">View all topics</a></small>
+  {%- endif %}
 
-  {% set lastUpdated = page.inputPath | gitLastUpdated %}
-  {% if lastUpdated %}
-    <p class="text-muted small mt-3 mb-0">
-      Last updated <time datetime="{{ lastUpdated | htmlDateString }}">{{ lastUpdated | readableDate }}</time>
-    </p>
-  {% endif %}
+  {%- if groupedTopics.length %}
+  <hr>
+  <h4 class="sidebar-section-head">Subjects</h4>
+  {%- for group in groupedTopics %}
+  <p class="sidebar-entity-type">{{ group.label }}</p>
+  <ul class="topic-jump-list list-unstyled mb-1">
+    {%- for tag in group.tags %}
+    {%- set tagUrl %}/topic/{{ tag | slug }}/{%- endset %}
+    <li class="topic-jump-item">
+      <a href="{{ tagUrl | url | safe }}" class="link-secondary">{{ tag }}</a>
+      <a href="#" class="topic-jump-link" data-topic-jump="{{ tag }}">Jump&thinsp;&rarr;</a>
+    </li>
+    {%- endfor %}
+  </ul>
+  {%- endfor %}
+  {%- endif %}
+
+  {%- if relatedThemes.length %}
+  <hr>
+  <h4 class="sidebar-section-head">Related themes</h4>
+  <ul class="list-unstyled mb-2">
+    {%- for theme in relatedThemes %}
+    <li class="mb-1"><a href="{{ theme.url | url }}" class="link-secondary">{{ theme.data.title }}</a></li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+
+  <hr>
+  <a href="{{ '/topics/' | url }}" class="link-secondary sidebar-browse-link">Browse all topics &rarr;</a>
+
 </div>
 
-{% if pageTags.length %}
+<!-- Mobile: grouped subjects + themes after article content -->
+<div class="d-md-none mt-4 article-sidebar">
+
+  {%- if sections %}
+  <h4 class="sidebar-section-head">In this chapter</h4>
+  <ul class="list-unstyled mb-3">
+    {%- for section in sections | uniqueSections %}
+    <li><a href="#{{ section.anchor }}" class="link-secondary">{{ section.title }}</a></li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+
+  {%- if groupedTopics.length %}
+  <h4 class="sidebar-section-head">Subjects</h4>
+  {%- for group in groupedTopics %}
+  <p class="sidebar-entity-type">{{ group.label }}</p>
+  <ul class="topic-jump-list list-unstyled mb-1">
+    {%- for tag in group.tags %}
+    {%- set tagUrl %}/topic/{{ tag | slug }}/{%- endset %}
+    <li class="topic-jump-item">
+      <a href="{{ tagUrl | url | safe }}" class="link-secondary">{{ tag }}</a>
+      <a href="#" class="topic-jump-link" data-topic-jump="{{ tag }}">Jump&thinsp;&rarr;</a>
+    </li>
+    {%- endfor %}
+  </ul>
+  {%- endfor %}
+  {%- endif %}
+
+  {%- if relatedThemes.length %}
+  <h4 class="sidebar-section-head mt-3">Related themes</h4>
+  <ul class="list-unstyled mb-2">
+    {%- for theme in relatedThemes %}
+    <li class="mb-1"><a href="{{ theme.url | url }}" class="link-secondary">{{ theme.data.title }}</a></li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+
+  <a href="{{ '/topics/' | url }}" class="link-secondary sidebar-browse-link">Browse all topics &rarr;</a>
+
+  {%- set lastUpdated = page.inputPath | gitLastUpdated %}
+  {%- if lastUpdated %}
+  <p class="text-muted small mt-3 mb-0">
+    Last updated <time datetime="{{ lastUpdated | htmlDateString }}">{{ lastUpdated | readableDate }}</time>
+  </p>
+  {%- endif %}
+
+</div>
+
+{%- if pageTags.length %}
 <script>
   document.addEventListener('DOMContentLoaded', function () {
     var articleBody = document.querySelector('.article-body');
@@ -158,5 +189,4 @@ article content; last updated trails at the very end. -->
     }
   });
 </script>
-{% endif %}
-
+{%- endif %}

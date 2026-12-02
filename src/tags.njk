@@ -17,6 +17,7 @@ pagination:
     - australianGourmet
     - tagList
     - recentContent
+    - theme
   addAllPagesToCollections: true
 layout: layouts/default.njk
 eleventyComputed:
@@ -28,10 +29,15 @@ permalink: /topic/{{ tag | slug | safe }}/
 {% block content %}
   {% set posts = collections[tag] %}
   {% set topicData = topics.topics | findTopic(tag) %}
+  {% if topicData and topicData.entity_type %}
+    {%- set entityLabel = topicData.entity_type | capitalize %}
+    {%- set entityUrl = "/" + topicData.entity_type + "/" %}
+    <p class="mb-3"><a href="{{ entityUrl | url }}" class="entity-type-badge text-decoration-none">{{ entityLabel }}</a></p>
+  {% endif %}
   <p class="text-muted mb-1">{{ posts.length }} item{% if posts.length != 1 %}s{% endif %} include{% if posts.length == 1 %}s{% endif %} the topic of {{ tag }}.</p>
   <p class="fst-italic text-muted mb-5">{% if topicData and topicData.description %}{{ topicData.description }}{% endif %}</p>
   {% include 'snippets/postloop.njk' %}
   <br>
-  <p>See <a href="{{ '/search/' | url }}">all topics</a>.</p>
+  <p>See <a href="{{ '/topics/' | url }}">all topics</a> or browse by <a href="{{ '/people/' | url }}">People</a>, <a href="{{ '/places/' | url }}">Places</a>, <a href="{{ '/organisations/' | url }}">Organisations</a>, <a href="{{ '/events/' | url }}">Events</a>, <a href="{{ '/publications/' | url }}">Publications</a> and <a href="{{ '/subjects/' | url }}">Subjects</a>.</p>
 {% endblock %}
 

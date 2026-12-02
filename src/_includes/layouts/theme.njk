@@ -1,0 +1,140 @@
+<!doctype html>
+<html class="h-100" lang="{{ metadata.language }}">
+
+  <head>
+    {% include 'snippets/head.njk' %}
+  </head>
+
+  <body>
+
+    {% include 'snippets/navbar.njk' %}
+
+    <main class="container py-vh-5 theme-page">
+      <div class="row d-flex justify-content-center">
+        <div class="col-12 col-lg-10 col-xl-8">
+
+          <header class="mb-4">
+            <p class="text-muted small mb-1"><a href="{{ '/themes/' | url }}" class="text-decoration-none">Themes</a></p>
+            <h1 class="h2 mb-3">{{ title }}</h1>
+            <p class="lead text-muted mb-0">{{ intro_short }}</p>
+          </header>
+
+          <!-- Editorial introduction -->
+          <div class="theme-intro mb-5 pb-4 border-bottom">
+            {{ content | safe }}
+          </div>
+
+          <!-- Featured articles -->
+          {%- if featured_articles and featured_articles.length %}
+          <section class="mb-5">
+            <h2 class="h4 mb-3">Representative articles</h2>
+            <div class="row g-3">
+              {%- for article in featured_articles | uniqueByKey("url") %}
+              <div class="col-md-6">
+                <div class="p-3 border rounded h-100">
+                  <p class="text-muted small mb-1">{{ article.publication }} &middot; {{ article.date }}</p>
+                  <p class="mb-0 fw-semibold"><a href="{{ article.url | url }}" class="text-decoration-none">&ldquo;{{ article.title }}&rdquo;</a></p>
+                </div>
+              </div>
+              {%- endfor %}
+            </div>
+          </section>
+          {%- endif %}
+
+          <!-- Related books -->
+          {%- if related_books and related_books.length %}
+          <section class="mb-5">
+            <h2 class="h4 mb-3">Related books</h2>
+            <ul class="list-unstyled">
+              {%- for bookTitle in related_books | unique %}
+                {%- set bookData = books | findBook(bookTitle) %}
+                {%- if bookData %}
+                <li class="mb-3 pb-3 border-bottom">
+                  <p class="mb-1">
+                    {%- if bookData.url %}<a href="{{ bookData.url | url }}" class="fw-semibold text-decoration-none">{{ bookData.title }}</a>{% else %}<span class="fw-semibold">{{ bookData.title }}</span>{%- endif %}
+                    <span class="text-muted small ms-2">({{ bookData.year }})</span>
+                  </p>
+                  {%- if bookData.summary %}<p class="text-muted small mb-0">{{ bookData.summary }}</p>{%- endif %}
+                </li>
+                {%- endif %}
+              {%- endfor %}
+            </ul>
+          </section>
+          {%- endif %}
+
+          <!-- People, Places, Topics -->
+          {%- set hasPeople = important_people and important_people.length %}
+          {%- set hasPlaces = important_places and important_places.length %}
+          {%- set hasTopics = related_topics and related_topics.length %}
+          {%- if hasPeople or hasPlaces or hasTopics %}
+          <div class="row g-4 mb-5">
+            {%- if hasPeople %}
+            <div class="col-md-4">
+              <h2 class="h5 border-bottom pb-2 mb-3">People</h2>
+              <ul class="list-unstyled mb-0">
+                {%- for person in important_people | unique %}
+                <li class="mb-1"><a href="{{ '/topic/' | url }}{{ person | slug }}/" class="text-decoration-none">{{ person }}</a></li>
+                {%- endfor %}
+              </ul>
+            </div>
+            {%- endif %}
+            {%- if hasPlaces %}
+            <div class="col-md-4">
+              <h2 class="h5 border-bottom pb-2 mb-3">Places</h2>
+              <ul class="list-unstyled mb-0">
+                {%- for place in important_places | unique %}
+                <li class="mb-1"><a href="{{ '/topic/' | url }}{{ place | slug }}/" class="text-decoration-none">{{ place }}</a></li>
+                {%- endfor %}
+              </ul>
+            </div>
+            {%- endif %}
+            {%- if hasTopics %}
+            <div class="col-md-4">
+              <h2 class="h5 border-bottom pb-2 mb-3">Topics</h2>
+              <div class="d-flex flex-wrap gap-1">
+                {%- for topic in related_topics | unique %}
+                <a href="{{ '/topic/' | url }}{{ topic | slug }}/" class="badge bg-secondary text-decoration-none">{{ topic }}</a>
+                {%- endfor %}
+              </div>
+            </div>
+            {%- endif %}
+          </div>
+          {%- endif %}
+
+          <!-- Publications and decades row -->
+          <div class="row g-4 mb-5">
+            {%- if related_publications and related_publications.length %}
+            <div class="col-md-6">
+              <h2 class="h5 border-bottom pb-2 mb-3">Published in</h2>
+              <div class="d-flex flex-wrap gap-1">
+                {%- for pub in related_publications | unique %}
+                <a href="{{ '/topic/' | url }}{{ pub | slug }}/" class="badge bg-light text-dark border text-decoration-none">{{ pub }}</a>
+                {%- endfor %}
+              </div>
+            </div>
+            {%- endif %}
+            {%- if decades and decades.length %}
+            <div class="col-md-6">
+              <h2 class="h5 border-bottom pb-2 mb-3">Decades covered</h2>
+              <div class="d-flex flex-wrap gap-2">
+                {%- for decade in decades | unique %}
+                <span class="badge bg-light text-dark border">{{ decade }}s</span>
+                {%- endfor %}
+              </div>
+            </div>
+            {%- endif %}
+          </div>
+
+          <p class="text-muted small"><a href="{{ '/themes/' | url }}">&#8592; All themes</a></p>
+
+        </div>
+      </div>
+    </main>
+
+    <footer class="container">
+      {% include 'snippets/footer.njk' %}
+    </footer>
+
+  </body>
+
+</html>

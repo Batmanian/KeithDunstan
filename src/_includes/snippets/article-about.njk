@@ -1,0 +1,83 @@
+{%- set aboutPublication = categories[0] if categories and categories.length else (page.url | split('/'))[2] | humanizeSlug %}
+{%- set aboutDate = page.date | postDate(tags) %}
+{%- set permanentUrl = metadata.url + page.url %}
+{%- set lastChecked = page.inputPath | gitLastUpdated %}
+
+{%- set citationPub = aboutPublication %}
+{%- set citationText = "Keith Dunstan, “" + title + "”, " + citationPub + ", " + aboutDate + ". Keith Dunstan Archive, " + permanentUrl %}
+
+{%- set errorSubject = "Error report: " + title %}
+{%- set errorBody = "Page: " + permanentUrl + "\n\nPlease describe the error:\n" %}
+{%- set mailtoHref = "mailto:" + metadata.contact + "?subject=" + (errorSubject | urlencode) + "&body=" + (errorBody | urlencode) %}
+
+<section class="article-about mt-5 pt-4 border-top" aria-label="About this item">
+  <h2 class="h5 mb-3">About this item</h2>
+  <dl class="row small mb-3">
+
+    <dt class="col-sm-3 text-muted fw-normal">Author</dt>
+    <dd class="col-sm-9 mb-2">Keith Dunstan</dd>
+
+    <dt class="col-sm-3 text-muted fw-normal">First published</dt>
+    <dd class="col-sm-9 mb-2"><em>{{ aboutPublication }}</em>, {{ aboutDate }}</dd>
+
+    {%- if column %}
+    <dt class="col-sm-3 text-muted fw-normal">Column</dt>
+    <dd class="col-sm-9 mb-2">{{ column }}</dd>
+    {%- endif %}
+
+    {%- if source %}
+    <dt class="col-sm-3 text-muted fw-normal">Source</dt>
+    <dd class="col-sm-9 mb-2">{{ source }}</dd>
+    {%- endif %}
+
+    <dt class="col-sm-3 text-muted fw-normal">Transcription</dt>
+    <dd class="col-sm-9 mb-2">Keith Dunstan Archive</dd>
+
+    {%- if lastChecked %}
+    <dt class="col-sm-3 text-muted fw-normal">Last updated</dt>
+    <dd class="col-sm-9 mb-2"><time datetime="{{ lastChecked | htmlDateString }}">{{ lastChecked | readableDate }}</time></dd>
+    {%- endif %}
+
+    <dt class="col-sm-3 text-muted fw-normal">Permanent URL</dt>
+    <dd class="col-sm-9 mb-2"><a href="{{ permanentUrl }}" class="text-break">{{ permanentUrl }}</a></dd>
+
+    <dt class="col-sm-3 text-muted fw-normal">Rights</dt>
+    <dd class="col-sm-9 mb-2">Literary Estate of Keith Dunstan</dd>
+
+    <dt class="col-sm-3 text-muted fw-normal">Cite this item</dt>
+    <dd class="col-sm-9 mb-2">
+      <span id="article-citation" class="d-block mb-2 font-monospace text-muted" style="font-size:0.8em; user-select:all;">{{ citationText }}</span>
+      <button type="button" class="btn btn-sm btn-outline-secondary" id="copy-citation-btn" data-citation="{{ citationText }}">Copy citation</button>
+    </dd>
+
+  </dl>
+
+  <p class="small text-muted">
+    <a href="{{ mailtoHref }}" class="link-secondary">&#9993; Report an error or issue on this page</a>
+  </p>
+</section>
+
+<script>
+  (function () {
+    var btn = document.getElementById('copy-citation-btn');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var text = btn.getAttribute('data-citation');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () {
+          btn.textContent = 'Copied!';
+          setTimeout(function () { btn.textContent = 'Copy citation'; }, 2000);
+        });
+      } else {
+        var el = document.getElementById('article-citation');
+        if (el) {
+          var range = document.createRange();
+          range.selectNodeContents(el);
+          var sel = window.getSelection();
+          sel.removeAllRanges();
+          sel.addRange(range);
+        }
+      }
+    });
+  })();
+</script>

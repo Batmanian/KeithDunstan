@@ -1,0 +1,54 @@
+---
+title: Subjects
+titleClass: h2 mb-2
+layout: layouts/default.njk
+permalink: /subjects/
+---
+
+{% block content %}
+
+{%- set entityTopics = topics.topics | filterByEntityType("subjects") | sort(false, false, "name") %}
+{%- set letters = ["#", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z"] %}
+
+<p class="text-muted mb-4">{{ entityTopics.length }} subjects covered in Keith Dunstan's writing. Jump to a letter or scroll to browse.</p>
+
+<nav class="mb-5" aria-label="Alphabetical index">
+  <div class="d-flex flex-wrap gap-1">
+    {%- for letter in letters %}
+      <a href="#letter-{{ letter }}" class="btn btn-sm btn-outline-secondary">{{ letter }}</a>
+    {%- endfor %}
+  </div>
+</nav>
+
+{%- set prevLetter = "" %}
+{%- for topic in entityTopics %}
+  {%- set rawFirst = topic.name[0] | upper %}
+  {%- if rawFirst >= "A" and rawFirst <= "Z" %}
+    {%- set firstLetter = rawFirst %}
+  {%- else %}
+    {%- set firstLetter = "#" %}
+  {%- endif %}
+
+  {%- if firstLetter != prevLetter %}
+    {%- if not loop.first %}</dl>{% endif %}
+    <h2 id="letter-{{ firstLetter }}" class="h4 mt-5 mb-3 border-bottom pb-2">{{ firstLetter }}</h2>
+    <dl>
+    {%- set prevLetter = firstLetter %}
+  {%- endif %}
+
+  {%- set tagPosts = collections[topic.name] %}
+
+  <dt class="mb-1 mt-4">
+    <a href="{{ '/topic/' | url }}{{ topic.name | slug }}/" class="text-decoration-none fs-6 fw-semibold">{{ topic.name }}</a>
+    {%- if tagPosts %}<span class="text-muted small ms-2">({{ tagPosts.length }} article{% if tagPosts.length != 1 %}s{% endif %})</span>{% endif %}
+  </dt>
+  {%- if topic.description %}
+    <dd class="text-muted mb-1 ms-0 small">{{ topic.description }}</dd>
+  {%- endif %}
+
+  {%- if loop.last %}</dl>{% endif %}
+{%- endfor %}
+
+<p class="mt-5 text-muted small">See all topics under <a href="{{ '/topics/' | url }}">Topics</a>.</p>
+
+{% endblock %}

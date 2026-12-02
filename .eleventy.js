@@ -48,7 +48,7 @@ module.exports = function(eleventyConfig) {
 
   eleventyConfig.setDataDeepMerge(true);
 
-  const EXCLUDED_TAGS = ["all", "nav", "post", "posts", "book", "books", "article", "articles"];
+  const EXCLUDED_TAGS = ["all", "nav", "post", "posts", "book", "books", "article", "articles", "theme"];
 
   // De-duplicates as well as excludes — Eleventy's data cascade has been seen
   // to double up a post's own tags array for at least one file, and a plain
@@ -58,6 +58,20 @@ module.exports = function(eleventyConfig) {
   }
 
   eleventyConfig.addFilter("filterTagList", filterTagList)
+
+  // Deep-merge doubling also affects theme page arrays (important_people, etc.).
+  // Deduplicates a plain string/number array.
+  eleventyConfig.addFilter("unique", (arr) => [...new Set(arr || [])]);
+  // Deduplicates an array of objects by a named key (e.g. "url" for featured_articles).
+  eleventyConfig.addFilter("uniqueByKey", (arr, key) => {
+    const seen = new Set();
+    return (arr || []).filter(item => {
+      const val = item[key];
+      if (seen.has(val)) return false;
+      seen.add(val);
+      return true;
+    });
+  });
 
   // Same deep-merge doubling can affect the sections array — deduplicate by anchor.
   eleventyConfig.addFilter("uniqueSections", function(sections) {
@@ -92,6 +106,56 @@ module.exports = function(eleventyConfig) {
 
   eleventyConfig.addFilter("findTopic", (topicList, name) => {
     return (topicList || []).find(topic => topic.name === name);
+  });
+
+  // Returns all topics whose entity_type matches the given value (e.g. "people").
+  // Used by entity index pages (src/people.njk, src/places.njk, etc.).
+  eleventyConfig.addFilter("filterByEntityType", (topicList, entityType) => {
+    return (topicList || []).filter(t => t.entity_type === entityType);
+  });
+
+  // Returns the book object whose title matches (case-insensitive).
+  // Used by theme layout to look up book metadata from related_books arrays.
+  eleventyConfig.addFilter("findBook", (booksList, title) => {
+    const lower = (title || "").toLowerCase();
+    return (booksList || []).find(b => (b.title || "").toLowerCase() === lower);
+  });
+
+  // Groups a flat array of tag names into entity-type buckets for the
+  // Subjects section on article edition pages. Returns an array of
+  // { type, label, tags } objects in a fixed display order, omitting empty
+  // buckets. Tags not found in topicList land in an "unclassified" bucket
+  // labelled "Other topics" — these are typically low-frequency tags that
+  // haven't yet been given a description or entity_type in topics.md.
+  eleventyConfig.addFilter("groupTagsByEntityType", (tagNames, topicList) => {
+    const lookup = new Map((topicList || []).map(t => [t.name, t.entity_type || ""]));
+    const buckets = { people: [], places: [], organisations: [], events: [], publications: [], subjects: [], "": [] };
+    for (const name of (tagNames || [])) {
+      const type = lookup.get(name) ?? "";
+      if (!buckets[type]) buckets[type] = [];
+      buckets[type].push(name);
+    }
+    const ORDER = [
+      { type: "people",        label: "People" },
+      { type: "places",        label: "Places" },
+      { type: "organisations", label: "Organisations" },
+      { type: "events",        label: "Events" },
+      { type: "publications",  label: "Publications" },
+      { type: "subjects",      label: "Subjects" },
+      { type: "",              label: "Other topics" },
+    ];
+    return ORDER
+      .filter(({ type }) => buckets[type] && buckets[type].length)
+      .map(({ type, label }) => ({ type, label, tags: buckets[type].slice().sort() }));
+  });
+
+  // Returns theme pages from collections.theme whose related_topics overlap
+  // with the article's tags. Used for "Related themes" onward navigation.
+  eleventyConfig.addFilter("findRelatedThemes", (articleTags, themeCollection) => {
+    const tagSet = new Set(articleTags || []);
+    return (themeCollection || []).filter(theme => {
+      return ((theme.data && theme.data.related_topics) || []).some(t => tagSet.has(t));
+    });
   });
 
   // Auto-populates as new files are added under src/articles/bulletin/ — no
@@ -240,7 +304,7 @@ module.exports = function(eleventyConfig) {
     collection.getAll().forEach(item => {
       if (!item.data.tags) return;
       [...new Set(item.data.tags)]
-        .filter(tag => !['post', 'all', 'book', 'books', 'article', 'articles'].includes(tag))
+        .filter(tag => !['post', 'all', 'book', 'books', 'article', 'articles', 'theme'].includes(tag))
         .forEach(tag => {
           if(typeof tagsObject[tag] === 'undefined') {
             tagsObject[tag] = 1
@@ -351,6 +415,9 @@ module.exports = function(eleventyConfig) {
   // Nunjucks has no built-in string split — used to pull the collection
   // slug out of a page's URL (e.g. "/books/ratbags/..." -> "ratbags").
   eleventyConfig.addFilter("split", (str, delimiter) => (str || "").split(delimiter));
+
+  // Nunjucks has no built-in URL-encoding filter — used for mailto query params.
+  eleventyConfig.addFilter("urlencode", (str) => encodeURIComponent(str || ""));
 
   // Turns a URL slug into a display label — used to derive a "publication"
   // name (e.g. book title) for pages that have no explicit `categories`

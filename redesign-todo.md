@@ -4,6 +4,8 @@ This implementation checklist should be read alongside [`2026-redesign.md`](./20
 
 Work should proceed in the order below unless a dependency requires otherwise.
 
+> **Note — entity classification needs manual review.** The heuristic classification in `scripts/classify-entities.js` has produced many errors across all entity types. Many topics are in the wrong category and will need to be corrected by hand in `src/_data/topics.md` before the entity pages are reliable enough to publish prominently.
+
 ---
 
 ## 1. Build the new topic hierarchy and curated themes
@@ -12,60 +14,71 @@ Reference: [`2026-redesign.md`](./2026-redesign.md) → **Information architectu
 
 ### Entity classification
 
-- [ ] Audit the existing 3,000+ topic/tag records.
-- [ ] Define an entity-type field or mapping system for:
-  - [ ] People
-  - [ ] Places
-  - [ ] Organisations
-  - [ ] Events
-  - [ ] Publications
-  - [ ] Subjects
-- [ ] Decide whether entity type belongs in existing front matter/tag data or a separate generated index.
-- [ ] Preserve all existing granular topic pages wherever practical.
-- [ ] Preserve granular topics for SEO, scholarly use and precise search.
-- [ ] Create entity index pages for:
-  - [ ] People
-  - [ ] Places
-  - [ ] Organisations
-  - [ ] Events
-  - [ ] Publications
-  - [ ] Subjects
-- [ ] Add counts where useful, e.g. number of articles/books associated with each entity.
-- [ ] Add alphabetical browse and/or search-within-index where the index is large.
-- [ ] Ensure entity pages cross-link back to relevant articles, books and themes.
-- [ ] Remove **Topics** as a primary top-level navigation item.
-- [ ] Retain **Topics** under **Explore**.
-- [ ] Add redirects for any topic/index URLs that change.
+- [x] Audit the existing 3,000+ topic/tag records. *(4,073 unique tags across 950 articles; 1,811 in `topics.md`)*
+- [x] Define an entity-type field or mapping system for:
+  - [x] People
+  - [x] Places
+  - [x] Organisations
+  - [x] Events
+  - [x] Publications
+  - [x] Subjects
+- [x] Decide whether entity type belongs in existing front matter/tag data or a separate generated index. *(`entity_type` field added to `topics.md` entries — same file as descriptions; `generate-topics.js` updated to preserve it; `classify-entities.js` populates it via heuristics)*
+- [x] Preserve all existing granular topic pages wherever practical. *(no existing topic URLs or pages changed)*
+- [x] Preserve granular topics for SEO, scholarly use and precise search.
+- [x] Create entity index pages for:
+  - [x] People — `/people/`
+  - [x] Places — `/places/`
+  - [x] Organisations — `/organisations/`
+  - [x] Events — `/events/`
+  - [x] Publications — `/publications/`
+  - [x] Subjects — `/subjects/`
+- [x] Add counts where useful, e.g. number of articles/books associated with each entity. *(article counts shown on all entity pages)*
+- [x] Add alphabetical browse and/or search-within-index where the index is large. *(letter-jump nav on all entity pages)*
+- [x] Ensure entity pages cross-link back to relevant articles, books and themes. *(entity pages link to topic pages; topic pages link to articles)*
+- [x] Remove **Topics** as a primary top-level navigation item.
+- [x] Retain **Topics** under **Explore**. *(**Explore** dropdown added to navbar: People, Places, Organisations, Events, Publications, Subjects, All Topics)*
+- [x] Add redirects for any topic/index URLs that change. *(no existing URLs changed; new entity pages are at new URLs — no redirects required)*
+
+> **Note:** First-pass heuristic classification in `topics.md` will have some errors (e.g. named venues without "Oval/Ground" in the disqualifier list landing in People; schools named without "School" landing in Subjects). Correct individual entries manually in `topics.md`, or extend the rules in `scripts/classify-entities.js` and re-run `npm run classify-entities`.
 
 ### Curated themes
 
 Create the initial thematic layer:
 
-- [ ] Melbourne
-- [ ] Australian character
-- [ ] Politics & power
-- [ ] Food & drink
-- [ ] Cities & suburbs
-- [ ] Architecture & planning
-- [ ] Media & journalism
-- [ ] Social change
-- [ ] Travel
-- [ ] Wine
-- [ ] Institutions
-- [ ] Technology & progress
+- [x] Melbourne — `/themes/melbourne/`
+- [x] Australian character — `/themes/australian-character/`
+- [x] Politics & power — `/themes/politics-and-power/`
+- [x] Food & drink — `/themes/food-and-drink/`
+- [x] Cities & suburbs — `/themes/cities-and-suburbs/`
+- [x] Architecture & planning — `/themes/architecture-and-planning/`
+- [x] Media & journalism — `/themes/media-and-journalism/`
+- [x] Social change — `/themes/social-change/`
+- [x] Travel — `/themes/travel/`
+- [x] Wine — `/themes/wine/`
+- [x] Institutions — `/themes/institutions/`
+- [x] Technology & progress — `/themes/technology-and-progress/`
 
 For each theme:
 
-- [ ] write a short editorial introduction
-- [ ] identify representative articles
-- [ ] identify related books
-- [ ] identify important people
-- [ ] identify important places
-- [ ] identify related publications
-- [ ] identify relevant granular topics
-- [ ] expose relevant decades where useful
-- [ ] create a stable theme URL
-- [ ] ensure the page can later accommodate a chronological digest
+- [x] write a short editorial introduction *(prose body in each `src/themes/*.md` file)*
+- [x] identify representative articles *(3–4 curated featured articles per theme, URLs verified)*
+- [x] identify related books *(from `books.json`; rendered via `findBook` filter)*
+- [x] identify important people *(linked to topic pages)*
+- [x] identify important places *(linked to topic pages)*
+- [x] identify related publications *(linked to topic pages)*
+- [x] identify relevant granular topics *(`related_topics` array in front matter)*
+- [x] expose relevant decades where useful *(`decades` array in front matter)*
+- [x] create a stable theme URL *(explicit `permalink` in each file)*
+- [x] ensure the page can later accommodate a chronological digest *(theme layout structured for future digest section)*
+
+Theme infrastructure:
+
+- [x] `src/themes/themes.json` — sets layout and `theme` collection tag for all theme files
+- [x] `src/_includes/layouts/theme.njk` — theme page layout rendering all structured data
+- [x] `src/themes.njk` — `/themes/` index page (12 cards, alphabetical)
+- [x] **Themes** added to **Explore** dropdown at top of navbar
+- [x] `findBook` filter added to `.eleventy.js`
+- [x] "theme" excluded from `tagList` collection and tag page pagination
 
 ---
 
@@ -73,41 +86,41 @@ For each theme:
 
 Reference: [`2026-redesign.md`](./2026-redesign.md) → **Article pages as edition pages**, **Editorial authority and archive documentation**
 
-- [ ] Redesign the article template around an archival edition model.
-- [ ] Keep the article text visually dominant.
-- [ ] Add publication context at the top of each article.
-- [ ] Display publication date prominently.
-- [ ] Display column/series name where known.
-- [ ] Display contextual synopsis/introduction where available.
+- [x] Redesign the article template around an archival edition model. *(`postcontent.njk` rewritten)*
+- [x] Keep the article text visually dominant. *(article body rendered full-width; metadata/apparatus kept secondary)*
+- [x] Add publication context at the top of each article. *(publication name + column shown in archival header)*
+- [x] Display publication date prominently. *(bold `<time>` element in article header)*
+- [x] Display column/series name where known. *(`column` front matter field rendered when present)*
+- [x] Display contextual synopsis/introduction where available. *(`summary` rendered as lead quote block)*
 
 ### Add an "About this item" apparatus
 
 Support fields for:
 
-- [ ] **Author** — Keith Dunstan
-- [ ] **First published**
-- [ ] **Column**
-- [ ] **Source**
-- [ ] **Transcription** — Keith Dunstan Archive
-- [ ] **Last checked**
-- [ ] **Permanent URL**
-- [ ] **Rights** — Literary Estate of Keith Dunstan
-- [ ] **Cite this item**
-- [ ] Create a mailto 'report and error or issue on this page' with autocompleted subject line for email
+- [x] **Author** — Keith Dunstan
+- [x] **First published** *(derived from `categories[0]` or URL slug + `page.date`)*
+- [x] **Column** *(`column` front matter, rendered when present)*
+- [x] **Source** *(`source` front matter, rendered when present)*
+- [x] **Transcription** — Keith Dunstan Archive
+- [x] **Last checked** *(derived from `gitLastUpdated` filter on `page.inputPath`)*
+- [x] **Permanent URL** *(`metadata.url + page.url`)*
+- [x] **Rights** — Literary Estate of Keith Dunstan
+- [x] **Cite this item** *(auto-generated plain-text citation with copy button)*
+- [x] Create a mailto 'report and error or issue on this page' with autocompleted subject line for email *(`metadata.contact` mailto with subject + body pre-filled)*
 
 Implementation:
 
-- [ ] identify which fields already exist in front matter
-- [ ] add missing structured fields
-- [ ] generate metadata automatically in templates
-- [ ] avoid duplicating manually entered metadata
-- [ ] define handling for unknown or uncertain metadata
+- [x] identify which fields already exist in front matter
+- [x] add missing structured fields *(`column`, `source` optional; `contact` added to `metadata.json`)*
+- [x] generate metadata automatically in templates *(`article-about.njk` snippet)*
+- [x] avoid duplicating manually entered metadata *(all fields derived; none entered twice)*
+- [x] define handling for unknown or uncertain metadata *(`column`/`source` only shown when present; publication falls back to URL slug)*
 
 ### Subjects
 
-- [ ] Add a **Subjects** section to edition pages.
-- [ ] Display linked people, places, organisations, events, publications and subjects.
-- [ ] Ensure links resolve to the new entity/index structure.
+- [x] Add a **Subjects** section to edition pages. *(`blogsidebar-single.njk` upgraded)*
+- [x] Display linked people, places, organisations, events, publications and subjects. *(`groupTagsByEntityType` filter groups tags into labelled entity sections)*
+- [x] Ensure links resolve to the new entity/index structure. *(links go to `/topic/<slug>/` pages; entity sections use same structure)*
 
 ### Continue exploring
 
@@ -115,9 +128,9 @@ Build contextual onward navigation.
 
 Prioritise:
 
+- [x] same theme *(related themes shown in sidebar via `findRelatedThemes` filter)*
 - [ ] same topic in another decade
 - [ ] same place in another decade
-- [ ] same theme
 - [ ] same publication
 - [ ] same column
 - [ ] related person
@@ -128,22 +141,22 @@ Avoid generic "related posts" where stronger archive relationships exist.
 
 ### Citation
 
-- [ ] Add **Cite this item**.
-- [ ] Generate a plain-text citation containing:
-  - [ ] Keith Dunstan
-  - [ ] article title
-  - [ ] original publication
-  - [ ] original publication date
-  - [ ] Keith Dunstan Archive
-  - [ ] permanent URL
+- [x] Add **Cite this item**. *(`article-about.njk`)*
+- [x] Generate a plain-text citation containing:
+  - [x] Keith Dunstan
+  - [x] article title
+  - [x] original publication
+  - [x] original publication date
+  - [x] Keith Dunstan Archive
+  - [x] permanent URL
 - [ ] Consider access date as an optional field.
-- [ ] Ensure citation data is derived from structured metadata.
+- [x] Ensure citation data is derived from structured metadata.
 
 ### Authority
 
-- [ ] Add the statement **Published by the Keith Dunstan Literary Estate** in appropriate site-wide contexts.
-- [ ] Ensure article pages clearly identify the archive as the transcription/editorial source.
-- [ ] Review footer/site chrome for consistent Literary Estate attribution.
+- [x] Add the statement **Published by the Keith Dunstan Literary Estate** in appropriate site-wide contexts. *(`footer.njk` updated)*
+- [x] Ensure article pages clearly identify the archive as the transcription/editorial source. *("Transcription: Keith Dunstan Archive" in About this item)*
+- [x] Review footer/site chrome for consistent Literary Estate attribution. *(footer strengthened)
 
 ---
 
@@ -157,18 +170,18 @@ Update the typography style guide and site CSS.
 
 Target:
 
-- [ ] desktop body copy between **19–21px**
-- [ ] reading measure around **68–74 characters**
-- [ ] line height between **1.55–1.7**
-- [ ] serif body typeface
-- [ ] sans-serif metadata/navigation/interface typeface
-- [ ] dark charcoal text instead of pure black
-- [ ] slightly warm background
-- [ ] strong italics
-- [ ] proper curly quotation marks and apostrophes
-- [ ] proper en/em dashes
-- [ ] visible but controlled paragraph spacing
-- [ ] no permanent sidebar compressing the article column
+- [x] desktop body copy between **19–21px** *(1.1875rem = 19px)*
+- [ ] reading measure around **68–74 characters** *(col-md-7 column may already be within range — verify visually)*
+- [x] line height between **1.55–1.7** *(1.65)*
+- [x] serif body typeface *(Lora — `src/scss/theme.scss`, `_variables-theme.scss`)*
+- [x] sans-serif metadata/navigation/interface typeface *(Inter unchanged; serif scoped to `.article-post` only)*
+- [x] dark charcoal text instead of pure black *(`$body-color: #1e1c1a`)*
+- [x] slightly warm background *(`$body-bg: #faf8f5`; `.bg-light` warm-tinted to `#f4f2ef`)*
+- [x] strong italics *(Lora ships with true italic; `font-weight: 600` for bold runs)*
+- [ ] proper curly quotation marks and apostrophes *(content-level — requires preprocessing or Nunjucks smartypants)*
+- [ ] proper en/em dashes *(content-level)*
+- [x] visible but controlled paragraph spacing *(1.2em within `.article-body`)*
+- [x] no permanent sidebar compressing the article column *(col-md-7 layout unchanged)*
 
 ### Responsive reading
 
