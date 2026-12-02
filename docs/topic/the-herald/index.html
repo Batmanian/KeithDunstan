@@ -1,0 +1,1556 @@
+<!doctype html>
+<html class="h-100" lang="en">
+
+  <head>
+      <script>
+    // Runs synchronously, before first paint, to avoid a flash of the wrong
+    // theme. Toggle click handling lives in snippets/navbar.njk.
+    (function () {
+      var stored = localStorage.getItem('theme');
+      var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-bs-theme', theme);
+    })();
+  </script>
+  <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Topic: The Herald</title>
+<meta name="title" content="Topic: The Herald">
+<meta name="author" content="Keith Dunstan">
+<meta name="description" content="The collected literary works of Keith Dunstan OAM">
+<meta name="generator" content="11straps">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://keithdunstan.org/topic/the-herald/">
+<meta property="og:site_name" content="Keith Dunstan">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="Topic: The Herald">
+<meta property="og:description" content="The collected literary works of Keith Dunstan OAM">
+<meta property="og:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta property="og:image:alt" content="Topic: The Herald">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://keithdunstan.org/topic/the-herald/">
+<meta name="twitter:title" content="Topic: The Herald">
+<meta name="twitter:description" content="The collected literary works of Keith Dunstan OAM">
+<meta name="twitter:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta name="twitter:image:alt" content="Topic: The Herald">
+<link rel="canonical" href="https://keithdunstan.org/topic/the-herald/">
+<meta name="geo.placename" content="Melbourne, Australia">
+<meta name="geo.region" content="AU-VIC">
+
+  <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
+  <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
+  <meta name="HandheldFriendly" content="true"/>
+
+
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+<link rel="manifest" href="/img/site.webmanifest">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-138874430-2');
+</script>
+  <!-- Global site tag (gtag.js) - Google Analytics end-->
+  <link rel="stylesheet" href="/css/theme.min.css">
+
+  </head>
+
+  <body>
+
+    <nav class="navbar navbar-expand-lg navbar-light pt-0">
+  <div class="container">
+    <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item me-1 d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" aria-current="page" href="/">Home</a>
+        </li>
+    <li class="nav-item me-1">
+          <a class="nav-link" href="/articles">Articles</a>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/books">Books</a>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/timeline/">Timeline</a>
+        </li>
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
+          <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
+            <li><a class="dropdown-item" href="/themes/">Themes</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/people/">People</a></li>
+            <li><a class="dropdown-item" href="/places/">Places</a></li>
+            <li><a class="dropdown-item" href="/organisations/">Organisations</a></li>
+            <li><a class="dropdown-item" href="/events/">Events</a></li>
+            <li><a class="dropdown-item" href="/publications/">Publications</a></li>
+            <li><a class="dropdown-item" href="/subjects/">Subjects</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
+          </ul>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/search.html">Search</a>
+        </li>
+
+
+       <!-- <li class="nav-item me-1">
+        <a class="nav-link" href="/blog">Sample Blog</a>
+        </li>-->
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var toggle = document.getElementById('theme-toggle');
+    var sunIcon = document.getElementById('theme-toggle-sun');
+    var moonIcon = document.getElementById('theme-toggle-moon');
+    if (!toggle || !sunIcon || !moonIcon) return;
+
+    var themeColorMeta = document.querySelector('meta[name="theme-color"]');
+
+    function applyIcons(theme) {
+      // Sun is shown in dark mode (click to go light); moon in light mode (click to go dark).
+      sunIcon.style.display = theme === 'dark' ? '' : 'none';
+      moonIcon.style.display = theme === 'dark' ? 'none' : '';
+      if (themeColorMeta) {
+        themeColorMeta.setAttribute('content', theme === 'dark' ? '#212529' : '#ffffff');
+      }
+    }
+
+    applyIcons(document.documentElement.getAttribute('data-bs-theme') || 'light');
+
+    toggle.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-bs-theme', next);
+      localStorage.setItem('theme', next);
+      applyIcons(next);
+    });
+  });
+</script>
+
+
+    <main class="container py-vh-5">
+      <div class="row d-flex justify-content-center">
+        <div class="col-12 col-lg-10 col-xl-8 page-prose">
+          <header>
+      <h1 class="h2 mb-2">Topic: The Herald</h1>
+</header>
+
+
+  
+  
+  
+    <p class="mb-3"><a href="/publications/" class="entity-type-badge text-decoration-none">Publications</a></p>
+  
+  <p class="text-muted mb-1">22 items include the topic of The Herald.</p>
+  <p class="fst-italic text-muted mb-5">The Herald was Melbourne&#39;s evening broadsheet and flagship of the Herald and Weekly Times group, the paper Keith Dunstan joined as a cadet reporter in the late 1940s despite his own father&#39;s warning that journalism led to a hack&#39;s life.</p>
+  <div class="row d-flex justify-content-center">
+  <div class="col-12">
+      <div class="py-4 border-bottom">
+        <a href="/books/the-paddock-that-grew/10-the-return-of-grace/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Return of Grace”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1962-01-01">1962</time>
+        </p>
+
+        <p>W. G. Grace returns with Lord Sheffield&#39;s team in 1891, drawing crowds through the financial depression and renewing disputes over substitutes, umpiring and colonial cricket.</p>
+
+        <a href="/books/the-paddock-that-grew/10-the-return-of-grace/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/adelaide/" class="link-secondary">Adelaide</a>,
+              
+              <a href="/topic/alick-bannerman/" class="link-secondary">Alick Bannerman</a>,
+              
+              <a href="/topic/andrew-stoddart/" class="link-secondary">Andrew Stoddart</a>,
+              
+              <a href="/topic/the-argus/" class="link-secondary">The Argus</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/the-australasian/" class="link-secondary">The Australasian</a>,
+              
+              <a href="/topic/ben-wardill/" class="link-secondary">Ben Wardill</a>,
+              
+              <a href="/topic/botany-bay/" class="link-secondary">Botany Bay</a>,
+              
+              <a href="/topic/charles-bannerman/" class="link-secondary">Charles Bannerman</a>,
+              
+              <a href="/topic/douglas-jardine/" class="link-secondary">Douglas Jardine</a>,
+              
+              <a href="/topic/earl-of-hopetoun/" class="link-secondary">Earl of Hopetoun</a>,
+              
+              <a href="/topic/east-melbourne/" class="link-secondary">East Melbourne</a>,
+              
+              <a href="/topic/fred-spofforth/" class="link-secondary">Fred Spofforth</a>,
+              
+              <a href="/topic/george-giffen/" class="link-secondary">George Giffen</a>,
+              
+              <a href="/topic/george-lohmann/" class="link-secondary">George Lohmann</a>,
+              
+              <a href="/topic/harold-larwood/" class="link-secondary">Harold Larwood</a>,
+              
+              <a href="/topic/harry-boyle/" class="link-secondary">Harry Boyle</a>,
+              
+              <a href="/topic/harry-moses/" class="link-secondary">Harry Moses</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/isaac-isaacs/" class="link-secondary">Isaac Isaacs</a>,
+              
+              <a href="/topic/john-blackham/" class="link-secondary">John Blackham</a>,
+              
+              <a href="/topic/john-james-lyons/" class="link-secondary">John James Lyons</a>,
+              
+              <a href="/topic/john-springthorpe/" class="link-secondary">John Springthorpe</a>,
+              
+              <a href="/topic/lord-sheffield/" class="link-secondary">Lord Sheffield</a>,
+              
+              <a href="/topic/malvern/" class="link-secondary">Malvern</a>,
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
+              
+              <a href="/topic/melbourne-cricket-club/" class="link-secondary">Melbourne Cricket Club</a>,
+              
+              <a href="/topic/melbourne-cricket-ground/" class="link-secondary">Melbourne Cricket Ground</a>,
+              
+              <a href="/topic/melbourne-punch/" class="link-secondary">Melbourne Punch</a>,
+              
+              <a href="/topic/melbourne-university/" class="link-secondary">Melbourne University</a>,
+              
+              <a href="/topic/new-south-wales/" class="link-secondary">New South Wales</a>,
+              
+              <a href="/topic/nicholson-street/" class="link-secondary">Nicholson Street</a>,
+              
+              <a href="/topic/norfolk-island/" class="link-secondary">Norfolk Island</a>,
+              
+              <a href="/topic/princess-theatre/" class="link-secondary">Princess Theatre</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/sarah-bernhardt/" class="link-secondary">Sarah Bernhardt</a>,
+              
+              <a href="/topic/sheffield-shield/" class="link-secondary">Sheffield Shield</a>,
+              
+              <a href="/topic/south-australia/" class="link-secondary">South Australia</a>,
+              
+              <a href="/topic/spencer-street/" class="link-secondary">Spencer Street</a>,
+              
+              <a href="/topic/spencer-street-station/" class="link-secondary">Spencer Street Station</a>,
+              
+              <a href="/topic/syd-gregory/" class="link-secondary">Syd Gregory</a>,
+              
+              <a href="/topic/sydney/" class="link-secondary">Sydney</a>,
+              
+              <a href="/topic/sydney-cricket-ground/" class="link-secondary">Sydney Cricket Ground</a>,
+              
+              <a href="/topic/victoria/" class="link-secondary">Victoria</a>,
+              
+              <a href="/topic/victorian-cricket-association/" class="link-secondary">Victorian Cricket Association</a>,
+              
+              <a href="/topic/w.-g.-grace/" class="link-secondary">W. G. Grace</a>,
+              
+              <a href="/topic/western-australia/" class="link-secondary">Western Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/books/the-paddock-that-grew/11-the-cricketing-nineties/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Cricketing &#39;Nineties”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1962-01-01">1962</time>
+        </p>
+
+        <p>The M.C.C. survives the banking crash through profitable cricket tours, as Albert Trott, Clem Hill, Hugh Trumble and a new generation contest the Ashes.</p>
+
+        <a href="/books/the-paddock-that-grew/11-the-cricketing-nineties/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/adelaide/" class="link-secondary">Adelaide</a>,
+              
+              <a href="/topic/albert-trott/" class="link-secondary">Albert Trott</a>,
+              
+              <a href="/topic/andrew-stoddart/" class="link-secondary">Andrew Stoddart</a>,
+              
+              <a href="/topic/archie-maclaren/" class="link-secondary">Archie Maclaren</a>,
+              
+              <a href="/topic/the-argus/" class="link-secondary">The Argus</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/ben-wardill/" class="link-secondary">Ben Wardill</a>,
+              
+              <a href="/topic/clem-hill/" class="link-secondary">Clem Hill</a>,
+              
+              <a href="/topic/don-bradman/" class="link-secondary">Don Bradman</a>,
+              
+              <a href="/topic/frank-grey-smith/" class="link-secondary">Frank Grey-Smith</a>,
+              
+              <a href="/topic/george-giffen/" class="link-secondary">George Giffen</a>,
+              
+              <a href="/topic/george-hirst/" class="link-secondary">George Hirst</a>,
+              
+              <a href="/topic/h.-h.-stephenson/" class="link-secondary">H. H. Stephenson</a>,
+              
+              <a href="/topic/harry-trott/" class="link-secondary">Harry Trott</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/hugh-trumble/" class="link-secondary">Hugh Trumble</a>,
+              
+              <a href="/topic/jack-hobbs/" class="link-secondary">Jack Hobbs</a>,
+              
+              <a href="/topic/joe-darling/" class="link-secondary">Joe Darling</a>,
+              
+              <a href="/topic/john-blackham/" class="link-secondary">John Blackham</a>,
+              
+              <a href="/topic/john-thomas-hearne/" class="link-secondary">John Thomas Hearne</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/lord-sheffield/" class="link-secondary">Lord Sheffield</a>,
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
+              
+              <a href="/topic/melbourne-cricket-club/" class="link-secondary">Melbourne Cricket Club</a>,
+              
+              <a href="/topic/melbourne-cricket-ground/" class="link-secondary">Melbourne Cricket Ground</a>,
+              
+              <a href="/topic/melbourne-punch/" class="link-secondary">Melbourne Punch</a>,
+              
+              <a href="/topic/monty-noble/" class="link-secondary">Monty Noble</a>,
+              
+              <a href="/topic/new-south-wales/" class="link-secondary">New South Wales</a>,
+              
+              <a href="/topic/queen-victoria/" class="link-secondary">Queen Victoria</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/ranjitsinhji/" class="link-secondary">Ranjitsinhji</a>,
+              
+              <a href="/topic/south-australia/" class="link-secondary">South Australia</a>,
+              
+              <a href="/topic/spencer-street/" class="link-secondary">Spencer Street</a>,
+              
+              <a href="/topic/syd-gregory/" class="link-secondary">Syd Gregory</a>,
+              
+              <a href="/topic/sydney/" class="link-secondary">Sydney</a>,
+              
+              <a href="/topic/sydney-cricket-ground/" class="link-secondary">Sydney Cricket Ground</a>,
+              
+              <a href="/topic/tom-richardson/" class="link-secondary">Tom Richardson</a>,
+              
+              <a href="/topic/victor-trumper/" class="link-secondary">Victor Trumper</a>,
+              
+              <a href="/topic/victoria/" class="link-secondary">Victoria</a>,
+              
+              <a href="/topic/w.-g.-grace/" class="link-secondary">W. G. Grace</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/books/the-paddock-that-grew/5-mr-stephensons-xi-v-melbourne-xviii/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Mr. Stephenson&#39;s XI v. Melbourne XVIII”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1962-01-01">1962</time>
+        </p>
+
+        <p>England&#39;s first touring eleven arrives in 1861, draws an enormous New Year&#39;s Day crowd to the M.C.G. and rewards its enterprising catering promoters with a handsome profit.</p>
+
+        <a href="/books/the-paddock-that-grew/5-mr-stephensons-xi-v-melbourne-xviii/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/the-argus/" class="link-secondary">The Argus</a>,
+              
+              <a href="/topic/bourke-street/" class="link-secondary">Bourke Street</a>,
+              
+              <a href="/topic/brighton/" class="link-secondary">Brighton</a>,
+              
+              <a href="/topic/castlemaine/" class="link-secondary">Castlemaine</a>,
+              
+              <a href="/topic/charles-dickens/" class="link-secondary">Charles Dickens</a>,
+              
+              <a href="/topic/crimean-war/" class="link-secondary">Crimean War</a>,
+              
+              <a href="/topic/east-melbourne/" class="link-secondary">East Melbourne</a>,
+              
+              <a href="/topic/fitzroy/" class="link-secondary">Fitzroy</a>,
+              
+              <a href="/topic/geelong/" class="link-secondary">Geelong</a>,
+              
+              <a href="/topic/george-griffith/" class="link-secondary">George Griffith</a>,
+              
+              <a href="/topic/h.-h.-stephenson/" class="link-secondary">H. H. Stephenson</a>,
+              
+              <a href="/topic/henry-barkly/" class="link-secondary">Henry Barkly</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
+              
+              <a href="/topic/melbourne-cricket-club/" class="link-secondary">Melbourne Cricket Club</a>,
+              
+              <a href="/topic/melbourne-cricket-ground/" class="link-secondary">Melbourne Cricket Ground</a>,
+              
+              <a href="/topic/new-south-wales/" class="link-secondary">New South Wales</a>,
+              
+              <a href="/topic/port-melbourne/" class="link-secondary">Port Melbourne</a>,
+              
+              <a href="/topic/queen-victoria/" class="link-secondary">Queen Victoria</a>,
+              
+              <a href="/topic/richmond/" class="link-secondary">Richmond</a>,
+              
+              <a href="/topic/roger-iddison/" class="link-secondary">Roger Iddison</a>,
+              
+              <a href="/topic/sam-cosstick/" class="link-secondary">Sam Cosstick</a>,
+              
+              <a href="/topic/spiers-and-pond/" class="link-secondary">Spiers and Pond</a>,
+              
+              <a href="/topic/sydney/" class="link-secondary">Sydney</a>,
+              
+              <a href="/topic/tasmania/" class="link-secondary">Tasmania</a>,
+              
+              <a href="/topic/victoria/" class="link-secondary">Victoria</a>,
+              
+              <a href="/topic/william-caffyn/" class="link-secondary">William Caffyn</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/books/the-paddock-that-grew/6-terrible-billy-teaches/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“&#39;Terrible Billy&#39; Teaches”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1962-01-01">1962</time>
+        </p>
+
+        <p>William Caffyn coaches colonial cricketers, Tommy Wills brings an Aboriginal team to the M.C.G., and the ground hosts its first combined public schools sports.</p>
+
+        <a href="/books/the-paddock-that-grew/6-terrible-billy-teaches/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/abbotsford/" class="link-secondary">Abbotsford</a>,
+              
+              <a href="/topic/the-argus/" class="link-secondary">The Argus</a>,
+              
+              <a href="/topic/baron-ferdinand-von-mueller/" class="link-secondary">Baron Ferdinand von Mueller</a>,
+              
+              <a href="/topic/bourke-street/" class="link-secondary">Bourke Street</a>,
+              
+              <a href="/topic/charles-la-trobe/" class="link-secondary">Charles La Trobe</a>,
+              
+              <a href="/topic/charles-lawrence/" class="link-secondary">Charles Lawrence</a>,
+              
+              <a href="/topic/collingwood/" class="link-secondary">Collingwood</a>,
+              
+              <a href="/topic/collins-street/" class="link-secondary">Collins Street</a>,
+              
+              <a href="/topic/denis-compton/" class="link-secondary">Denis Compton</a>,
+              
+              <a href="/topic/dick-a-dick/" class="link-secondary">Dick-a-Dick</a>,
+              
+              <a href="/topic/edward-mills-grace/" class="link-secondary">Edward Mills Grace</a>,
+              
+              <a href="/topic/elizabeth-street/" class="link-secondary">Elizabeth Street</a>,
+              
+              <a href="/topic/flemington/" class="link-secondary">Flemington</a>,
+              
+              <a href="/topic/flemington-racecourse/" class="link-secondary">Flemington Racecourse</a>,
+              
+              <a href="/topic/george-parr/" class="link-secondary">George Parr</a>,
+              
+              <a href="/topic/george-street/" class="link-secondary">George Street</a>,
+              
+              <a href="/topic/h.-h.-stephenson/" class="link-secondary">H. H. Stephenson</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/johnnie-moyes/" class="link-secondary">Johnnie Moyes</a>,
+              
+              <a href="/topic/johnny-mullagh/" class="link-secondary">Johnny Mullagh</a>,
+              
+              <a href="/topic/jolimont/" class="link-secondary">Jolimont</a>,
+              
+              <a href="/topic/julius-caesar-(cricketer)/" class="link-secondary">Julius Caesar (cricketer)</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
+              
+              <a href="/topic/melbourne-cricket-club/" class="link-secondary">Melbourne Cricket Club</a>,
+              
+              <a href="/topic/melbourne-cricket-ground/" class="link-secondary">Melbourne Cricket Ground</a>,
+              
+              <a href="/topic/melbourne-grammar/" class="link-secondary">Melbourne Grammar</a>,
+              
+              <a href="/topic/neil-harvey/" class="link-secondary">Neil Harvey</a>,
+              
+              <a href="/topic/new-south-wales/" class="link-secondary">New South Wales</a>,
+              
+              <a href="/topic/new-zealand/" class="link-secondary">New Zealand</a>,
+              
+              <a href="/topic/princes-bridge/" class="link-secondary">Princes Bridge</a>,
+              
+              <a href="/topic/richmond/" class="link-secondary">Richmond</a>,
+              
+              <a href="/topic/robert-bagot/" class="link-secondary">Robert Bagot</a>,
+              
+              <a href="/topic/sam-cosstick/" class="link-secondary">Sam Cosstick</a>,
+              
+              <a href="/topic/scotch-college/" class="link-secondary">Scotch College</a>,
+              
+              <a href="/topic/spencer-street/" class="link-secondary">Spencer Street</a>,
+              
+              <a href="/topic/spencer-street-station/" class="link-secondary">Spencer Street Station</a>,
+              
+              <a href="/topic/st-kilda/" class="link-secondary">St Kilda</a>,
+              
+              <a href="/topic/swanston-street/" class="link-secondary">Swanston Street</a>,
+              
+              <a href="/topic/sydney/" class="link-secondary">Sydney</a>,
+              
+              <a href="/topic/t.-w.-wills/" class="link-secondary">T. W. Wills</a>,
+              
+              <a href="/topic/toorak/" class="link-secondary">Toorak</a>,
+              
+              <a href="/topic/toorak-road/" class="link-secondary">Toorak Road</a>,
+              
+              <a href="/topic/victoria/" class="link-secondary">Victoria</a>,
+              
+              <a href="/topic/w.-r.-hayman/" class="link-secondary">W. R. Hayman</a>,
+              
+              <a href="/topic/wesley-college/" class="link-secondary">Wesley College</a>,
+              
+              <a href="/topic/william-caffyn/" class="link-secondary">William Caffyn</a>,
+              
+              <a href="/topic/william-haines/" class="link-secondary">William Haines</a>,
+              
+              <a href="/topic/williamstown/" class="link-secondary">Williamstown</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/books/the-paddock-that-grew/9-the-roaring-eighties/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Roaring &#39;Eighties”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1962-01-01">1962</time>
+        </p>
+
+        <p>Boom-time Melbourne gives its cricket club new pavilions, electric lighting experiments and lavish celebrations, while touring teams and football bring both profits and financial risks.</p>
+
+        <a href="/books/the-paddock-that-grew/9-the-roaring-eighties/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/the-age/" class="link-secondary">The Age</a>,
+              
+              <a href="/topic/the-argus/" class="link-secondary">The Argus</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/the-australasian/" class="link-secondary">The Australasian</a>,
+              
+              <a href="/topic/ben-wardill/" class="link-secondary">Ben Wardill</a>,
+              
+              <a href="/topic/billy-midwinter/" class="link-secondary">Billy Midwinter</a>,
+              
+              <a href="/topic/billy-murdoch/" class="link-secondary">Billy Murdoch</a>,
+              
+              <a href="/topic/bourke-street/" class="link-secondary">Bourke Street</a>,
+              
+              <a href="/topic/burke-and-wills/" class="link-secondary">Burke and Wills</a>,
+              
+              <a href="/topic/c.-aubrey-smith/" class="link-secondary">C. Aubrey Smith</a>,
+              
+              <a href="/topic/carbine/" class="link-secondary">Carbine</a>,
+              
+              <a href="/topic/carlton/" class="link-secondary">Carlton</a>,
+              
+              <a href="/topic/charles-bannerman/" class="link-secondary">Charles Bannerman</a>,
+              
+              <a href="/topic/collingwood/" class="link-secondary">Collingwood</a>,
+              
+              <a href="/topic/collins-street/" class="link-secondary">Collins Street</a>,
+              
+              <a href="/topic/daily-telegraph/" class="link-secondary">Daily Telegraph</a>,
+              
+              <a href="/topic/dave-gregory/" class="link-secondary">Dave Gregory</a>,
+              
+              <a href="/topic/donald-wallace/" class="link-secondary">Donald Wallace</a>,
+              
+              <a href="/topic/duke-of-edinburgh/" class="link-secondary">Duke of Edinburgh</a>,
+              
+              <a href="/topic/east-melbourne/" class="link-secondary">East Melbourne</a>,
+              
+              <a href="/topic/elizabeth-street/" class="link-secondary">Elizabeth Street</a>,
+              
+              <a href="/topic/emerald-hill/" class="link-secondary">Emerald Hill</a>,
+              
+              <a href="/topic/exhibition-building/" class="link-secondary">Exhibition Building</a>,
+              
+              <a href="/topic/fitzroy/" class="link-secondary">Fitzroy</a>,
+              
+              <a href="/topic/flemington/" class="link-secondary">Flemington</a>,
+              
+              <a href="/topic/flemington-racecourse/" class="link-secondary">Flemington Racecourse</a>,
+              
+              <a href="/topic/frank-allan/" class="link-secondary">Frank Allan</a>,
+              
+              <a href="/topic/frank-grey-smith/" class="link-secondary">Frank Grey-Smith</a>,
+              
+              <a href="/topic/fred-spofforth/" class="link-secondary">Fred Spofforth</a>,
+              
+              <a href="/topic/george-bonnor/" class="link-secondary">George Bonnor</a>,
+              
+              <a href="/topic/george-giffen/" class="link-secondary">George Giffen</a>,
+              
+              <a href="/topic/george-v/" class="link-secondary">George V</a>,
+              
+              <a href="/topic/gerald-brodribb/" class="link-secondary">Gerald Brodribb</a>,
+              
+              <a href="/topic/harry-boyle/" class="link-secondary">Harry Boyle</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/ivo-bligh/" class="link-secondary">Ivo Bligh</a>,
+              
+              <a href="/topic/james-lillywhite/" class="link-secondary">James Lillywhite</a>,
+              
+              <a href="/topic/john-blackham/" class="link-secondary">John Blackham</a>,
+              
+              <a href="/topic/jolimont/" class="link-secondary">Jolimont</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/lord-harris/" class="link-secondary">Lord Harris</a>,
+              
+              <a href="/topic/lord-hawke/" class="link-secondary">Lord Hawke</a>,
+              
+              <a href="/topic/marylebone-cricket-club/" class="link-secondary">Marylebone Cricket Club</a>,
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
+              
+              <a href="/topic/melbourne-cricket-club/" class="link-secondary">Melbourne Cricket Club</a>,
+              
+              <a href="/topic/melbourne-cricket-ground/" class="link-secondary">Melbourne Cricket Ground</a>,
+              
+              <a href="/topic/melbourne-cup/" class="link-secondary">Melbourne Cup</a>,
+              
+              <a href="/topic/melbourne-football-club/" class="link-secondary">Melbourne Football Club</a>,
+              
+              <a href="/topic/new-south-wales/" class="link-secondary">New South Wales</a>,
+              
+              <a href="/topic/the-oval/" class="link-secondary">The Oval</a>,
+              
+              <a href="/topic/prahran/" class="link-secondary">Prahran</a>,
+              
+              <a href="/topic/prince-edward/" class="link-secondary">Prince Edward</a>,
+              
+              <a href="/topic/richmond/" class="link-secondary">Richmond</a>,
+              
+              <a href="/topic/richmond-paddock/" class="link-secondary">Richmond Paddock</a>,
+              
+              <a href="/topic/robert-bagot/" class="link-secondary">Robert Bagot</a>,
+              
+              <a href="/topic/south-melbourne/" class="link-secondary">South Melbourne</a>,
+              
+              <a href="/topic/spring-street/" class="link-secondary">Spring Street</a>,
+              
+              <a href="/topic/st-kilda/" class="link-secondary">St Kilda</a>,
+              
+              <a href="/topic/sydney/" class="link-secondary">Sydney</a>,
+              
+              <a href="/topic/victoria/" class="link-secondary">Victoria</a>,
+              
+              <a href="/topic/victoria-racing-club/" class="link-secondary">Victoria Racing Club</a>,
+              
+              <a href="/topic/victorian-cricket-association/" class="link-secondary">Victorian Cricket Association</a>,
+              
+              <a href="/topic/w.-g.-grace/" class="link-secondary">W. G. Grace</a>,
+              
+              <a href="/topic/west-melbourne/" class="link-secondary">West Melbourne</a>,
+              
+              <a href="/topic/william-clarke/" class="link-secondary">William Clarke</a>,
+              
+              <a href="/topic/william-salway/" class="link-secondary">William Salway</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/bulletin/1964/when-melbourne-has-4.6-million-people/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“When Melbourne Has 4.6 Million People . . .”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1964-04-18">18 Apr 1964</time>
+        </p>
+
+        <p>Gleefully projects Melbourne&#39;s population overtaking Sydney&#39;s by 1985 using National Cash Register&#39;s computer forecasts, then tours the just-finished National Mutual Centre, briefly Australia&#39;s biggest building, as the latest shot in a decades-long Melbourne-Sydney skyscraper rivalry that began with the ICI Building and the Conzinc Riotinto tower.</p>
+
+        <a href="/articles/bulletin/1964/when-melbourne-has-4.6-million-people/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/collins-street/" class="link-secondary">Collins Street</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/ici-building/" class="link-secondary">ICI Building</a>,
+              
+              <a href="/topic/national-mutual-centre/" class="link-secondary">National Mutual Centre</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/books/sports/11-the-athletic-passion/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Athletic Passion”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1973-01-01">1973</time>
+        </p>
+
+        <p>A history of professional pedestrianism and athletics in Australia, from the colonial &#39;peds&#39; and the great Melbourne-versus-Ireland sprint contests of the 1860s through the careers of Bobby McDonald, Charlie Samuels, Jack Donaldson, Arthur Postle and &#39;Professor&#39; William Miller, to the Olympic triumphs of Marjorie Jackson, Betty Cuthbert, Herb Elliott and the heartbreaking near-misses of Ron Clarke.</p>
+
+        <a href="/books/sports/11-the-athletic-passion/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/1956-olympic-games/" class="link-secondary">1956 Olympic Games</a>,
+              
+              <a href="/topic/arthur-postle/" class="link-secondary">Arthur Postle</a>,
+              
+              <a href="/topic/bendigo/" class="link-secondary">Bendigo</a>,
+              
+              <a href="/topic/betty-cuthbert/" class="link-secondary">Betty Cuthbert</a>,
+              
+              <a href="/topic/bourke-street/" class="link-secondary">Bourke Street</a>,
+              
+              <a href="/topic/carbine/" class="link-secondary">Carbine</a>,
+              
+              <a href="/topic/collins-street/" class="link-secondary">Collins Street</a>,
+              
+              <a href="/topic/e.-h.-flack/" class="link-secondary">E. H. Flack</a>,
+              
+              <a href="/topic/herb-elliott/" class="link-secondary">Herb Elliott</a>,
+              
+              <a href="/topic/hugh-d.-mcintosh/" class="link-secondary">Hugh D. McIntosh</a>,
+              
+              <a href="/topic/jack-donaldson/" class="link-secondary">Jack Donaldson</a>,
+              
+              <a href="/topic/jack-o&#39;hagan/" class="link-secondary">Jack O&#39;Hagan</a>,
+              
+              <a href="/topic/jem-mace/" class="link-secondary">Jem Mace</a>,
+              
+              <a href="/topic/john-landy/" class="link-secondary">John Landy</a>,
+              
+              <a href="/topic/kalgoorlie/" class="link-secondary">Kalgoorlie</a>,
+              
+              <a href="/topic/larry-foley/" class="link-secondary">Larry Foley</a>,
+              
+              <a href="/topic/les-darcy/" class="link-secondary">Les Darcy</a>,
+              
+              <a href="/topic/lithgow/" class="link-secondary">Lithgow</a>,
+              
+              <a href="/topic/maitland/" class="link-secondary">Maitland</a>,
+              
+              <a href="/topic/marjorie-jackson/" class="link-secondary">Marjorie Jackson</a>,
+              
+              <a href="/topic/maureen-caird/" class="link-secondary">Maureen Caird</a>,
+              
+              <a href="/topic/melbourne-cricket-ground/" class="link-secondary">Melbourne Cricket Ground</a>,
+              
+              <a href="/topic/melbourne-grammar/" class="link-secondary">Melbourne Grammar</a>,
+              
+              <a href="/topic/new-york-times/" class="link-secondary">New York Times</a>,
+              
+              <a href="/topic/parramatta/" class="link-secondary">Parramatta</a>,
+              
+              <a href="/topic/percy-cerutty/" class="link-secondary">Percy Cerutty</a>,
+              
+              <a href="/topic/phar-lap/" class="link-secondary">Phar Lap</a>,
+              
+              <a href="/topic/portsea/" class="link-secondary">Portsea</a>,
+              
+              <a href="/topic/princess-theatre/" class="link-secondary">Princess Theatre</a>,
+              
+              <a href="/topic/ralph-doubell/" class="link-secondary">Ralph Doubell</a>,
+              
+              <a href="/topic/roger-bannister/" class="link-secondary">Roger Bannister</a>,
+              
+              <a href="/topic/ron-clarke/" class="link-secondary">Ron Clarke</a>,
+              
+              <a href="/topic/don-bradman/" class="link-secondary">Don Bradman</a>,
+              
+              <a href="/topic/snowy-baker/" class="link-secondary">Snowy Baker</a>,
+              
+              <a href="/topic/stawell/" class="link-secondary">Stawell</a>,
+              
+              <a href="/topic/sun-news-pictorial/" class="link-secondary">Sun News-Pictorial</a>,
+              
+              <a href="/topic/swanston-street/" class="link-secondary">Swanston Street</a>,
+              
+              <a href="/topic/sydney-morning-herald/" class="link-secondary">Sydney Morning Herald</a>,
+              
+              <a href="/topic/the-argus/" class="link-secondary">The Argus</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/victor-trumper/" class="link-secondary">Victor Trumper</a>,
+              
+              <a href="/topic/wangaratta/" class="link-secondary">Wangaratta</a>,
+              
+              <a href="/topic/western-australia/" class="link-secondary">Western Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/books/a-day-in-the-life-of-australia/choosing-a-federal-flag/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Choosing a Federal Flag”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1988-09-02">1988</time>
+        </p>
+
+        <p>The Commonwealth announces the winner of its 1901 flag competition, 32,823 entries strong and shared between five designers, while the Melbourne Herald sulks that its own striped design from 1900 was the better flag.</p>
+
+        <a href="/books/a-day-in-the-life-of-australia/choosing-a-federal-flag/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/annie-dorrington/" class="link-secondary">Annie Dorrington</a>,
+              
+              <a href="/topic/australian-federation-league/" class="link-secondary">Australian Federation League</a>,
+              
+              <a href="/topic/australian-national-flag/" class="link-secondary">Australian National Flag</a>,
+              
+              <a href="/topic/countess-of-hopetoun/" class="link-secondary">Countess of Hopetoun</a>,
+              
+              <a href="/topic/edmund-barton/" class="link-secondary">Edmund Barton</a>,
+              
+              <a href="/topic/edward-vii/" class="link-secondary">Edward VII</a>,
+              
+              <a href="/topic/exhibition-building/" class="link-secondary">Exhibition Building</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/ivor-evans/" class="link-secondary">Ivor Evans</a>,
+              
+              <a href="/topic/james-drake/" class="link-secondary">James Drake</a>,
+              
+              <a href="/topic/papua-new-guinea/" class="link-secondary">Papua New Guinea</a>,
+              
+              <a href="/topic/review-of-reviews/" class="link-secondary">Review of Reviews</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/books/a-day-in-the-life-of-australia/something-for-everyone-at-international-exhibition/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Something for Everyone at International Exhibition”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1988-10-03">1988</time>
+        </p>
+
+        <p>The Marquis of Normanby opens the Melbourne International Exhibition of 1880 in the new Exhibition Building, with 32,000 exhibits from bird cages to blunderbusses, a thousand-voice cantata and a French gallery promising Jules Lefebvre&#39;s painting &#39;Chloe&#39;.</p>
+
+        <a href="/books/a-day-in-the-life-of-australia/something-for-everyone-at-international-exhibition/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/chloe/" class="link-secondary">Chloe</a>,
+              
+              <a href="/topic/exhibition-building/" class="link-secondary">Exhibition Building</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/jules-lefebvre/" class="link-secondary">Jules Lefebvre</a>,
+              
+              <a href="/topic/marquis-of-normanby/" class="link-secondary">Marquis of Normanby</a>,
+              
+              <a href="/topic/melbourne-international-exhibition/" class="link-secondary">Melbourne International Exhibition</a>,
+              
+              <a href="/topic/nicholson-street/" class="link-secondary">Nicholson Street</a>,
+              
+              <a href="/topic/port-phillip-bay/" class="link-secondary">Port Phillip Bay</a>,
+              
+              <a href="/topic/rathdowne-street/" class="link-secondary">Rathdowne Street</a>,
+              
+              <a href="/topic/sydney-international-exhibition/" class="link-secondary">Sydney International Exhibition</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/books/a-day-in-the-life-of-australia/atomic-explosion-at-monte-bello-islands/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Atomic Explosion at Monte Bello Islands”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1988-10-04">1988</time>
+        </p>
+
+        <p>Britain explodes its first atomic bomb in the Monte Bello Islands off Western Australia in October 1952, rattling windows in Onslow, delighting a London press crowing about &#39;Our Bomb&#39;, and narrowly losing a race with the birth of the town&#39;s &#39;atomic baby&#39;.</p>
+
+        <a href="/books/a-day-in-the-life-of-australia/atomic-explosion-at-monte-bello-islands/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/the-argus/" class="link-secondary">The Argus</a>,
+              
+              <a href="/topic/daily-mirror/" class="link-secondary">Daily Mirror</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/mark-oliphant/" class="link-secondary">Mark Oliphant</a>,
+              
+              <a href="/topic/monte-bello-islands/" class="link-secondary">Monte Bello Islands</a>,
+              
+              <a href="/topic/onslow/" class="link-secondary">Onslow</a>,
+              
+              <a href="/topic/operation-hurricane/" class="link-secondary">Operation Hurricane</a>,
+              
+              <a href="/topic/robert-menzies/" class="link-secondary">Robert Menzies</a>,
+              
+              <a href="/topic/sun-news-pictorial/" class="link-secondary">Sun News-Pictorial</a>,
+              
+              <a href="/topic/sydney-university/" class="link-secondary">Sydney University</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/books/a-day-in-the-life-of-australia/alice-meets-her-match-in-veno/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Alice Meets her Match in Veno”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1988-10-07">1988</time>
+        </p>
+
+        <p>Sydney&#39;s champion Veno beats Victoria&#39;s mare Alice Hawthorne by three lengths in a 1000-sovereign match race at Flemington in October 1857, before up to 20,000 people, deflating a young colony desperate to prove itself superior to New South Wales.</p>
+
+        <a href="/books/a-day-in-the-life-of-australia/alice-meets-her-match-in-veno/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/alice-hawthorne/" class="link-secondary">Alice Hawthorne</a>,
+              
+              <a href="/topic/andrew-chirnside/" class="link-secondary">Andrew Chirnside</a>,
+              
+              <a href="/topic/bell&#39;s-life-in-victoria/" class="link-secondary">Bell&#39;s Life in Victoria</a>,
+              
+              <a href="/topic/flemington-racecourse/" class="link-secondary">Flemington Racecourse</a>,
+              
+              <a href="/topic/george-higgerson/" class="link-secondary">George Higgerson</a>,
+              
+              <a href="/topic/george-rowe/" class="link-secondary">George Rowe</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/melbourne-jockey-club/" class="link-secondary">Melbourne Jockey Club</a>,
+              
+              <a href="/topic/new-south-wales/" class="link-secondary">New South Wales</a>,
+              
+              <a href="/topic/veno/" class="link-secondary">Veno</a>,
+              
+              <a href="/topic/western-district/" class="link-secondary">Western District</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/books/a-day-in-the-life-of-australia/judge-flouts-convention-bicycling-on-circuit/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Judge Flouts Convention Bicycling on Circuit”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1988-10-11">1988</time>
+        </p>
+
+        <p>Supreme Court judge Hartley Williams, president of the Melbourne Bicycle Club, scandalises the legal profession in October 1883 by riding his new &#39;safety&#39; bicycle around the Western District on circuit, met by bicycle guards of honour in every town.</p>
+
+        <a href="/books/a-day-in-the-life-of-australia/judge-flouts-convention-bicycling-on-circuit/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/ballarat/" class="link-secondary">Ballarat</a>,
+              
+              <a href="/topic/camperdown/" class="link-secondary">Camperdown</a>,
+              
+              <a href="/topic/collins-street/" class="link-secondary">Collins Street</a>,
+              
+              <a href="/topic/flemington-racecourse/" class="link-secondary">Flemington Racecourse</a>,
+              
+              <a href="/topic/hamilton/" class="link-secondary">Hamilton</a>,
+              
+              <a href="/topic/hartley-williams/" class="link-secondary">Hartley Williams</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/horsham/" class="link-secondary">Horsham</a>,
+              
+              <a href="/topic/melbourne-bicycle-club/" class="link-secondary">Melbourne Bicycle Club</a>,
+              
+              <a href="/topic/melbourne-cricket-ground/" class="link-secondary">Melbourne Cricket Ground</a>,
+              
+              <a href="/topic/presbyterian-church/" class="link-secondary">Presbyterian Church</a>,
+              
+              <a href="/topic/robert-bagot/" class="link-secondary">Robert Bagot</a>,
+              
+              <a href="/topic/stawell/" class="link-secondary">Stawell</a>,
+              
+              <a href="/topic/supreme-court-of-victoria/" class="link-secondary">Supreme Court of Victoria</a>,
+              
+              <a href="/topic/victoria-racing-club/" class="link-secondary">Victoria Racing Club</a>,
+              
+              <a href="/topic/warrnambool/" class="link-secondary">Warrnambool</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/books/a-day-in-the-life-of-australia/say-something-nice-about-canberra/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Say Something Nice about Canberra”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1988-10-13">1988</time>
+        </p>
+
+        <p>A 1946 round-up of everything Australians found to sneer at in their national capital, from buses that were yesterday&#39;s and a maze of roads built for the petrol supply, to a Melbourne politician&#39;s joke that the CRIMEA memorial&#39;s inscription applied equally to Canberra.</p>
+
+        <a href="/books/a-day-in-the-life-of-australia/say-something-nice-about-canberra/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/the-argus/" class="link-secondary">The Argus</a>,
+              
+              <a href="/topic/canberra/" class="link-secondary">Canberra</a>,
+              
+              <a href="/topic/clive-turnbull/" class="link-secondary">Clive Turnbull</a>,
+              
+              <a href="/topic/crimean-war/" class="link-secondary">Crimean War</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/robert-burns/" class="link-secondary">Robert Burns</a>,
+              
+              <a href="/topic/william-gladstone/" class="link-secondary">William Gladstone</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/books/a-day-in-the-life-of-australia/comet-flashes-out-of-the-sky/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Comet Flashes out of the Sky”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1988-10-25">1988</time>
+        </p>
+
+        <p>C.W.A. Scott and Tom Campbell Black win the 1934 MacRobertson Centenary Air Race from London to Melbourne in their red DH.88 Comet, crossing the line at Flemington in just under three days after limping across the Timor Sea on one engine.</p>
+
+        <a href="/books/a-day-in-the-life-of-australia/comet-flashes-out-of-the-sky/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/c.-w.-a.-scott/" class="link-secondary">C. W. A. Scott</a>,
+              
+              <a href="/topic/daily-mail/" class="link-secondary">Daily Mail</a>,
+              
+              <a href="/topic/flemington-racecourse/" class="link-secondary">Flemington Racecourse</a>,
+              
+              <a href="/topic/florence-desmond/" class="link-secondary">Florence Desmond</a>,
+              
+              <a href="/topic/harold-gengoult-smith/" class="link-secondary">Harold Gengoult Smith</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/laverton/" class="link-secondary">Laverton</a>,
+              
+              <a href="/topic/macpherson-robertson/" class="link-secondary">Macpherson Robertson</a>,
+              
+              <a href="/topic/macrobertson-air-race/" class="link-secondary">MacRobertson Air Race</a>,
+              
+              <a href="/topic/tom-campbell-black/" class="link-secondary">Tom Campbell Black</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/books/a-day-in-the-life-of-australia/squizzy-taylor-is-dead/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Squizzy Taylor is Dead”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1988-10-28">1988</time>
+        </p>
+
+        <p>Melbourne gangster Squizzy Taylor and his rival &#39;Snowy&#39; Cutmore shoot each other dead in a Carlton bedroom in October 1927, the bloody end of a long vendetta, and the newspapers line up to call Taylor a swaggering criminal fop with the cowardice of a sneak.</p>
+
+        <a href="/books/a-day-in-the-life-of-australia/squizzy-taylor-is-dead/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/the-argus/" class="link-secondary">The Argus</a>,
+              
+              <a href="/topic/barkly-street/" class="link-secondary">Barkly Street</a>,
+              
+              <a href="/topic/carlton/" class="link-secondary">Carlton</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/john-cutmore/" class="link-secondary">John Cutmore</a>,
+              
+              <a href="/topic/richmond/" class="link-secondary">Richmond</a>,
+              
+              <a href="/topic/squizzy-taylor/" class="link-secondary">Squizzy Taylor</a>,
+              
+              <a href="/topic/st-kilda/" class="link-secondary">St Kilda</a>,
+              
+              <a href="/topic/st-vincent&#39;s-hospital/" class="link-secondary">St Vincent&#39;s Hospital</a>,
+              
+              <a href="/topic/sun-news-pictorial/" class="link-secondary">Sun News-Pictorial</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/books/a-day-in-the-life-of-australia/honest-i-was-a-riot/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“&#39;Honest, I was a Riot&#39;”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1988-11-24">1988</time>
+        </p>
+
+        <p>Roy &#39;Mo&#39; Rene, the Adelaide-born Harry Van der Sluys who became Australia&#39;s greatest and bluest clown, is buried in Sydney in November 1954, mourned by half of show business and remembered for &#39;Strike me lucky!&#39;, &#39;You little trimmer!&#39; and the grease-paint whisker.</p>
+
+        <a href="/books/a-day-in-the-life-of-australia/honest-i-was-a-riot/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/adelaide/" class="link-secondary">Adelaide</a>,
+              
+              <a href="/topic/benjamin-fuller/" class="link-secondary">Benjamin Fuller</a>,
+              
+              <a href="/topic/george-robey/" class="link-secondary">George Robey</a>,
+              
+              <a href="/topic/grock/" class="link-secondary">Grock</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/julian-rose/" class="link-secondary">Julian Rose</a>,
+              
+              <a href="/topic/nat-phillips/" class="link-secondary">Nat Phillips</a>,
+              
+              <a href="/topic/new-zealand/" class="link-secondary">New Zealand</a>,
+              
+              <a href="/topic/princess-theatre/" class="link-secondary">Princess Theatre</a>,
+              
+              <a href="/topic/queenie-paul/" class="link-secondary">Queenie Paul</a>,
+              
+              <a href="/topic/roy-rene/" class="link-secondary">Roy Rene</a>,
+              
+              <a href="/topic/sadie-gale/" class="link-secondary">Sadie Gale</a>,
+              
+              <a href="/topic/sydney/" class="link-secondary">Sydney</a>,
+              
+              <a href="/topic/theatre-royal/" class="link-secondary">Theatre Royal</a>,
+              
+              <a href="/topic/woollahra/" class="link-secondary">Woollahra</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/books/a-day-in-the-life-of-australia/shock-and-grief-greet-abdication/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Shock and Grief greet Abdication”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1988-12-12">1988</time>
+        </p>
+
+        <p>Australia wakes in December 1936 to the news that Edward VIII has abdicated to marry Wallis Simpson, with Prime Minister Joe Lyons bidding him farewell on the wireless, Smith&#39;s Weekly mourning a calamity and the Bulletin dismissing it all as &#39;LUV&#39;.</p>
+
+        <a href="/books/a-day-in-the-life-of-australia/shock-and-grief-greet-abdication/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/the-age/" class="link-secondary">The Age</a>,
+              
+              <a href="/topic/the-bulletin/" class="link-secondary">The Bulletin</a>,
+              
+              <a href="/topic/canberra/" class="link-secondary">Canberra</a>,
+              
+              <a href="/topic/edward-viii/" class="link-secondary">Edward VIII</a>,
+              
+              <a href="/topic/george-pearce/" class="link-secondary">George Pearce</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/joe-lyons/" class="link-secondary">Joe Lyons</a>,
+              
+              <a href="/topic/queen-elizabeth-ii/" class="link-secondary">Queen Elizabeth II</a>,
+              
+              <a href="/topic/smith&#39;s-weekly/" class="link-secondary">Smith&#39;s Weekly</a>,
+              
+              <a href="/topic/wallis-simpson/" class="link-secondary">Wallis Simpson</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/books/a-day-in-the-life-of-australia/one-survives-steamer-sinking/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“One Survives Steamer Sinking”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1988-12-28">1988</time>
+        </p>
+
+        <p>The coastal steamer Alert founders off Cape Schanck in a Christmas gale in December 1893, drowning fourteen of the fifteen aboard, and the cook Robert Ponting survives a night clinging to a cabin door before a St Bernard warms him back to life on the beach at Sorrento.</p>
+
+        <a href="/books/a-day-in-the-life-of-australia/one-survives-steamer-sinking/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/albert-park/" class="link-secondary">Albert Park</a>,
+              
+              <a href="/topic/bairnsdale/" class="link-secondary">Bairnsdale</a>,
+              
+              <a href="/topic/cape-schanck/" class="link-secondary">Cape Schanck</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/port-phillip-heads/" class="link-secondary">Port Phillip Heads</a>,
+              
+              <a href="/topic/sorrento/" class="link-secondary">Sorrento</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/books/no-brains-at-all/10-apits/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“APITS”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1990-11-11">1990</time>
+        </p>
+
+        <p>On taking over &quot;A Place in the Sun,&quot; the Sun News-Pictorial&#39;s daily column he would write for the next 27 years, transforming APITS from an inherited institution into his own voice.</p>
+
+        <a href="/books/no-brains-at-all/10-apits/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/6-oclock-swill/" class="link-secondary">6 Oclock swill</a>,
+              
+              <a href="/topic/the-age/" class="link-secondary">The Age</a>,
+              
+              <a href="/topic/allan-wilkie/" class="link-secondary">Allan Wilkie</a>,
+              
+              <a href="/topic/anti-football-league/" class="link-secondary">Anti-Football League</a>,
+              
+              <a href="/topic/brian-fitzpatrick/" class="link-secondary">Brian Fitzpatrick</a>,
+              
+              <a href="/topic/collins-street/" class="link-secondary">Collins Street</a>,
+              
+              <a href="/topic/nellie-melba/" class="link-secondary">Nellie Melba</a>,
+              
+              <a href="/topic/douglas-wilkie/" class="link-secondary">Douglas Wilkie</a>,
+              
+              <a href="/topic/eastern-market/" class="link-secondary">Eastern Market</a>,
+              
+              <a href="/topic/ernie-sigley/" class="link-secondary">Ernie Sigley</a>,
+              
+              <a href="/topic/frank-daly/" class="link-secondary">Frank Daly</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/j.-stewart-legge/" class="link-secondary">J. Stewart Legge</a>,
+              
+              <a href="/topic/jeff-hook/" class="link-secondary">Jeff Hook</a>,
+              
+              <a href="/topic/kooyong/" class="link-secondary">Kooyong</a>,
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
+              
+              <a href="/topic/melbourne-architecture/" class="link-secondary">Melbourne Architecture</a>,
+              
+              <a href="/topic/melbourne-cup/" class="link-secondary">Melbourne Cup</a>,
+              
+              <a href="/topic/melbourne-heritage/" class="link-secondary">Melbourne Heritage</a>,
+              
+              <a href="/topic/melbourne-hotels/" class="link-secondary">Melbourne Hotels</a>,
+              
+              <a href="/topic/michael-davie/" class="link-secondary">Michael Davie</a>,
+              
+              <a href="/topic/noel-hawken/" class="link-secondary">Noel Hawken</a>,
+              
+              <a href="/topic/keith-murdoch/" class="link-secondary">Keith Murdoch</a>,
+              
+              <a href="/topic/south-yarra/" class="link-secondary">South Yarra</a>,
+              
+              <a href="/topic/sun-news-pictorial/" class="link-secondary">Sun News-Pictorial</a>,
+              
+              <a href="/topic/whelan-the-wrecker/" class="link-secondary">Whelan the Wrecker</a>,
+              
+              <a href="/topic/young-and-jacksons-hotel/" class="link-secondary">Young and Jacksons Hotel</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/books/no-brains-at-all/14-the-virus/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The virus”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1990-11-11">1990</time>
+        </p>
+
+        <p>From ghost-writing hangings and murders for radio&#39;s &quot;D24&quot; crime series to the giddy arrival of his first hardback book, &quot;The Paddock That Grew,&quot; in 1962, and a publisher who admitted he&#39;d never read one of his own titles.</p>
+
+        <a href="/books/no-brains-at-all/14-the-virus/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/the-age/" class="link-secondary">The Age</a>,
+              
+              <a href="/topic/barry-humphries/" class="link-secondary">Barry Humphries</a>,
+              
+              <a href="/topic/brian-breheny/" class="link-secondary">Brian Breheny</a>,
+              
+              <a href="/topic/colin-bednall/" class="link-secondary">Colin Bednall</a>,
+              
+              <a href="/topic/crawford-productions/" class="link-secondary">Crawford Productions</a>,
+              
+              <a href="/topic/d24/" class="link-secondary">D24</a>,
+              
+              <a href="/topic/gtv9/" class="link-secondary">GTV9</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/hg-wells/" class="link-secondary">HG Wells</a>,
+              
+              <a href="/topic/los-angeles/" class="link-secondary">Los Angeles</a>,
+              
+              <a href="/topic/max-suich/" class="link-secondary">Max Suich</a>,
+              
+              <a href="/topic/melbourne-cricket-club/" class="link-secondary">Melbourne Cricket Club</a>,
+              
+              <a href="/topic/phillip-garrett/" class="link-secondary">Phillip Garrett</a>,
+              
+              <a href="/topic/squizzy-taylor/" class="link-secondary">Squizzy Taylor</a>,
+              
+              <a href="/topic/william-dunstan-vc/" class="link-secondary">William Dunstan VC</a>,
+              
+              <a href="/topic/wowsers/" class="link-secondary">Wowsers</a>,
+              
+              <a href="/topic/writing-for-television/" class="link-secondary">Writing for Television</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/books/no-brains-on-tuesday/3-goodbye-to-the-daily-at-dawn/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Goodbye to the Daily at Dawn”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1991-01-01">1991</time>
+        </p>
+
+        <p>A eulogy for the Sun News-Pictorial on its 1990 merger into the Herald Sun, recalling the Sun-Herald rivalry Keith Dunstan grew up inside as the son of the Sun&#39;s General Manager, and the newsroom rituals lost with it, from the DRUM of the presses to bylines that had to be earned.</p>
+
+        <a href="/books/no-brains-on-tuesday/3-goodbye-to-the-daily-at-dawn/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/herald-sun/" class="link-secondary">Herald Sun</a>,
+              
+              <a href="/topic/keith-murdoch/" class="link-secondary">Keith Murdoch</a>,
+              
+              <a href="/topic/sun-news-pictorial/" class="link-secondary">Sun News-Pictorial</a>,
+              
+              <a href="/topic/william-dunstan-vc/" class="link-secondary">William Dunstan VC</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-age/oh-for-the-daily-thud-on-my-lawn/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Oh, for the daily thud on my lawn”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="2012-06-21">21 Jun 2012</time>
+        </p>
+
+        <p>A tribute to the ritual of reading a printed daily newspaper in bed each morning, tracing Keith Dunstan&#39;s own newspaper family history against the decades-long death toll of Melbourne mastheads and Rupert Murdoch&#39;s prediction that print itself would be gone by 2020.</p>
+
+        <a href="/articles/the-age/oh-for-the-daily-thud-on-my-lawn/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/the-argus/" class="link-secondary">The Argus</a>,
+              
+              <a href="/topic/the-bulletin/" class="link-secondary">The Bulletin</a>,
+              
+              <a href="/topic/east-malvern/" class="link-secondary">East Malvern</a>,
+              
+              <a href="/topic/the-herald/" class="link-secondary">The Herald</a>,
+              
+              <a href="/topic/herald-and-weekly-times/" class="link-secondary">Herald and Weekly Times</a>,
+              
+              <a href="/topic/rupert-murdoch/" class="link-secondary">Rupert Murdoch</a>,
+              
+              <a href="/topic/tandberg/" class="link-secondary">Tandberg</a>
+          </p>
+        
+      </div>
+    
+  </div>
+</div>
+
+
+  <br>
+  <p>See <a href="/topics/">all topics</a> or browse by <a href="/people/">People</a>, <a href="/places/">Places</a>, <a href="/organisations/">Organisations</a>, <a href="/events/">Events</a>, <a href="/publications/">Publications</a> and <a href="/subjects/">Subjects</a>.</p>
+
+
+
+
+        </div>
+      </div>
+    </main>
+
+    <footer class="container">
+      <div class="row border-top py-5">
+  <div class="col-12">
+    <p class="text-center text-muted">
+      <img src="/img/keith.png" alt="Image of Keith Dunstan" width="60" height="60" class="mt-1 me-3 rounded-circle mb-3">
+      <br><strong class="d-block mb-1">Published by the Keith Dunstan Literary Estate</strong>
+      <small>Keith Dunstan Archive &mdash; a digital edition of the collected journalism and books of Keith Dunstan OAM</small>
+      <br><br>
+      <small>
+        <a href="/about/" class="link-secondary">About this archive</a>
+        &ensp;&middot;&ensp;
+        <a href="/licence/" class="link-secondary">Rights &amp; reuse</a>
+      </small>
+      <br><br>
+      <small>&copy; Literary Estate of Keith Dunstan. Works by Keith Dunstan are published under a <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license" class="link-secondary">Creative Commons Attribution&ndash;NonCommercial&ndash;NoDerivatives 4.0 International Licence</a>.</small>
+    </p>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const yearElement = document.getElementById('copyright-year');
+    if (yearElement) {
+      const currentYear = new Date().getFullYear();
+      yearElement.textContent = '1962-' + currentYear;
+    }
+  });
+</script>
+<script>
+  // Site-wide link behaviour: external links open in a new tab, internal
+  // links stay in the current tab. Runs on every rendered anchor rather than
+  // requiring target="_blank" to be hand-added to templates and the ~170
+  // markdown content files (including the Trove source link appended to
+  // every transcribed article), so new content gets correct behaviour
+  // automatically.
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href]').forEach(function (link) {
+      const href = link.getAttribute('href');
+      if (!href || href.charAt(0) === '#' || /^(mailto|tel|javascript):/i.test(href)) {
+        return;
+      }
+      let url;
+      try {
+        url = new URL(href, window.location.href);
+      } catch (e) {
+        return;
+      }
+      if (url.hostname && url.hostname !== window.location.hostname) {
+        link.setAttribute('target', '_blank');
+        const rel = new Set((link.getAttribute('rel') || '').split(/\s+/).filter(Boolean));
+        rel.add('noopener');
+        link.setAttribute('rel', Array.from(rel).join(' '));
+      } else {
+        link.removeAttribute('target');
+      }
+    });
+  });
+</script>
+<script src="/js/bootstrap.bundle.min.js"></script>
+
+    </footer>
+
+  </body>
+
+</html>
