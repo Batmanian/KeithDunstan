@@ -1,0 +1,1449 @@
+<!doctype html>
+<html class="h-100" lang="en">
+
+  <head>
+      <script>
+    // Runs synchronously, before first paint, to avoid a flash of the wrong
+    // theme. Toggle click handling lives in snippets/navbar.njk.
+    (function () {
+      var stored = localStorage.getItem('theme');
+      var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-bs-theme', theme);
+    })();
+  </script>
+  <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organisations</title>
+<meta name="title" content="Organisations">
+<meta name="author" content="Keith Dunstan">
+<meta name="description" content="The collected literary works of Keith Dunstan OAM">
+<meta name="generator" content="11straps">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://keithdunstan.org/organisations/">
+<meta property="og:site_name" content="Keith Dunstan">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="Organisations">
+<meta property="og:description" content="The collected literary works of Keith Dunstan OAM">
+<meta property="og:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta property="og:image:alt" content="Organisations">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://keithdunstan.org/organisations/">
+<meta name="twitter:title" content="Organisations">
+<meta name="twitter:description" content="The collected literary works of Keith Dunstan OAM">
+<meta name="twitter:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta name="twitter:image:alt" content="Organisations">
+<link rel="canonical" href="https://keithdunstan.org/organisations/">
+<meta name="geo.placename" content="Melbourne, Australia">
+<meta name="geo.region" content="AU-VIC">
+
+  <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
+  <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
+  <meta name="HandheldFriendly" content="true"/>
+
+
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+<link rel="manifest" href="/img/site.webmanifest">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-138874430-2');
+</script>
+  <!-- Global site tag (gtag.js) - Google Analytics end-->
+  <link rel="stylesheet" href="/css/theme.min.css">
+
+  </head>
+
+  <body>
+
+    <nav class="navbar navbar-expand-lg navbar-light pt-0">
+  <div class="container">
+    <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item me-1 d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" aria-current="page" href="/">Home</a>
+        </li>
+    <li class="nav-item me-1">
+          <a class="nav-link" href="/articles">Articles</a>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/books">Books</a>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/timeline/">Timeline</a>
+        </li>
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
+          <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
+            <li><a class="dropdown-item" href="/themes/">Themes</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/people/">People</a></li>
+            <li><a class="dropdown-item" href="/places/">Places</a></li>
+            <li><a class="dropdown-item" href="/organisations/">Organisations</a></li>
+            <li><a class="dropdown-item" href="/events/">Events</a></li>
+            <li><a class="dropdown-item" href="/publications/">Publications</a></li>
+            <li><a class="dropdown-item" href="/subjects/">Subjects</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
+          </ul>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/search.html">Search</a>
+        </li>
+
+
+       <!-- <li class="nav-item me-1">
+        <a class="nav-link" href="/blog">Sample Blog</a>
+        </li>-->
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var toggle = document.getElementById('theme-toggle');
+    var sunIcon = document.getElementById('theme-toggle-sun');
+    var moonIcon = document.getElementById('theme-toggle-moon');
+    if (!toggle || !sunIcon || !moonIcon) return;
+
+    var themeColorMeta = document.querySelector('meta[name="theme-color"]');
+
+    function applyIcons(theme) {
+      // Sun is shown in dark mode (click to go light); moon in light mode (click to go dark).
+      sunIcon.style.display = theme === 'dark' ? '' : 'none';
+      moonIcon.style.display = theme === 'dark' ? 'none' : '';
+      if (themeColorMeta) {
+        themeColorMeta.setAttribute('content', theme === 'dark' ? '#212529' : '#ffffff');
+      }
+    }
+
+    applyIcons(document.documentElement.getAttribute('data-bs-theme') || 'light');
+
+    toggle.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-bs-theme', next);
+      localStorage.setItem('theme', next);
+      applyIcons(next);
+    });
+  });
+</script>
+
+
+    <main class="container py-vh-5">
+      <div class="row d-flex justify-content-center">
+        <div class="col-12 col-lg-10 col-xl-8 page-prose">
+          <header>
+      <h1 class="h2 mb-2">Organisations</h1>
+</header>
+
+
+
+<p class="text-muted mb-4">223 organisations mentioned in Keith Dunstan's writing. Jump to a letter or scroll to browse.</p>
+
+<nav class="mb-5" aria-label="Alphabetical index">
+  <div class="d-flex flex-wrap gap-1">
+      <a href="#letter-#" class="btn btn-sm btn-outline-secondary">#</a>
+      <a href="#letter-A" class="btn btn-sm btn-outline-secondary">A</a>
+      <a href="#letter-B" class="btn btn-sm btn-outline-secondary">B</a>
+      <a href="#letter-C" class="btn btn-sm btn-outline-secondary">C</a>
+      <a href="#letter-D" class="btn btn-sm btn-outline-secondary">D</a>
+      <a href="#letter-E" class="btn btn-sm btn-outline-secondary">E</a>
+      <a href="#letter-F" class="btn btn-sm btn-outline-secondary">F</a>
+      <a href="#letter-G" class="btn btn-sm btn-outline-secondary">G</a>
+      <a href="#letter-H" class="btn btn-sm btn-outline-secondary">H</a>
+      <a href="#letter-I" class="btn btn-sm btn-outline-secondary">I</a>
+      <a href="#letter-J" class="btn btn-sm btn-outline-secondary">J</a>
+      <a href="#letter-K" class="btn btn-sm btn-outline-secondary">K</a>
+      <a href="#letter-L" class="btn btn-sm btn-outline-secondary">L</a>
+      <a href="#letter-M" class="btn btn-sm btn-outline-secondary">M</a>
+      <a href="#letter-N" class="btn btn-sm btn-outline-secondary">N</a>
+      <a href="#letter-O" class="btn btn-sm btn-outline-secondary">O</a>
+      <a href="#letter-P" class="btn btn-sm btn-outline-secondary">P</a>
+      <a href="#letter-Q" class="btn btn-sm btn-outline-secondary">Q</a>
+      <a href="#letter-R" class="btn btn-sm btn-outline-secondary">R</a>
+      <a href="#letter-S" class="btn btn-sm btn-outline-secondary">S</a>
+      <a href="#letter-T" class="btn btn-sm btn-outline-secondary">T</a>
+      <a href="#letter-U" class="btn btn-sm btn-outline-secondary">U</a>
+      <a href="#letter-V" class="btn btn-sm btn-outline-secondary">V</a>
+      <a href="#letter-W" class="btn btn-sm btn-outline-secondary">W</a>
+      <a href="#letter-X" class="btn btn-sm btn-outline-secondary">X</a>
+      <a href="#letter-Y" class="btn btn-sm btn-outline-secondary">Y</a>
+      <a href="#letter-Z" class="btn btn-sm btn-outline-secondary">Z</a>
+  </div>
+</nav>
+    <h2 id="letter-#" class="h4 mt-5 mb-3 border-bottom pb-2">#</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/24th-field-regiment/" class="text-decoration-none fs-6 fw-semibold">2/4th Field Regiment</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The 2/4th Field Regiment was an Australian artillery unit raised in Melbourne in 1940 that served in the Middle East, Syria and New Guinea during the Second World War; Keith Dunstan&#39;s brother Bill was an original member.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/29th-division/" class="text-decoration-none fs-6 fw-semibold">29th Division</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The 29th Division was the British regular army division whose landing at Cape Helles in April 1915 opened the Gallipoli campaign.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/7th-battalion/" class="text-decoration-none fs-6 fw-semibold">7th Battalion</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The 7th Battalion was an Australian infantry unit that fought at Gallipoli, including the desperate defence of the captured trenches at Lone Pine in August 1915, where four of its men, including Keith Dunstan&#39;s father William Dunstan, won the Victoria Cross.</dd></dl>
+    <h2 id="letter-A" class="h4 mt-5 mb-3 border-bottom pb-2">A</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/air-training-corps/" class="text-decoration-none fs-6 fw-semibold">Air Training Corps</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Air Training Corps was a wartime youth organisation set up in 1941 to prepare teenage boys for RAAF service, giving cadets like Keith Dunstan priority in the call-up when they turned eighteen.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/all-nippon-airlines-(ana)/" class="text-decoration-none fs-6 fw-semibold">All Nippon Airlines (ANA)</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">All Nippon Airways is Japan&#39;s largest airline, formed in 1957 from a merger of two small domestic carriers; Keith Dunstan and a travelling companion once boarded the wrong ANA flight in Japan and nearly ended up in Hokkaido.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/all-saints-winery/" class="text-decoration-none fs-6 fw-semibold">All Saints Winery</a><span class="text-muted small ms-2">(7 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">All Saints is a historic winery at Wahgunyah in Victoria&#39;s Rutherglen region, founded in 1864 by Scottish immigrants George Sutherland Smith and John Banks, whose castellated cellar building is now run by successive generations of the Sutherland Smith family.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/amp-building/" class="text-decoration-none fs-6 fw-semibold">AMP Building</a><span class="text-muted small ms-2">(5 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The AMP Building in central Sydney was singled out by British architectural critic J. M. Richards in the late 1960s as a horror and an ugly kind of building too prominent for a sophisticated city, a verdict Keith Dunstan recorded in &#39;Knockers&#39; as one of the more memorably wounding external verdicts on Sydney&#39;s built environment.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/anti-football-league/" class="text-decoration-none fs-6 fw-semibold">Anti-Football League</a><span class="text-muted small ms-2">(9 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Anti Football League was a tongue-in-cheek club Keith Dunstan founded in his newspaper column in 1967 for Melburnians weary of the city&#39;s football obsession, which went on to raise large sums for charity through stunts like anti-Grand-Final tickets and its annual Wilkie Medal.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/art-gallery-of-new-south-wales/" class="text-decoration-none fs-6 fw-semibold">Art Gallery of New South Wales</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Art Gallery of New South Wales employed Daniel Thomas, whose figures on Australian art purchases featured in the controversy over Victoria&#39;s acquisition of La Mort du Pere.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/athenaeum-club/" class="text-decoration-none fs-6 fw-semibold">Athenaeum Club</a><span class="text-muted small ms-2">(5 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Athenaeum Club is a private Melbourne gentlemen&#39;s club founded in the nineteenth century as a meeting place for the city&#39;s professional and business elite, whose members included stockbroker and Land Boom chronicler George Meudell.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/australasian-electric-light-power-and-storage-company/" class="text-decoration-none fs-6 fw-semibold">Australasian Electric Light, Power and Storage Company</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Australasian Electric Light, Power and Storage Company, represented by Sir Julius Vogel, lit Melbourne&#39;s Spencer Street Station with arc and incandescent lamps in 1882.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/australian-academy-of-investigation/" class="text-decoration-none fs-6 fw-semibold">Australian Academy of Investigation</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Australian Academy of Investigation was a Collins Street school for private detectives run by former Melbourne CIB man John Langham, which advertised a 15-phase course covering process serving, fingerprints and divorce surveillance, and which Keith Dunstan enrolled in for a 1964 Bulletin column.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/australian-and-new-zealand-army-corps/" class="text-decoration-none fs-6 fw-semibold">Australian and New Zealand Army Corps</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Australian and New Zealand Army Corps, the Anzacs, fought at Gallipoli in 1915 and gave its name to the national day of remembrance.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/australian-ballet/" class="text-decoration-none fs-6 fw-semibold">Australian Ballet</a><span class="text-muted small ms-2">(3 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Australian Ballet supplied the dancers for Rudolph Nureyev&#39;s film of &#39;Don Quixote&#39;, made in former Essendon airport hangars in 1972.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/australian-broadcasting-commission/" class="text-decoration-none fs-6 fw-semibold">Australian Broadcasting Commission</a><span class="text-muted small ms-2">(6 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Australian Broadcasting Commission (now Corporation) is Australia&#39;s government-funded national broadcaster, established in 1932 on the model of Britain&#39;s BBC; Keith Dunstan recalled how, in the culturally cringing Australia of his youth, its announcers were expected to speak with English accents.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/australian-federation-league/" class="text-decoration-none fs-6 fw-semibold">Australian Federation League</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Australian Federation League was the campaign body for federation of the colonies, which in 1893 floated an early, unsuccessful national flag under the slogan &#39;One People... One Destiny... One Flag&#39;.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/australian-football-league/" class="text-decoration-none fs-6 fw-semibold">Australian Football League</a><span class="text-muted small ms-2">(3 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Australian Football League, renamed in 1990 from the Victorian Football League it grew out of, is Australian Rules football&#39;s national governing body and premier competition, whose relentless year-round coverage and coaching sackings Keith Dunstan mined as fresh grievances for his old Anti-Football League.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/australian-hotels-association/" class="text-decoration-none fs-6 fw-semibold">Australian Hotels Association</a><span class="text-muted small ms-2">(5 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Australian Hotels Association is the licensed trade&#39;s industry lobby, which spent the early 1960s pushing Victoria&#39;s Chief Secretary for later bar hours and separate cocktail lounges, incremental wins Keith Dunstan chronicled as the slow unwinding of the six o&#39;clock swill.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/australian-journalists-association/" class="text-decoration-none fs-6 fw-semibold">Australian Journalists Association</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Australian Journalists&#39; Association, founded in 1910, was the trade union and professional body representing Australian reporters and editors for most of the twentieth century, before merging into the Media, Entertainment and Arts Alliance in the 1990s.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/australian-mutual-provident-society/" class="text-decoration-none fs-6 fw-semibold">Australian Mutual Provident Society</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Australian Mutual Provident Society, known as AMP, was Australia&#39;s largest life insurer, whose 1966 announcement of a 37-storey Melbourne headquarters on the St. James building site set off a fresh round in the city&#39;s skyscraper rivalry with Sydney.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/australian-railways-union/" class="text-decoration-none fs-6 fw-semibold">Australian Railways Union</a><span class="text-muted small ms-2">(3 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Australian Railways Union, formed in 1920 from a merger of state-based railway unions, represented rail workers for much of the twentieth century; Keith Dunstan recalled its Victorian secretary as courteous in person, despite being denounced by newspaper editors and politicians as a dangerous radical.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/australian-soccer-federation/" class="text-decoration-none fs-6 fw-semibold">Australian Soccer Federation</a>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Australian Soccer Federation was the national governing body for association football in Australia in the 1960s, whose controversial selection of an almost entirely New South Wales-based team to face the touring Everton club in 1964 provoked outrage from Victorian soccer fans and earned the squad the nickname &quot;the Kelly Gang&quot;.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/australian-tourist-commission/" class="text-decoration-none fs-6 fw-semibold">Australian Tourist Commission</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Australian Tourist Commission was the federal government body established to promote Australia as a travel destination, receiving $1,750,000 a year in government funding in the late 1960s and targeting North America and Japan as its key markets.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/australian-wool-board/" class="text-decoration-none fs-6 fw-semibold">Australian Wool Board</a><span class="text-muted small ms-2">(3 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Australian Wool Board was the industry body that promoted Australian wool nationally and internationally, including organising fashion parades on the competing TAA and Ansett-ANA proving flights of the Boeing 727 around Australia in 1964.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/australian-workers&#39;-union/" class="text-decoration-none fs-6 fw-semibold">Australian Workers&#39; Union</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Australian Workers&#39; Union, or AWU, is one of Australia&#39;s oldest general unions, representing workers across shearing, mining, construction and other industries, and a key participant in industrial disputes at the Melbourne Cricket Ground in the mid-1980s over the building of the MCG lights and the Victorian Gallery of Sport.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/austrian-club/" class="text-decoration-none fs-6 fw-semibold">Austrian Club</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Austrian Club of Melbourne is the social and cultural hub for the city&#39;s Austrian community, which Walter Hauser, one of the Vienna Mozart Boys&#39; Choir singers stranded in Melbourne by the outbreak of war in 1939, served as secretary for ten years and president for two.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/avoca-football-club/" class="text-decoration-none fs-6 fw-semibold">Avoca Football Club</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Avoca Football Club in Tasmania&#39;s Fingal Valley organised an annual June wallaby shoot, charging two dollars a head, whose gruesome 1967 front-page photograph of a shooter clubbing a wallaby to death on a rock prompted national outrage, as Keith Dunstan recorded in &#39;Sports&#39;.</dd></dl>
+    <h2 id="letter-B" class="h4 mt-5 mb-3 border-bottom pb-2">B</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/bank-of-victoria/" class="text-decoration-none fs-6 fw-semibold">Bank of Victoria</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Bank of Victoria was a nineteenth-century colonial bank whose Bendigo branch was managed by the father of writer George Meudell, who himself worked there as a young clerk before the bank was swept up in the financial collapse of the 1890s.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/barwon-heads-golf-club/" class="text-decoration-none fs-6 fw-semibold">Barwon Heads Golf Club</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Barwon Heads Golf Club is a golf club on the Bellarine Peninsula near Geelong, where Keith Dunstan recalled a splendid buffet lunch as one of the great Sunday-outing treats during his boarding years at Geelong Grammar.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/batman-treaty-re-enactment-association/" class="text-decoration-none fs-6 fw-semibold">Batman Treaty Re-enactment Association</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Batman Treaty Re-enactment Association was a Melbourne historical group that in July 1963 proposed a compromise recognising both John Batman and John Pascoe Fawkner as co-founders of Melbourne, with Batman as founder and Fawkner as father of the settlement.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/beaumaris-zoo/" class="text-decoration-none fs-6 fw-semibold">Beaumaris Zoo</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Beaumaris Zoo was the Hobart City Council&#39;s zoo on the Domain, where the last known thylacine in captivity died in September 1936.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/beer-appreciation-society-of-australia/" class="text-decoration-none fs-6 fw-semibold">Beer Appreciation Society of Australia</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Beer Appreciation Society of Australia (BASA) was a Melbourne drinking club founded in 1962 by ABC staff members who met weekly to taste and discuss beer with the same rigour usually applied to wine, expanding to a Templestowe chapter in 1966 and organising the first Australian beer festival in March 1968.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/bellevue-hotel-brisbane/" class="text-decoration-none fs-6 fw-semibold">Bellevue Hotel Brisbane</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Bellevue Hotel was a cast-iron Brisbane pub opposite Parliament House, famed for its gracious furniture and park views, that was closed, turned into rooms for MPs and eventually demolished, an act of civic vandalism Keith Dunstan mourned in 1972 as one of a string of losses stripping Brisbane of its architectural character.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/bible-union-of-victoria/" class="text-decoration-none fs-6 fw-semibold">Bible Union of Victoria</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Bible Union of Victoria was a Protestant lobby group whose president and secretary wrote to the Age in 1964 opposing Chief Secretary Arthur Rylah&#39;s suggestion that theatres might open on Sundays, insisting the Government&#39;s duty was to uphold the law of God.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/bicycle-victoria/" class="text-decoration-none fs-6 fw-semibold">Bicycle Victoria</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Bicycle Victoria is the state&#39;s peak cycling advocacy body, whose figures on the rising share of commuter cyclists heading into Melbourne at peak hour Keith Dunstan cited in his case for a London-style congestion tax.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/block-arcade/" class="text-decoration-none fs-6 fw-semibold">Block Arcade</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Block Arcade is the ornate 1890s shopping arcade between Collins and Elizabeth Streets in Melbourne, built on the site of the George and George emporium destroyed in the 1889 fire.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/blue-ribbon-league/" class="text-decoration-none fs-6 fw-semibold">Blue Ribbon League</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Blue Ribbon League was a nineteenth-century total abstinence movement whose members wore a blue ribbon, among them the coffee palace champion James Munro.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/board-of-works/" class="text-decoration-none fs-6 fw-semibold">Board of Works</a><span class="text-muted small ms-2">(8 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne and Metropolitan Board of Works was the statutory authority responsible for the city&#39;s water, sewerage and drainage until its 1992 abolition, a utility Keith Dunstan reached for as the archetypal big organisation that would leave you on hold to hideous music.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/botanical-hotel/" class="text-decoration-none fs-6 fw-semibold">Botanical Hotel</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Botanical Hotel in Domain Road, South Yarra, was where Etienne de Mestre stabled Archer before the first Melbourne Cup in 1861.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/bp-australia/" class="text-decoration-none fs-6 fw-semibold">BP Australia</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">BP Australia Ltd. built a $30 million oil refinery at Crib Point on Westernport Bay in 1966, the first major industrial breakthrough that opened the bay to regular tanker traffic and set off a land price surge of up to 1000 percent in the surrounding area.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/british-hotel/" class="text-decoration-none fs-6 fw-semibold">British Hotel</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The British Hotel was an early hotel in William Street, Melbourne, a landmark in reports of the great Yarra flood of 1844.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/bureau-of-meteorology/" class="text-decoration-none fs-6 fw-semibold">Bureau of Meteorology</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Bureau of Meteorology is Australia&#39;s national weather service, which in 1962 reversed its long resistance to naming cyclones, following American practice in giving them female names drawn from lists prepared three years in advance by its cyclone warning officers.</dd></dl>
+    <h2 id="letter-C" class="h4 mt-5 mb-3 border-bottom pb-2">C</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/cabrini-hospital/" class="text-decoration-none fs-6 fw-semibold">Cabrini Hospital</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Cabrini Hospital is a Catholic private hospital in Malvern, where Walter Hauser, one of the Vienna Mozart Boys&#39; Choir singers stranded in Melbourne by the outbreak of war in 1939, died after a long illness in 2012.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/capitol-theatre/" class="text-decoration-none fs-6 fw-semibold">Capitol Theatre</a><span class="text-muted small ms-2">(4 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Capitol Theatre on Swanston Street was Walter Burley Griffin&#39;s 1924 movie palace, the first true de-luxe cinema in the Southern Hemisphere, famous for a prism-and-cube ceiling of 4500 coloured lights designed by his wife Marion Mahony, and its closure as a cinema in 1964 Keith Dunstan mourned even as architects campaigned to save it.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/carlton-football-club/" class="text-decoration-none fs-6 fw-semibold">Carlton Football Club</a><span class="text-muted small ms-2">(13 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Carlton Football Club is the Melbourne VFL/AFL club whose navy blue colours Keith Dunstan noted as shared by Anglican Archbishop David Penman, one of two Melbourne archbishops with a pronounced football allegiance.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/christian-anti-smoking-league/" class="text-decoration-none fs-6 fw-semibold">Christian Anti-Smoking League</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Christian Anti-Smoking League was a church-affiliated temperance body whose bid for formal recognition within the Methodist church was narrowly defeated at the 1939 Sydney Conference, a defeat Keith Dunstan cited in &#39;Wowsers&#39; as the moment the anti-smoking crusade lost its momentum within Australian churches.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/church-of-christ/" class="text-decoration-none fs-6 fw-semibold">Church of Christ</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Church of Christ is a Protestant Christian denomination with a strong Victorian presence in the nineteenth century; the congregation at Montrose built a classic weatherboard church in 1909, which outgrew its building and sold it in the 1980s to Hildegard Kamphausen of Chateau Wyuna, who had it moved two and a half kilometres to Mt Evelyn and converted into a wedding chapel.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/civic-group/" class="text-decoration-none fs-6 fw-semibold">Civic Group</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Civic Group controlled Melbourne City Council&#39;s mayoral succession in 1972, choosing its candidate in a private Sunday-night meeting before the formal announcement.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/cleopatra-theatre/" class="text-decoration-none fs-6 fw-semibold">Cleopatra Theatre</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Cleopatra Theatre was Hoyts&#39; gold-draped 1964 renaming of Melbourne&#39;s old Paramount/Lyceum cinema for the belated local premiere of &#39;Cleopatra&#39;, a building that had already been renamed after nearly every big show it hosted since opening in 1915.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/collingwood-football-club/" class="text-decoration-none fs-6 fw-semibold">Collingwood Football Club</a><span class="text-muted small ms-2">(12 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Collingwood Football Club, the Magpies, is the VFL/AFL club from Melbourne&#39;s inner north, whose supporters released clipped magpies onto the MCG at the 1956 Grand Final before watching their side thrashed by Melbourne.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/commonwealth-bank/" class="text-decoration-none fs-6 fw-semibold">Commonwealth Bank</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Commonwealth Bank was the federal government&#39;s own bank, so little consulted in 1949 that it learned of the devaluation of the Australian pound only after the decision had been made.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/commonwealth-police/" class="text-decoration-none fs-6 fw-semibold">Commonwealth Police</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Commonwealth Police was the federal police force Billy Hughes founded in 1917 after Queensland police refused to arrest the man who pelted him with eggs at Warwick.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/courage-brewery/" class="text-decoration-none fs-6 fw-semibold">Courage Brewery</a><span class="text-muted small ms-2">(6 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Courage Brewery was the British-owned brewery that opened its Broadmeadows plant in 1968 to challenge Carlton and United Breweries; Keith Dunstan followed its costly and largely unsuccessful campaign — Crest, Colonial Ale, the Tankard, draught in cans, litre bottles, and finally footballer-decorated aluminium cans — to crack the Melbourne beer market.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/cruising-yacht-club-of-australia/" class="text-decoration-none fs-6 fw-semibold">Cruising Yacht Club of Australia</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Cruising Yacht Club of Australia organised the Sydney-Hobart yacht race, whose prestige Keith Dunstan contrasted with the new Melbourne-to-Hobart race in 1972.</dd></dl>
+    <h2 id="letter-D" class="h4 mt-5 mb-3 border-bottom pb-2">D</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/david-jones/" class="text-decoration-none fs-6 fw-semibold">David Jones</a><span class="text-muted small ms-2">(6 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">David Jones is Australia&#39;s oldest department store chain, founded in Sydney in 1838, whose scale Keith Dunstan invoked alongside Coles Myer as the kind of corporate giant a scrappy small shop could only dream of rivalling.</dd></dl>
+    <h2 id="letter-E" class="h4 mt-5 mb-3 border-bottom pb-2">E</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/eastern-market/" class="text-decoration-none fs-6 fw-semibold">Eastern Market</a><span class="text-muted small ms-2">(8 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Eastern Market was Melbourne&#39;s raucous nineteenth-century produce and bric-a-brac bazaar, home over the decades to phrenologists, dancing ducks and a fortune-teller called Madame Zinga Lee, before its site was cleared to build the Southern Cross Hotel that Keith Dunstan toured on its 1962 opening.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/elizabethan-trust/" class="text-decoration-none fs-6 fw-semibold">Elizabethan Trust</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Elizabethan Theatre Trust was an Australian performing arts organisation established in 1954 to promote professional opera, theatre and ballet, whose floridly written 1968 opera season brochure became Keith Dunstan&#39;s prime exhibit in a celebration of the blurb as an art form.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/elizabethan-trust-orchestra/" class="text-decoration-none fs-6 fw-semibold">Elizabethan Trust Orchestra</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Elizabethan Trust Orchestra recorded the music played on set during the Melbourne filming of Nureyev&#39;s &#39;Don Quixote&#39; in 1972.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/essendon-airport/" class="text-decoration-none fs-6 fw-semibold">Essendon Airport</a><span class="text-muted small ms-2">(12 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Essendon Airport was Melbourne&#39;s main airport before Tullamarine opened in 1970, a place Keith Dunstan noted the truly desperate for Sunday entertainment could at least go and watch the aeroplanes.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/essendon-football-club/" class="text-decoration-none fs-6 fw-semibold">Essendon Football Club</a><span class="text-muted small ms-2">(8 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Essendon Football Club, the &#39;Bombers&#39;, is the VFL/AFL club based in Melbourne&#39;s northern suburb of Essendon, whose red-and-black colours Catholic Archbishop Frank Little invoked to prove his credentials when appointed in 1986, noting an Archbishop who wore Essendon colours needed no other introduction to his flock.</dd></dl>
+    <h2 id="letter-F" class="h4 mt-5 mb-3 border-bottom pb-2">F</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/fitzroy-football-club/" class="text-decoration-none fs-6 fw-semibold">Fitzroy Football Club</a><span class="text-muted small ms-2">(9 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Fitzroy Football Club was one of the Victorian Football League&#39;s foundation clubs, based in the inner-Melbourne suburb of Fitzroy, which eventually merged with the Brisbane Bears in 1996 to form the Brisbane Lions.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/fitzroy-gardens/" class="text-decoration-none fs-6 fw-semibold">Fitzroy Gardens</a><span class="text-muted small ms-2">(8 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Fitzroy Gardens is a Melbourne public park in East Melbourne where the philanthropist Russell Grimwade re-erected Captain Cook&#39;s cottage, shipped from Great Ayton in Yorkshire in 1934, prompting a lively Sydney-Melbourne dispute about what Cook had to do with Melbourne, as Keith Dunstan recounted in &#39;Knockers&#39;.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/flemington-racecourse/" class="text-decoration-none fs-6 fw-semibold">Flemington Racecourse</a><span class="text-muted small ms-2">(31 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Flemington Racecourse is home to the Melbourne Cup and the Victoria Racing Club, and the venue Keith Dunstan reported from during Queen Elizabeth II&#39;s 1963 visit, when the VRC banned television cameras only to see attendance fall well short of the Queen Mother&#39;s earlier, televised meeting.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/footscray-football-club/" class="text-decoration-none fs-6 fw-semibold">Footscray Football Club</a><span class="text-muted small ms-2">(4 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Footscray Football Club (later the Western Bulldogs) was a working-class VFL club based in Melbourne&#39;s west whose captain-coach Ted Whitten, &#39;Mr Football&#39;, was one of the game&#39;s most celebrated figures.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/furneaux-group/" class="text-decoration-none fs-6 fw-semibold">Furneaux Group</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Furneaux Group is the archipelago of islands in Bass Strait between Victoria and Tasmania, historically famous for its sealing and mutton-bird industries, and a focus of the wildlife exploitation Keith Dunstan examined in &#39;Sports&#39;.</dd></dl>
+    <h2 id="letter-G" class="h4 mt-5 mb-3 border-bottom pb-2">G</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/gas-and-fuel-corporation/" class="text-decoration-none fs-6 fw-semibold">Gas and Fuel Corporation</a>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Gas and Fuel Corporation of Victoria was the state-owned gas utility, cited by Keith Dunstan in 1968 as a late but enthusiastic convert to the necktie culture, producing its own staff tie to rank alongside Qantas, TAA, and the major Melbourne hospitals.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/geelong-college/" class="text-decoration-none fs-6 fw-semibold">Geelong College</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Geelong College is a private school on the Bellarine Peninsula whose rowing crews competed in the annual Head of the River, and whose 1955 win was celebrated so enthusiastically that one supporter tried to swim the Barwon River and nearly drowned.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/geelong-football-club/" class="text-decoration-none fs-6 fw-semibold">Geelong Football Club</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Geelong Football Club, the Cats, is the VFL/AFL club from the city of Geelong on Port Phillip Bay.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/geelong-grammar/" class="text-decoration-none fs-6 fw-semibold">Geelong Grammar</a><span class="text-muted small ms-2">(19 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Geelong Grammar is the elite Anglican boarding school on Victoria&#39;s Bellarine Peninsula where Keith Dunstan boarded from 1939 through a rigid prefect hierarchy at Francis Brown House, and which decades later became briefly famous as the school Prince Charles attended at its bush campus, Timbertop.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/geelong-grammar-school/" class="text-decoration-none fs-6 fw-semibold">Geelong Grammar School</a><span class="text-muted small ms-2">(14 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Geelong Grammar School is the elite Anglican boarding school on Victoria&#39;s Bellarine Peninsula where Keith Dunstan boarded from 1939 through a rigid prefect hierarchy, and which decades later became briefly famous as the school Prince Charles attended at its bush campus, Timbertop.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/great-white-fleet/" class="text-decoration-none fs-6 fw-semibold">Great White Fleet</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Great White Fleet was the name given to the sixteen white-painted American battleships sent on a world cruise by President Theodore Roosevelt in 1907-09, whose arrival in Melbourne in August 1908 drew the largest single-day crowd in the city&#39;s history.</dd></dl>
+    <h2 id="letter-H" class="h4 mt-5 mb-3 border-bottom pb-2">H</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/hammerson-group/" class="text-decoration-none fs-6 fw-semibold">Hammerson Group</a>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Hammerson Group was an English property developer which in 1966 was negotiating to build a 16-storey office building on the Swanston and Collins Street corner that the Melbourne City Council belatedly wanted to purchase for a civic square.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/hardware-club/" class="text-decoration-none fs-6 fw-semibold">Hardware Club</a>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Hardware Club was a Melbourne private club whose membership fell from 900 at its peak to roughly a third of that after the end of six o&#39;clock closing made it more convenient for members to drink at their local pub.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/hawthorn-football-club/" class="text-decoration-none fs-6 fw-semibold">Hawthorn Football Club</a><span class="text-muted small ms-2">(6 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Hawthorn Football Club, the Hawks, is one of the oldest clubs in the Victorian Football League, based in the inner-Melbourne suburb of Hawthorn and famous in the 1970s for full-forward Peter Hudson, whose name was scrawled into a church sign as the answer to &#39;What would you do if God came to Hawthorn today?&#39;.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/heidelberg-school/" class="text-decoration-none fs-6 fw-semibold">Heidelberg School</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Heidelberg School was a circle of Australian painters active in the 1880s and 1890s, centred on the Melbourne suburb of Heidelberg, whose outdoor, impressionistic depictions of the Australian bush and coast established a dominant visual idiom for Australian art; its leading figures included Arthur Streeton, Tom Roberts, Charles Conder and Frederick McCubbin.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/her-majestys-theatre/" class="text-decoration-none fs-6 fw-semibold">Her Majestys Theatre</a><span class="text-muted small ms-2">(8 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Her Majesty&#39;s Theatre is one of Melbourne&#39;s grand old playhouses, home to &#39;My Fair Lady&#39;&#39;s long-running, near-3-million-ticket Australian season that Keith Dunstan covered as a genuine box-office phenomenon.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/hotel-australia/" class="text-decoration-none fs-6 fw-semibold">Hotel Australia</a><span class="text-muted small ms-2">(5 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Hotel Australia on Collins Street was one of Melbourne&#39;s grand old hotels, host to a football-themed Grand Final night in its Gold Room and, decades later, to Keith Dunstan&#39;s own wedding-night stay on the way home from his honeymoon.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/hotel-canberra/" class="text-decoration-none fs-6 fw-semibold">Hotel Canberra</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Hotel Canberra was the federal capital&#39;s principal hotel, where James Scullin and his wife stayed after he became prime minister in 1929.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/hotel-windsor/" class="text-decoration-none fs-6 fw-semibold">Hotel Windsor</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Hotel Windsor is Melbourne&#39;s grand Spring Street hotel, once James Munro&#39;s teetotal Grand Coffee Palace, which regained its licence in 1920.</dd></dl>
+    <h2 id="letter-I" class="h4 mt-5 mb-3 border-bottom pb-2">I</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/inner-temple/" class="text-decoration-none fs-6 fw-semibold">Inner Temple</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Inner Temple is one of the four London Inns of Court, where Robert Wardell and William Charles Wentworth trained together for the bar before sailing to Sydney on the same ship.</dd></dl>
+    <h2 id="letter-J" class="h4 mt-5 mb-3 border-bottom pb-2">J</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/john-curtin-hotel/" class="text-decoration-none fs-6 fw-semibold">John Curtin Hotel</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The John Curtin Hotel is a Carlton pub where Keith Dunstan kept a mate in the police Wireless Patrol topped up with beer, in exchange for the ever-changing numerical code broadcast over the D24 police radio band.</dd></dl>
+    <h2 id="letter-K" class="h4 mt-5 mb-3 border-bottom pb-2">K</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/king&#39;s-school/" class="text-decoration-none fs-6 fw-semibold">King&#39;s School</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The King&#39;s School in Parramatta, Sydney, is one of Australia&#39;s oldest and most prestigious independent schools, cited by education writer John McLaren as one of the elite institutions, alongside Geelong Grammar, that formed the pinnacle of the Australian private school hierarchy.</dd></dl>
+    <h2 id="letter-L" class="h4 mt-5 mb-3 border-bottom pb-2">L</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/la-trobe-library/" class="text-decoration-none fs-6 fw-semibold">La Trobe Library</a><span class="text-muted small ms-2">(5 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The La Trobe Library&#39;s 1969 exhibition &#39;Sporting Life in Victoria&#39; inspired Keith Dunstan to write Sports and supplied much of the historical research and imagery behind the book.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/liquor-royal-commission/" class="text-decoration-none fs-6 fw-semibold">Liquor Royal Commission</a>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Liquor Royal Commission was the Victorian government inquiry into the liquor trade in the early 1960s, before which S. Wynn and Co.&#39;s David Wynn gave evidence about the scale of home winemaking, estimating Victoria&#39;s 20,000 amateur wine families were producing a million gallons a year.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/loreto-federation/" class="text-decoration-none fs-6 fw-semibold">Loreto Federation</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Loreto Federation of Australia was an organisation of Loreto old girls and supporters whose president joined the Victorian Federation of Catholic Mothers in calling for bikinis to be banned from bayside beaches in 1964.</dd></dl>
+    <h2 id="letter-M" class="h4 mt-5 mb-3 border-bottom pb-2">M</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/mainline-corporation/" class="text-decoration-none fs-6 fw-semibold">Mainline Corporation</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Mainline Corporation was excavating Melbourne&#39;s Collins Place development in 1972, providing a grand spectacle of trucks and loaders for the city&#39;s dedicated hole watchers.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/margaret-court/" class="text-decoration-none fs-6 fw-semibold">Margaret Court</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Margaret Court was a dominant, famously efficient Australian tennis champion whose cool professionalism Keith Dunstan contrasted with the warmer public adoration given to her rival Evonne Goolagong.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/marylebone-cricket-club/" class="text-decoration-none fs-6 fw-semibold">Marylebone Cricket Club</a><span class="text-muted small ms-2">(5 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Marylebone Cricket Club governed English cricket and its laws for much of the game&#39;s history, and stood opposite Australia&#39;s Board of Control during disputes from early tours to Bodyline.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-and-hobson&#39;s-bay-railway/" class="text-decoration-none fs-6 fw-semibold">Melbourne and Hobson&#39;s Bay Railway</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne and Hobson&#39;s Bay Railway was Australia&#39;s first steam railway, running from Flinders Street to Sandridge (Port Melbourne) from September 1854.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-and-metropolitan-board-of-works/" class="text-decoration-none fs-6 fw-semibold">Melbourne and Metropolitan Board of Works</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne and Metropolitan Board of Works ran Melbourne&#39;s water supply and sewerage from 1891, and was blamed for the empty mains in the 1909 Williamstown fire.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-and-metropolitan-tramways-board/" class="text-decoration-none fs-6 fw-semibold">Melbourne and Metropolitan Tramways Board</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne and Metropolitan Tramways Board ran Melbourne&#39;s trams from 1919, replacing the cable network with electric trams by 1940.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-arts-centre/" class="text-decoration-none fs-6 fw-semibold">Melbourne Arts Centre</a><span class="text-muted small ms-2">(4 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne Arts Centre is the city&#39;s performing arts complex on St Kilda Road, whose construction Sir Henry Bolte championed by undertaking to sign cheques as long as architect Roy Grounds kept to his original design — the one project of his tenure where Bolte&#39;s lack of interest in the arts produced an unusually hands-off approach.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-bicycle-club/" class="text-decoration-none fs-6 fw-semibold">Melbourne Bicycle Club</a><span class="text-muted small ms-2">(4 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne Bicycle Club was Australia&#39;s first cycling club, founded in 1878, whose members wore myrtle green coats and knickerbockers.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-city-council/" class="text-decoration-none fs-6 fw-semibold">Melbourne City Council</a><span class="text-muted small ms-2">(15 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne City Council administered the city&#39;s 1889 hydraulic lift network, operating 20 miles of cast iron pipe under the CBD at 800 pounds per square inch until a 1962 compensation payout for a burst-pipe flood convinced the Council to shut the whole system down.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-club/" class="text-decoration-none fs-6 fw-semibold">Melbourne Club</a><span class="text-muted small ms-2">(13 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne Club is the city&#39;s oldest and most exclusive gentlemen&#39;s club, founded in 1838 on Collins Street as the private preserve of the pastoral and business establishment, and a recurring emblem in Keith Dunstan&#39;s writing of old Melbourne&#39;s clubbable, insular elite.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-cricket-club/" class="text-decoration-none fs-6 fw-semibold">Melbourne Cricket Club</a><span class="text-muted small ms-2">(26 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne Cricket Club, custodian of the Melbourne Cricket Ground since 1853, was the subject of Keith Dunstan&#39;s first hardback book, &#39;The Paddock That Grew&#39;, published in 1962 to the giddy pride of a journalist who had never before seen his name on a spine.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-football-club/" class="text-decoration-none fs-6 fw-semibold">Melbourne Football Club</a><span class="text-muted small ms-2">(13 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne Football Club, nicknamed the Demons, is the oldest football club in the world, founded in 1858; Keith Dunstan noted Walter Hauser played in its reserves ruck before a knee injury ended his prospects, and later cited the club&#39;s sacking of coach Dean Bailey as fresh ammunition for his Anti-Football League.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-grammar/" class="text-decoration-none fs-6 fw-semibold">Melbourne Grammar</a><span class="text-muted small ms-2">(23 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Melbourne Grammar is one of the city&#39;s oldest and most prestigious private schools, whose Wadhurst preparatory campus gave the young Keith Dunstan his first miserable taste of formal education before he was sent on to board at Geelong Grammar, and which later produced Barry Humphries and the actor Frank Thring.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-high-school/" class="text-decoration-none fs-6 fw-semibold">Melbourne High School</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Melbourne High School is Victoria&#39;s selective academic secondary school, whose scholastic results Keith Dunstan acknowledged could compare favourably with Geelong Grammar&#39;s, despite the Grammar&#39;s far greater expense and boarding fees.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-hospital/" class="text-decoration-none fs-6 fw-semibold">Melbourne Hospital</a><span class="text-muted small ms-2">(3 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne Hospital, later the Royal Melbourne Hospital, was the city&#39;s principal public hospital, where firemen injured in the great Collins Street fire of 1889 were taken.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-jockey-club/" class="text-decoration-none fs-6 fw-semibold">Melbourne Jockey Club</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne Jockey Club ran racing at Flemington in the 1850s, before the Victoria Racing Club took over.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-metropolitan-tramways-board/" class="text-decoration-none fs-6 fw-semibold">Melbourne Metropolitan Tramways Board</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne Metropolitan Tramways Board was the statutory authority that ran Melbourne&#39;s tram network through much of the twentieth century, whose Malvern depot stop-work meetings Keith Dunstan proposed, tongue in cheek, as the first stop on any serious tourist&#39;s folk tour of the city.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-racing-club/" class="text-decoration-none fs-6 fw-semibold">Melbourne Racing Club</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne Racing Club was the racing body without its own track that built and opened Sandown Park racecourse in 1965, merging with the Victorian Amateur Turf Club to form a combined entity controlling both Sandown and Caulfield racecourses.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-revolutionary-surrealist-society/" class="text-decoration-none fs-6 fw-semibold">Melbourne Revolutionary Surrealist Society</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne Revolutionary Surrealist Society delivered a protest sculpture called Death of Capitalism to the Arts Centre on a bullock dray in 1972.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-town-council/" class="text-decoration-none fs-6 fw-semibold">Melbourne Town Council</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne Town Council was the city&#39;s first municipal government, blamed by angry citizens for failing to build an embankment before the great flood of 1844.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-university/" class="text-decoration-none fs-6 fw-semibold">Melbourne University</a><span class="text-muted small ms-2">(15 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The University of Melbourne is Victoria&#39;s oldest university, whose students led a determined, months-long 1962 campaign against the Bolte government over the hanging of Robert Tait that Keith Dunstan covered for the Bulletin.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/menzies-hotel/" class="text-decoration-none fs-6 fw-semibold">Menzies Hotel</a><span class="text-muted small ms-2">(13 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Menzies Hotel, at the corner of Bourke and William Streets, was one of Melbourne&#39;s most illustrious hotels, remembered by Keith Dunstan for its separate &#39;Governor&#39;s entrance&#39; so that vice-regal visitors need never be seen walking through the front door of a licensed premises.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/metropolitan-fire-brigade/" class="text-decoration-none fs-6 fw-semibold">Metropolitan Fire Brigade</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Metropolitan Fire Brigade was formed in 1891 to fight fires across Melbourne.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/mildura-arts-centre/" class="text-decoration-none fs-6 fw-semibold">Mildura Arts Centre</a>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Mildura Arts Centre opened in November 1966 after a narrow council vote chose an art gallery over a new city hall, and was the venue for the third Mildura Prize for Sculpture in 1967, which Keith Dunstan covered as the biggest sculpting event in the country.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/monash-university/" class="text-decoration-none fs-6 fw-semibold">Monash University</a><span class="text-muted small ms-2">(21 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Monash University is Melbourne&#39;s second university, founded in 1958 at Clayton, home to historian Ian Turner who delivered the annual Ron Barassi Memorial Lectures on the sociology of Australian Rules football, which Keith Dunstan cited in &#39;Sports&#39; for Turner&#39;s analysis of football as a substitute for warfare.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/moonee-valley-racing-club/" class="text-decoration-none fs-6 fw-semibold">Moonee Valley Racing Club</a><span class="text-muted small ms-2">(5 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Moonee Valley Racing Club operates Moonee Valley Racecourse in Melbourne&#39;s inner north-west, one of the metropolitan racing clubs that benefited from the Totalisator Agency Board&#39;s off-course betting revenue in the 1960s.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/mpd-ltd/" class="text-decoration-none fs-6 fw-semibold">MPD Ltd</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">MPD Ltd was a Melbourne pop group in the mid-1960s, whose name derived from the initials of its three members Mike, Peter and Danny; their single &#39;Little Boy Sad&#39; topped the 3DB chart in October 1965 after a memorable Festival Hall performance in which the guitarist broke his guitar on stage.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/museum-of-modern-art-new-york/" class="text-decoration-none fs-6 fw-semibold">Museum of Modern Art New York</a><span class="text-muted small ms-2">(5 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Museum of Modern Art on 53rd Street in Manhattan, known as MoMA, was central to Keith Dunstan&#39;s New York dispatches for The Australian Home Beautiful in 1949–1952 — running major furniture and industrial design exhibitions including the annual &quot;Good Design&quot; shows, staging a touring exhibition of 500 American household objects that opened in Stuttgart in 1951, and mounting the first one-firm architecture show devoted to Skidmore, Owings and Merrill.</dd></dl>
+    <h2 id="letter-N" class="h4 mt-5 mb-3 border-bottom pb-2">N</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/national-fitness-council/" class="text-decoration-none fs-6 fw-semibold">National Fitness Council</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The National Fitness Council was the Commonwealth-funded body set up in 1939 to promote physical fitness, which after the war backed Victoria&#39;s youth clubs and camps.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/national-gallery-of-victoria/" class="text-decoration-none fs-6 fw-semibold">National Gallery of Victoria</a><span class="text-muted small ms-2">(21 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The National Gallery of Victoria is the state&#39;s principal art museum, whose 1960s directorship under Eric Westbrook and rancorous public feuds over modern art Keith Dunstan covered as regularly as he covered the gallery&#39;s more popular drawcards, like its beloved painting of the racehorse Phar Lap.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/national-mutual-centre/" class="text-decoration-none fs-6 fw-semibold">National Mutual Centre</a><span class="text-muted small ms-2">(5 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The National Mutual Centre was, on its 1964 completion over Melbourne&#39;s old Western Market site, Australia&#39;s biggest building by floor area, its white marble balconies and promised rooftop restaurant the latest shot fired in Melbourne&#39;s long-running skyscraper rivalry with Sydney.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/national-trust/" class="text-decoration-none fs-6 fw-semibold">National Trust</a><span class="text-muted small ms-2">(25 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The National Trust (Victoria) is the organisation that advocates for the preservation of places of historical significance, which opened the Nareeb estate in Toorak for public inspection in 1964 before its auction, classifying it as interesting with preservation desirable, a rating that proved insufficient to save it from subdivision.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/nationalist-party/" class="text-decoration-none fs-6 fw-semibold">Nationalist Party</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Nationalist Party was the main conservative party in federal politics from 1917 to 1931, swept from office in 1929 when Stanley Bruce lost his own seat.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/naval-and-military-club/" class="text-decoration-none fs-6 fw-semibold">Naval and Military Club</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Naval and Military Club is a Melbourne private club for officers and former officers of the Australian armed services, cited by Keith Dunstan as one of the great strongholds of the Melbourne necktie, with members reputedly wearing their ties even in the bath.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/nine-network/" class="text-decoration-none fs-6 fw-semibold">Nine Network</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Nine Network is one of Australia&#39;s three original commercial television networks, operating as GTV9 in Melbourne; Hector Crawford served as executive producer of Prime Time, a drama series that began on the Nine Network in 1986.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/north-borneo-railway/" class="text-decoration-none fs-6 fw-semibold">North Borneo Railway</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The North Borneo Railway is the narrow-gauge line running from Weston and Beaufort up into the jungle interior at Tenom, wrecked in the war and kept going in 1946 by jeeps fitted with railway bogies.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/north-melbourne-football-club/" class="text-decoration-none fs-6 fw-semibold">North Melbourne Football Club</a><span class="text-muted small ms-2">(20 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">North Melbourne Football Club, the Kangaroos, was known in the Victorian Football Association era as the Shinboners; Keith Dunstan described its ground in the 1890s as &#39;that awful patch of swamp misnamed a recreation reserve&#39;, the scene of the notorious 1895 riot in which umpire Roberts had to be rescued from the mob by Collingwood&#39;s Proudfoot.</dd></dl>
+    <h2 id="letter-O" class="h4 mt-5 mb-3 border-bottom pb-2">O</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/ocean-racing-club-of-victoria/" class="text-decoration-none fs-6 fw-semibold">Ocean Racing Club of Victoria</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Ocean Racing Club of Victoria organised the Melbourne-to-Hobart yacht race launched on Boxing Day in 1972.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/oriental-hotel/" class="text-decoration-none fs-6 fw-semibold">Oriental Hotel</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Oriental was one of the vanished Melbourne pubs Keith Dunstan recalled in his 1972 column about nostalgia and the musical Grease.</dd></dl>
+    <h2 id="letter-P" class="h4 mt-5 mb-3 border-bottom pb-2">P</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/palais-theatre/" class="text-decoration-none fs-6 fw-semibold">Palais Theatre</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Palais Theatre is the grand 1927 entertainment venue at St Kilda, seating nearly 3000, which became the home of the Melbourne International Film Festival because it was not tied to any commercial theatre chain.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/palladium-entertainment-centre/" class="text-decoration-none fs-6 fw-semibold">Palladium Entertainment Centre</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Palladium Entertainment Centre was a planned development on Bourke Street, Melbourne, announced in 1964 by Warner Brothers and Stardawn Investments, combining an indoor street, two cinemas and a first-class restaurant in what was billed as the first of its kind in the world.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/phillip-street-theatre/" class="text-decoration-none fs-6 fw-semibold">Phillip Street Theatre</a>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Phillip Street Theatre was a Sydney revue and comedy venue active from the 1950s through the 1970s, where Barry Humphries took Edna Everage beyond Melbourne for the first time and proved she could survive the more rakish, gambling-prone audience of the northern city.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/phoenix-hotel/" class="text-decoration-none fs-6 fw-semibold">Phoenix Hotel</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Phoenix Hotel was a Melbourne journalists&#39; pub of which Lou Richards was licensee for a time, and which Keith Dunstan cited as a destination where tourists could enjoy a powwow with a good cross-section of local citizens.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/port-augusta/" class="text-decoration-none fs-6 fw-semibold">Port Augusta</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Port Augusta is the town at the head of Spencer Gulf in South Australia, eastern end of the Trans-Australian Railway.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/port-campbell/" class="text-decoration-none fs-6 fw-semibold">Port Campbell</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Port Campbell is the small Victorian coastal town whose early twentieth-century beach was split into a ladies-and-children section and a mixed-bathing section, a compromise Keith Dunstan noted in &#39;Wowsers&#39; as typical of the era&#39;s segregated bathing rules.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/port-jackson/" class="text-decoration-none fs-6 fw-semibold">Port Jackson</a><span class="text-muted small ms-2">(3 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Port Jackson is the harbour on which Sydney stands.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/port-melbourne/" class="text-decoration-none fs-6 fw-semibold">Port Melbourne</a><span class="text-muted small ms-2">(4 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Port Melbourne is the bayside suburb south of the Melbourne CBD, whose waterfront was a gathering point for the Port Melbourne &quot;girls&quot; who turned out in anticipation of the 1964 Soviet whaling fleet&#39;s visit, hoping to fraternise with the Russian seamen.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/port-moresby/" class="text-decoration-none fs-6 fw-semibold">Port Moresby</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Port Moresby is the capital of Papua New Guinea, the starting point of George Ernest Morrison&#39;s 1883 expedition.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/port-phillip/" class="text-decoration-none fs-6 fw-semibold">Port Phillip</a><span class="text-muted small ms-2">(6 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Port Phillip is the great bay on which Melbourne stands, whose heads at Queenscliff were where newspapermen once raced to meet incoming ships for the latest overseas news.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/port-phillip-bay/" class="text-decoration-none fs-6 fw-semibold">Port Phillip Bay</a><span class="text-muted small ms-2">(9 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Port Phillip Bay is Melbourne&#39;s great natural harbour, the setting for both an architect&#39;s grandiose proposal to ship a condemned London rotunda across it and the frantic, competitive beach culture Keith Dunstan surveyed each summer at Portsea and the Mornington Peninsula.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/port-phillip-heads/" class="text-decoration-none fs-6 fw-semibold">Port Phillip Heads</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Port Phillip Heads is the narrow and treacherous entrance to Port Phillip Bay.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/port-phillip-herald/" class="text-decoration-none fs-6 fw-semibold">Port Phillip Herald</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Port Phillip Herald was an early Melbourne newspaper of the 1840s, which reported the great Yarra flood of 1844.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/presbyterian-church/" class="text-decoration-none fs-6 fw-semibold">Presbyterian Church</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Presbyterian Church was a powerful voice for Sabbath observance in colonial Victoria, condemning even Sunday bicycle riding as a desecration.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/presbyterian-ladies&#39;-college/" class="text-decoration-none fs-6 fw-semibold">Presbyterian Ladies&#39; College</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Presbyterian Ladies&#39; College is the Melbourne girls&#39; school where Nellie Melba was educated, whose old girls greeted her with cries of &#39;Cooee&#39; on her triumphant return in 1902.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/public-schools-club/" class="text-decoration-none fs-6 fw-semibold">Public Schools Club</a>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Public Schools Club was a Melbourne private club for graduates of independent schools which by 1966 was imposing special levies on top of its annual subscription and considering moving from its Flinders Street premises.</dd></dl>
+    <h2 id="letter-Q" class="h4 mt-5 mb-3 border-bottom pb-2">Q</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/queensland-cricket-association/" class="text-decoration-none fs-6 fw-semibold">Queensland Cricket Association</a><span class="text-muted small ms-2">(3 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Queensland Cricket Association was the governing body for cricket in Queensland, which funded the construction of the press box and players&#39; facilities at the Woolloongabba ground in 1958, transforming it into what Keith Dunstan called the finest cricket press box in the world.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/queensland-police/" class="text-decoration-none fs-6 fw-semibold">Queensland Police</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Queensland Police are the State&#39;s police force, whose sergeant refused Billy Hughes&#39;s order to arrest the Warwick egg thrower in 1917.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/queensland-railways/" class="text-decoration-none fs-6 fw-semibold">Queensland Railways</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Queensland Railways was the State&#39;s government rail network, which carried Clement Wragge&#39;s six rain guns out to Charleville free of charge in 1902.</dd></dl>
+    <h2 id="letter-R" class="h4 mt-5 mb-3 border-bottom pb-2">R</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/regent-theatre/" class="text-decoration-none fs-6 fw-semibold">Regent Theatre</a><span class="text-muted small ms-2">(15 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Regent Theatre is one of Melbourne&#39;s grand 1920s picture palaces, which opened in 1929 in a well-publicised race with its rival the State, and home to the Mighty Wurlitzer organ Keith Dunstan watched virtuoso Tony Fenelon put through its paces in 1966.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/richmond-brewery/" class="text-decoration-none fs-6 fw-semibold">Richmond Brewery</a><span class="text-muted small ms-2">(4 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Richmond Brewery was a Melbourne beer maker absorbed into Carlton and United Breweries on Friday the 13th, 1962, one of the consolidations behind CUB&#39;s growing grip on Victoria&#39;s beer supply that Keith Dunstan tracked in the Bulletin.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/richmond-football-club/" class="text-decoration-none fs-6 fw-semibold">Richmond Football Club</a><span class="text-muted small ms-2">(15 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Richmond Football Club, the Tigers, is one of the oldest clubs in the Victorian Football League; Keith Dunstan cited the case of a devoted Richmond supporter who requested his ashes be buried in the goal square at the Richmond football ground, a wish fulfilled by club secretary Alan Schwab.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/royal-australian-naval-college/" class="text-decoration-none fs-6 fw-semibold">Royal Australian Naval College</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Royal Australian Naval College at Jervis Bay has trained naval officers since 1915 under HMAS Creswell, nearly closed by the Scullin Government in 1930 before returning to Jervis Bay from Flinders Naval Base in 1957; Keith Dunstan visited graduation day in 1964 in the shadow of the HMAS Voyager disaster.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/royal-australian-navy/" class="text-decoration-none fs-6 fw-semibold">Royal Australian Navy</a><span class="text-muted small ms-2">(4 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Royal Australian Navy was the young national fleet that saw its first action in the capture of German New Guinea in 1914.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/royal-automobile-club/" class="text-decoration-none fs-6 fw-semibold">Royal Automobile Club</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Royal Automobile Club of Victoria (RACV) is the motoring organisation whose Melbourne city facilities included a rooftop restaurant that Keith Dunstan noted was literally overlooked by the new Top of the Town restaurant opening on the 20th floor of the National Mutual Centre on Melbourne Cup eve 1964.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/royal-caledonian-club/" class="text-decoration-none fs-6 fw-semibold">Royal Caledonian Club</a>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Royal Caledonian Club was a Melbourne private club catering to the Scottish community which, by 1966, was considering leaving its Queens Road premises due to financial pressure.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/royal-melbourne-golf-club/" class="text-decoration-none fs-6 fw-semibold">Royal Melbourne Golf Club</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Royal Melbourne Golf Club is Melbourne&#39;s most prestigious golf course, whose century-old skirts-only dress code for women players briefly gave way to slacks, though never bermudas, when it hosted the 1963 women&#39;s Commonwealth golf tournament.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/royal-melbourne-hospital/" class="text-decoration-none fs-6 fw-semibold">Royal Melbourne Hospital</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Royal Melbourne Hospital is one of the city&#39;s oldest teaching hospitals, a Sunday-quiet destination Keith Dunstan noted alongside the Botanic Gardens and Essendon Airport as one of the few places open to a bored Melburnian, and later a workplace touchstone in his own cadet journalism years.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/royal-society-of-new-south-wales/" class="text-decoration-none fs-6 fw-semibold">Royal Society of New South Wales</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Royal Society of New South Wales is the colony&#39;s leading scientific society, to which Lawrence Hargrave presented his flying experiments.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/russell-street-police-headquarters/" class="text-decoration-none fs-6 fw-semibold">Russell Street Police Headquarters</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Russell Street Police Headquarters was the home of the Victoria Police in central Melbourne for most of the twentieth century.</dd></dl>
+    <h2 id="letter-S" class="h4 mt-5 mb-3 border-bottom pb-2">S</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/savage-club/" class="text-decoration-none fs-6 fw-semibold">Savage Club</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Savage Club is a Melbourne social club which in 1966 offered to absorb the struggling Yorick Club through a merger, a prospect the Yorick&#39;s founding members considered worse than simply dying quietly.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/savoy-theatre/" class="text-decoration-none fs-6 fw-semibold">Savoy Theatre</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Savoy Theatre on Russell Street began life in 1872 as the temperance movement&#39;s alcohol-free Temperance Hall before becoming a cinema, and was demolished by Whelan the Wrecker in 1963, a loss Keith Dunstan marked against Hoyts&#39; golden jubilee the same week.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/scotch-college/" class="text-decoration-none fs-6 fw-semibold">Scotch College</a><span class="text-muted small ms-2">(13 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Scotch College is one of Melbourne&#39;s oldest private schools and a fierce sporting rival of Wesley College and Melbourne Grammar, whose 1912 football premiership Keith Dunstan noted was stripped after the discovery of an over-age player.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/scots&#39;-church/" class="text-decoration-none fs-6 fw-semibold">Scots&#39; Church</a><span class="text-muted small ms-2">(3 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Scots&#39; Church is the Presbyterian church in Collins Street, Melbourne, whose ministers were among the loudest clerical voices against gambling and lotteries.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/south-australia-hotel/" class="text-decoration-none fs-6 fw-semibold">South Australia Hotel</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The South Australia Hotel was a grand Adelaide hotel with a reputation for strict dress enforcement, cited by Keith Dunstan as a byword for the firm removal of tieless patrons.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/south-melbourne-football-club/" class="text-decoration-none fs-6 fw-semibold">South Melbourne Football Club</a><span class="text-muted small ms-2">(9 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">South Melbourne Football Club, known as the Swans before relocating to Sydney in 1982, was the home club of Roy Cazaly and one of the oldest in the Victorian Football League; Keith Dunstan noted their famous supporters Robert Phillips who in 1888 took an entire front-page column in the Sportsman to mourn Geelong&#39;s defeat in the manner of a tombstone.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/southern-cross-hotel/" class="text-decoration-none fs-6 fw-semibold">Southern Cross Hotel</a><span class="text-muted small ms-2">(20 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Southern Cross Hotel was Melbourne&#39;s first newly built hotel in decades when it opened in 1962 on the old Eastern Market site, a Miami-style Pan-American venture Keith Dunstan toured for its novelties, Australia&#39;s first hotel bidet among them, right down to a bowling alley built over a bank vault.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/sporting-shooters&#39;-association/" class="text-decoration-none fs-6 fw-semibold">Sporting Shooters&#39; Association</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Sporting Shooters&#39; Association of Australia is the peak body for recreational shooters; Melbourne members provided two foxes shot near Narre Warren for Jacob Van Raalte&#39;s 1968 PR lunch at the Southern Cross Hotel.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/st-andrew&#39;s-cathedral/" class="text-decoration-none fs-6 fw-semibold">St Andrew&#39;s Cathedral</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">St Andrew&#39;s Cathedral is the Anglican cathedral of Sydney, filled to overflowing for Henry Lawson&#39;s state funeral in September 1922.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/st-kilda-football-club/" class="text-decoration-none fs-6 fw-semibold">St Kilda Football Club</a><span class="text-muted small ms-2">(8 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">St Kilda Football Club, the Saints, won their first and only VFL premiership in 1966, a breakthrough Keith Dunstan held up as proof that the previously hapless Saints had been capable of upsetting the natural order, used as a touchstone for unexpected firsts in Melbourne.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/st-patrick&#39;s-cathedral/" class="text-decoration-none fs-6 fw-semibold">St Patrick&#39;s Cathedral</a><span class="text-muted small ms-2">(6 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">St Patrick&#39;s Cathedral is Melbourne&#39;s Catholic cathedral on Eastern Hill, where Archbishop Daniel Mannix billeted the touring boys of the Vienna Mozart Boys&#39; Choir, among them Walter Hauser, with local families when the outbreak of war stranded them in Australia in 1939.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/st-paul&#39;s-cathedral/" class="text-decoration-none fs-6 fw-semibold">St Paul&#39;s Cathedral</a><span class="text-muted small ms-2">(8 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">St Paul&#39;s Cathedral is Melbourne&#39;s Anglican cathedral on the corner of Flinders and Swanston Streets, its own 1960s restoration appeal one small note in Keith Dunstan&#39;s survey of the building boom transforming that corner of the city.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/st-peter&#39;s-college/" class="text-decoration-none fs-6 fw-semibold">St Peter&#39;s College</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">St Peter&#39;s College in Adelaide is one of South Australia&#39;s oldest Anglican independent schools, cited by education writer John McLaren as the school that conferred the special accolade of the South Australian establishment.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/st-vincent&#39;s-hospital/" class="text-decoration-none fs-6 fw-semibold">St Vincent&#39;s Hospital</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">St Vincent&#39;s Hospital is the Catholic hospital in Fitzroy, Melbourne, where Squizzy Taylor died after his 1927 gunfight.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/state-bank-of-south-australia/" class="text-decoration-none fs-6 fw-semibold">State Bank of South Australia</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The State Bank of South Australia was the government-owned bank whose free-spending 1980s management, including a managing director&#39;s near-million-dollar severance and a winemaker on the board as wine advisor, Keith Dunstan mined for a column on banking&#39;s lost gravitas shortly before the bank&#39;s 1991 collapse became one of the costliest in Australian corporate history.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/state-electricity-commission/" class="text-decoration-none fs-6 fw-semibold">State Electricity Commission</a><span class="text-muted small ms-2">(5 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The State Electricity Commission of Victoria was the government-owned utility that generated and distributed electricity across the state, whose monitoring of overnight power fluctuations during English Test broadcasts gave Keith Dunstan a statistical measure of Australians&#39; declining interest in following the Ashes by radio in 1968.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/state-library-of-new-south-wales/" class="text-decoration-none fs-6 fw-semibold">State Library of New South Wales</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The State Library of New South Wales, then the Public Library, was where Bea Miles stood outside offering Shakespeare recitals for a fee.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/sunday-observance-society/" class="text-decoration-none fs-6 fw-semibold">Sunday Observance Society</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Sunday Observance Society was a nineteenth-century Melbourne pressure group that fought to keep the Sabbath free of public entertainment, commerce and sport, locking itself in prolonged battle with the trustees of the National Gallery and Museum over Sunday opening hours through the 1870s and 1880s.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/supreme-court-of-victoria/" class="text-decoration-none fs-6 fw-semibold">Supreme Court of Victoria</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Supreme Court of Victoria is the State&#39;s highest court, whose judges travelled on circuit around the colony.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/surfers-paradise-hotel/" class="text-decoration-none fs-6 fw-semibold">Surfers Paradise Hotel</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Surfers Paradise Hotel was the landmark establishment at Main Beach associated with the Cavill family, whose site and surroundings Keith Dunstan remembered as the original home base for a generation of Melburnians&#39; Gold Coast weekenders before the high-rise tower boom of the 1970s swept it away.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/swan-hill-folk-museum/" class="text-decoration-none fs-6 fw-semibold">Swan Hill Folk Museum</a><span class="text-muted small ms-2">(3 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Swan Hill Folk Museum, opened in October 1966, was Australia&#39;s first full-scale folk museum, built around the restored paddlesteamer Gem and a growing collection of Mallee farming machinery, old buildings and Aboriginal artefacts assembled by director Ross Holloway from properties across the Murray valley.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/sydney-grammar/" class="text-decoration-none fs-6 fw-semibold">Sydney Grammar</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Sydney Grammar is one of Sydney&#39;s oldest independent schools, whose 1934 Head of the River win coincided with a ferry disaster on the Parramatta that injured dozens of spectators, an episode Keith Dunstan used to show how far school rowing&#39;s crowds had outgrown the schools themselves.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/sydney-observatory/" class="text-decoration-none fs-6 fw-semibold">Sydney Observatory</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Sydney Observatory is the historic observatory where Lawrence Hargrave worked as an assistant.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/sydney-opera-house/" class="text-decoration-none fs-6 fw-semibold">Sydney Opera House</a><span class="text-muted small ms-2">(11 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Sydney Opera House was still under construction through the years Keith Dunstan wrote his Bulletin column, providing a ready punchline whenever Melbourne&#39;s own civic ambitions, like the proposed Coal Exchange rotunda, needed deflating by comparison.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/sydney-stock-exchange/" class="text-decoration-none fs-6 fw-semibold">Sydney Stock Exchange</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Sydney Stock Exchange went into a frenzy of trading after the Exmouth Gulf oil strike in 1953.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/sydney-university/" class="text-decoration-none fs-6 fw-semibold">Sydney University</a><span class="text-muted small ms-2">(5 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The University of Sydney is Australia&#39;s oldest university, founded in 1850, whose anatomy department kept the Pyjama Girl&#39;s body in a formalin bath for a decade.</dd></dl>
+    <h2 id="letter-T" class="h4 mt-5 mb-3 border-bottom pb-2">T</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/tanswells-commercial-hotel/" class="text-decoration-none fs-6 fw-semibold">Tanswells Commercial Hotel</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Tanswells Commercial Hotel is Beechworth&#39;s historic gold-rush era hotel on Ford Street, where Ned Kelly drank during his court appearances in the town; it was restored in co-operation with the National Trust and its bar renamed the Ned Kelly Bar in the late 1960s.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/taronga-park-zoo/" class="text-decoration-none fs-6 fw-semibold">Taronga Park Zoo</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Taronga Park Zoo is the Sydney harbourside wildlife park, established in 1916, cited in &#39;Sports&#39; as one of the institutions that emerged from the same era as Australia&#39;s conservation movement, offering public display of native animals as an alternative to the unregulated slaughter Keith Dunstan documented.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/the-group/" class="text-decoration-none fs-6 fw-semibold">The Group</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Group was Mary McCarthy&#39;s 1963 novel of Vassar graduates&#39; lives and loves, banned in Victoria in 1964, a decision Keith Dunstan used as the pretext for a tour of the far more lurid pulp fiction and nudist magazines still sitting freely on newsagents&#39; shelves.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/theatre-royal/" class="text-decoration-none fs-6 fw-semibold">Theatre Royal</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Theatre Royal in Adelaide was where the boy soprano Roy Rene first sang on stage.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/tivoli-theatre/" class="text-decoration-none fs-6 fw-semibold">Tivoli Theatre</a><span class="text-muted small ms-2">(7 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Tivoli Theatre was Melbourne&#39;s grand old vaudeville and variety house, tracing its lineage back to the 1850s diggers&#39; Varieties Music Hall and hosting stars from Marie Lloyd to Harry Houdini before a fire gutted it, a loss Keith Dunstan mourned in the Bulletin.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/totalisator-agency-board-(tab)/" class="text-decoration-none fs-6 fw-semibold">Totalisator Agency Board (TAB)</a><span class="text-muted small ms-2">(8 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Totalisator Agency Board, or TAB, was Victoria&#39;s off-course betting monopoly established in 1961 to compete with illegal starting-price bookmakers, whose first-year profits Keith Dunstan reported alongside the police raids still being mounted on SP betting dens at the same time.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/trans-australia-airlines/" class="text-decoration-none fs-6 fw-semibold">Trans Australia Airlines</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Trans Australia Airlines was the government-owned domestic airline whose helicopters joined the 1967 search for Harold Holt.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/trans-australian-railway/" class="text-decoration-none fs-6 fw-semibold">Trans-Australian Railway</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Trans-Australian Railway across the Nullarbor was completed in 1917, linking Western Australia to the eastern States by rail for the first time.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/trinity-college/" class="text-decoration-none fs-6 fw-semibold">Trinity College</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Trinity College is the Dublin university where the barrister Robert Wardell was educated before coming to Sydney.</dd></dl>
+    <h2 id="letter-U" class="h4 mt-5 mb-3 border-bottom pb-2">U</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/united-australia-party/" class="text-decoration-none fs-6 fw-semibold">United Australia Party</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The United Australia Party was the conservative party of Joe Lyons and Robert Menzies through the 1930s and early 1940s, forerunner of the Liberal Party.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/university-club/" class="text-decoration-none fs-6 fw-semibold">University Club</a>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The University Club was a Melbourne private club for university graduates which had cut casual staff by 1966 as membership declined in the wake of extended hotel trading hours.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/university-house/" class="text-decoration-none fs-6 fw-semibold">University House</a>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">University House is the professors&#39; club at the University of Melbourne, housed in a gracious building on the campus, where Royal Commissioner P. D. Phillips staged his scientifically monitored test dinner party in 1964 to measure the effects of moderate drinking at a convivial dinner party.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/university-of-melbourne/" class="text-decoration-none fs-6 fw-semibold">University of Melbourne</a><span class="text-muted small ms-2">(4 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The University of Melbourne is Victoria&#39;s oldest university, whose students in 1962 led a months-long campaign against the hanging of Robert Tait that Keith Dunstan covered for the Bulletin, and whose campus provided the setting for a string of Bulletin columns on academic and student life.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/utah-construction-company/" class="text-decoration-none fs-6 fw-semibold">Utah Construction Company</a>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Utah Construction Company was an American firm that in the mid-1950s made a flat offer to build Melbourne&#39;s underground railway in three years for $42 million, a proposal that ultimately came to nothing.</dd></dl>
+    <h2 id="letter-V" class="h4 mt-5 mb-3 border-bottom pb-2">V</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/vermin-and-noxious-weeds-destruction-board/" class="text-decoration-none fs-6 fw-semibold">Vermin and Noxious Weeds Destruction Board</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Vermin and Noxious Weeds Destruction Board was a Victorian government authority whose representative attended Jacob Van Raalte&#39;s 1968 fox-meat PR lunch and confirmed the state paid a 70-cent scalp bonus for foxes, of which 60,000 were destroyed a year.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/victoria-amateur-turf-club/" class="text-decoration-none fs-6 fw-semibold">Victoria Amateur Turf Club</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Victoria Amateur Turf Club controlled Caulfield and Sandown racecourses and was, alongside the Victoria Racing Club, one of Melbourne&#39;s two major metropolitan racing clubs plunged into financial crisis by 1967, a situation Keith Dunstan reported in detail in the Bulletin.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/victoria-market/" class="text-decoration-none fs-6 fw-semibold">Victoria Market</a>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Victoria Market (Queen Victoria Market) is Melbourne&#39;s historic produce market in the northern city, whose pre-dawn grape sales section served tens of thousands of Carlton and Fitzroy home winemakers during the annual crushing season in the early 1960s.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/victoria-police/" class="text-decoration-none fs-6 fw-semibold">Victoria Police</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Victoria Police is the State&#39;s police force, around 800 of whose members went on strike in November 1923.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/victoria-racing-club/" class="text-decoration-none fs-6 fw-semibold">Victoria Racing Club</a><span class="text-muted small ms-2">(25 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Victoria Racing Club runs Flemington Racecourse and the Melbourne Cup carnival, and in 1962, worried by falling attendances, launched the £7000 best-dressed-racegoer competition that Keith Dunstan covered as turning the horses into something close to an afterthought.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/victoria-turf-club/" class="text-decoration-none fs-6 fw-semibold">Victoria Turf Club</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Victoria Turf Club organised the first Melbourne Cup in 1861, before merging into the Victoria Racing Club.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/victorian-bird-observers&#39;-club/" class="text-decoration-none fs-6 fw-semibold">Victorian Bird Observers&#39; Club</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Victorian Bird Observers&#39; Club is Melbourne&#39;s peak amateur ornithology organisation, whose secretary Roy Wheeler guided Keith Dunstan through the state&#39;s bird attractions and the plight of the Mallee Fowl for a 1964 Bulletin column.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/victorian-civil-ambulance-service/" class="text-decoration-none fs-6 fw-semibold">Victorian Civil Ambulance Service</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Victorian Civil Ambulance Service was Melbourne&#39;s early volunteer-supported ambulance service, one of the many causes Sidney Myer gave generously to.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/victorian-cricket-association/" class="text-decoration-none fs-6 fw-semibold">Victorian Cricket Association</a><span class="text-muted small ms-2">(4 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Victorian Cricket Association has run cricket in Victoria since 1875.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/victorian-federation-of-catholic-mothers/" class="text-decoration-none fs-6 fw-semibold">Victorian Federation of Catholic Mothers</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Victorian Federation of Catholic Mothers&#39; Club was an organisation of 18,000 Catholic mothers that in 1964 petitioned 19 bayside councils to ban bikinis from Melbourne beaches, arguing that abbreviated swimwear lowered young people&#39;s resistance to temptation.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/victorian-fisheries-and-wildlife-department/" class="text-decoration-none fs-6 fw-semibold">Victorian Fisheries and Wildlife Department</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Victorian Fisheries and Wildlife Department was the state body responsible for protecting native fauna and surveying marine resources, whose three-year mapping of Port Phillip Bay&#39;s scallop beds triggered a 1964 boom in scallop fishing, and whose officers conducted tagging surveys to track the shellfish&#39;s growth and migration.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/victorian-football-association/" class="text-decoration-none fs-6 fw-semibold">Victorian Football Association</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Victorian Football Association was Melbourne&#39;s older football competition, which stopped play during the First World War while the breakaway Victorian Football League played on.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/victorian-football-league/" class="text-decoration-none fs-6 fw-semibold">Victorian Football League</a><span class="text-muted small ms-2">(45 articles)</span>
+  </dt>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/victorian-legislative-council/" class="text-decoration-none fs-6 fw-semibold">Victorian Legislative Council</a><span class="text-muted small ms-2">(4 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Victorian Legislative Council was the state parliament&#39;s ornate, powerful Upper House, whose obstruction of Henry Bolte&#39;s government, killing bills from liquor reform to bread deliveries, Keith Dunstan surveyed alongside the unsolved 1892 disappearance of the Legislative Assembly&#39;s ceremonial mace.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/victorian-police-strike/" class="text-decoration-none fs-6 fw-semibold">Victorian Police Strike</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Victorian police strike of November 1923 saw some 800 Melbourne police walk off the job, followed by nights of rioting and looting in the city.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/victorian-railways/" class="text-decoration-none fs-6 fw-semibold">Victorian Railways</a><span class="text-muted small ms-2">(10 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Victorian Railways was the government-owned rail network whose chronic derailment record and politically compromised freight pricing Keith Dunstan dissected in October 1964, noting that a British expert&#39;s 1949 diagnosis of muddled economy and a semi-bankrupt transport system remained accurate.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/victorian-soccer-federation/" class="text-decoration-none fs-6 fw-semibold">Victorian Soccer Federation</a>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Victorian Soccer Federation was the state body governing association football in Victoria in the 1960s, whose members harboured dreams of soccer overtaking Australian Rules as the national game, and who staged the 1964 Test series against Everton at Olympic Park.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/victorian-war-games-association/" class="text-decoration-none fs-6 fw-semibold">Victorian War Games Association</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Victorian War Games Association was a Melbourne club whose members re-fought great historical battles using thousands of meticulously painted 20-millimetre model soldiers, staging scenarios including a full-day re-enactment of the Battle of Waterloo at the Oakleigh Motel in 1972, with cannon fire sound effects and Napoleon played by the restaurant manager.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/vienna-mozart-boys&#39;-choir/" class="text-decoration-none fs-6 fw-semibold">Vienna Mozart Boys&#39; Choir</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Vienna Mozart Boys&#39; Choir was a touring ensemble of Austrian choristers founded by conductor Georg Gruber in 1938 as a commercial rival to the Vienna Boys Choir; stranded in Australia when the Second World War broke out during their tour, several of &#39;the boys&#39;, among them Walter Hauser, made their lives in Melbourne.</dd></dl>
+    <h2 id="letter-W" class="h4 mt-5 mb-3 border-bottom pb-2">W</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/war-office/" class="text-decoration-none fs-6 fw-semibold">War Office</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The War Office was the British government department responsible for the army.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/weight-watchers-international/" class="text-decoration-none fs-6 fw-semibold">Weight Watchers International</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Weight Watchers International is the American weight-loss company founded in 1963 whose Australian franchise had recruited 1500 Melbourne members by 1972, running a strict diet code that labelled permitted foods &#39;legal&#39; and referred to non-members as &#39;civilians&#39;.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/wesley-church/" class="text-decoration-none fs-6 fw-semibold">Wesley Church</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Wesley Church was the Melbourne church advertising the question &#39;Was God an astronaut?&#39; during the city&#39;s 1972 experiment with popular religious entertainment.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/wesley-college/" class="text-decoration-none fs-6 fw-semibold">Wesley College</a><span class="text-muted small ms-2">(6 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Wesley College is one of Melbourne&#39;s oldest private schools, whose golden era of sporting dominance under headmaster L. A. Adamson and pitched cap-stealing battles with Melbourne Grammar Keith Dunstan held up as the high-water mark of school sport&#39;s grip on Australian life.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/westernport-development-committee/" class="text-decoration-none fs-6 fw-semibold">Westernport Development Committee</a>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Westernport Development Committee was formed in 1960 by local shires to promote Westernport Bay as an alternative industrial port to Port Phillip, producing brochures and lobbying that eventually helped secure major investments including BP Australia&#39;s Crib Point refinery.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/windsor-hotel/" class="text-decoration-none fs-6 fw-semibold">Windsor Hotel</a><span class="text-muted small ms-2">(10 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Windsor Hotel is Melbourne&#39;s grandest surviving nineteenth-century hotel, on Spring Street opposite Parliament House, whose Cricketers Bar, open fireplaces and high ceilings Keith Dunstan declared compulsory for any visitor to the city.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/women&#39;s-christian-temperance-union/" class="text-decoration-none fs-6 fw-semibold">Women&#39;s Christian Temperance Union</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Women&#39;s Christian Temperance Union was the most powerful temperance organisation in colonial Australia, whose members wore the blue ribbon as a pledge of abstinence, organised petitions hundreds of metres long, and campaigned decades for the six o&#39;clock closing that finally came to Victoria in 1916.</dd></dl>
+    <h2 id="letter-X" class="h4 mt-5 mb-3 border-bottom pb-2">X</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/xavier-college/" class="text-decoration-none fs-6 fw-semibold">Xavier College</a><span class="text-muted small ms-2">(3 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Xavier College is Melbourne&#39;s leading Catholic boys&#39; school, named by Keith Dunstan alongside Scotch and Wesley as one of the fierce sporting rivals whose supporters would take up the mocking cry of &#39;UNDAH&#39; at premiership matches.</dd></dl>
+    <h2 id="letter-Y" class="h4 mt-5 mb-3 border-bottom pb-2">Y</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/yorick-club/" class="text-decoration-none fs-6 fw-semibold">Yorick Club</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Yorick Club was Melbourne&#39;s second-oldest social club after the Melbourne Club, founded with Marcus Clarke and Adam Lindsay Gordon among its members, which in 1966 faced a choice between extinction and merging with the Savage Club in the face of rising costs and declining membership following the end of six o&#39;clock closing.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/young-and-jacksons-hotel/" class="text-decoration-none fs-6 fw-semibold">Young and Jacksons Hotel</a><span class="text-muted small ms-2">(14 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Young and Jackson&#39;s is the landmark Melbourne pub on the corner of Flinders Street and Swanston Street, opposite Flinders Street Station, famous for its nude painting of Chloe and, in Keith Dunstan&#39;s telling, so reliably empty in the January heat that he could find parking outside it and a stool at its saloon bar without a wait.</dd></dl>
+
+<p class="mt-5 text-muted small">See all topics under <a href="/topics/">Topics</a>.</p>
+
+
+
+
+        </div>
+      </div>
+    </main>
+
+    <footer class="container">
+      <div class="row border-top py-5">
+  <div class="col-12">
+    <p class="text-center text-muted">
+      <img src="/img/keith.png" alt="Image of Keith Dunstan" width="60" height="60" class="mt-1 me-3 rounded-circle mb-3">
+      <br><strong class="d-block mb-1">Published by the Keith Dunstan Literary Estate</strong>
+      <small>Keith Dunstan Archive &mdash; a digital edition of the collected journalism and books of Keith Dunstan OAM</small>
+      <br><br>
+      <small>
+        <a href="/about/" class="link-secondary">About this archive</a>
+        &ensp;&middot;&ensp;
+        <a href="/licence/" class="link-secondary">Rights &amp; reuse</a>
+      </small>
+      <br><br>
+      <small>&copy; Literary Estate of Keith Dunstan. Works by Keith Dunstan are published under a <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license" class="link-secondary">Creative Commons Attribution&ndash;NonCommercial&ndash;NoDerivatives 4.0 International Licence</a>.</small>
+    </p>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const yearElement = document.getElementById('copyright-year');
+    if (yearElement) {
+      const currentYear = new Date().getFullYear();
+      yearElement.textContent = '1962-' + currentYear;
+    }
+  });
+</script>
+<script>
+  // Site-wide link behaviour: external links open in a new tab, internal
+  // links stay in the current tab. Runs on every rendered anchor rather than
+  // requiring target="_blank" to be hand-added to templates and the ~170
+  // markdown content files (including the Trove source link appended to
+  // every transcribed article), so new content gets correct behaviour
+  // automatically.
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href]').forEach(function (link) {
+      const href = link.getAttribute('href');
+      if (!href || href.charAt(0) === '#' || /^(mailto|tel|javascript):/i.test(href)) {
+        return;
+      }
+      let url;
+      try {
+        url = new URL(href, window.location.href);
+      } catch (e) {
+        return;
+      }
+      if (url.hostname && url.hostname !== window.location.hostname) {
+        link.setAttribute('target', '_blank');
+        const rel = new Set((link.getAttribute('rel') || '').split(/\s+/).filter(Boolean));
+        rel.add('noopener');
+        link.setAttribute('rel', Array.from(rel).join(' '));
+      } else {
+        link.removeAttribute('target');
+      }
+    });
+  });
+</script>
+<script src="/js/bootstrap.bundle.min.js"></script>
+
+    </footer>
+
+  </body>
+
+</html>

@@ -1,0 +1,448 @@
+<!doctype html>
+<html class="h-100" lang="en">
+
+  <head>
+      <script>
+    // Runs synchronously, before first paint, to avoid a flash of the wrong
+    // theme. Toggle click handling lives in snippets/navbar.njk.
+    (function () {
+      var stored = localStorage.getItem('theme');
+      var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-bs-theme', theme);
+    })();
+  </script>
+  <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Events</title>
+<meta name="title" content="Events">
+<meta name="author" content="Keith Dunstan">
+<meta name="description" content="The collected literary works of Keith Dunstan OAM">
+<meta name="generator" content="11straps">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://keithdunstan.org/events/">
+<meta property="og:site_name" content="Keith Dunstan">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="Events">
+<meta property="og:description" content="The collected literary works of Keith Dunstan OAM">
+<meta property="og:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta property="og:image:alt" content="Events">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://keithdunstan.org/events/">
+<meta name="twitter:title" content="Events">
+<meta name="twitter:description" content="The collected literary works of Keith Dunstan OAM">
+<meta name="twitter:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta name="twitter:image:alt" content="Events">
+<link rel="canonical" href="https://keithdunstan.org/events/">
+<meta name="geo.placename" content="Melbourne, Australia">
+<meta name="geo.region" content="AU-VIC">
+
+  <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
+  <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
+  <meta name="HandheldFriendly" content="true"/>
+
+
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+<link rel="manifest" href="/img/site.webmanifest">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-138874430-2');
+</script>
+  <!-- Global site tag (gtag.js) - Google Analytics end-->
+  <link rel="stylesheet" href="/css/theme.min.css">
+
+  </head>
+
+  <body>
+
+    <nav class="navbar navbar-expand-lg navbar-light pt-0">
+  <div class="container">
+    <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item me-1 d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" aria-current="page" href="/">Home</a>
+        </li>
+    <li class="nav-item me-1">
+          <a class="nav-link" href="/articles">Articles</a>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/books">Books</a>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/timeline/">Timeline</a>
+        </li>
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
+          <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
+            <li><a class="dropdown-item" href="/themes/">Themes</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/people/">People</a></li>
+            <li><a class="dropdown-item" href="/places/">Places</a></li>
+            <li><a class="dropdown-item" href="/organisations/">Organisations</a></li>
+            <li><a class="dropdown-item" href="/events/">Events</a></li>
+            <li><a class="dropdown-item" href="/publications/">Publications</a></li>
+            <li><a class="dropdown-item" href="/subjects/">Subjects</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
+          </ul>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/search.html">Search</a>
+        </li>
+
+
+       <!-- <li class="nav-item me-1">
+        <a class="nav-link" href="/blog">Sample Blog</a>
+        </li>-->
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var toggle = document.getElementById('theme-toggle');
+    var sunIcon = document.getElementById('theme-toggle-sun');
+    var moonIcon = document.getElementById('theme-toggle-moon');
+    if (!toggle || !sunIcon || !moonIcon) return;
+
+    var themeColorMeta = document.querySelector('meta[name="theme-color"]');
+
+    function applyIcons(theme) {
+      // Sun is shown in dark mode (click to go light); moon in light mode (click to go dark).
+      sunIcon.style.display = theme === 'dark' ? '' : 'none';
+      moonIcon.style.display = theme === 'dark' ? 'none' : '';
+      if (themeColorMeta) {
+        themeColorMeta.setAttribute('content', theme === 'dark' ? '#212529' : '#ffffff');
+      }
+    }
+
+    applyIcons(document.documentElement.getAttribute('data-bs-theme') || 'light');
+
+    toggle.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-bs-theme', next);
+      localStorage.setItem('theme', next);
+      applyIcons(next);
+    });
+  });
+</script>
+
+
+    <main class="container py-vh-5">
+      <div class="row d-flex justify-content-center">
+        <div class="col-12 col-lg-10 col-xl-8 page-prose">
+          <header>
+      <h1 class="h2 mb-2">Events</h1>
+</header>
+
+
+
+<p class="text-muted mb-4">29 events mentioned in Keith Dunstan's writing. Jump to a letter or scroll to browse.</p>
+
+<nav class="mb-5" aria-label="Alphabetical index">
+  <div class="d-flex flex-wrap gap-1">
+      <a href="#letter-#" class="btn btn-sm btn-outline-secondary">#</a>
+      <a href="#letter-A" class="btn btn-sm btn-outline-secondary">A</a>
+      <a href="#letter-B" class="btn btn-sm btn-outline-secondary">B</a>
+      <a href="#letter-C" class="btn btn-sm btn-outline-secondary">C</a>
+      <a href="#letter-D" class="btn btn-sm btn-outline-secondary">D</a>
+      <a href="#letter-E" class="btn btn-sm btn-outline-secondary">E</a>
+      <a href="#letter-F" class="btn btn-sm btn-outline-secondary">F</a>
+      <a href="#letter-G" class="btn btn-sm btn-outline-secondary">G</a>
+      <a href="#letter-H" class="btn btn-sm btn-outline-secondary">H</a>
+      <a href="#letter-I" class="btn btn-sm btn-outline-secondary">I</a>
+      <a href="#letter-J" class="btn btn-sm btn-outline-secondary">J</a>
+      <a href="#letter-K" class="btn btn-sm btn-outline-secondary">K</a>
+      <a href="#letter-L" class="btn btn-sm btn-outline-secondary">L</a>
+      <a href="#letter-M" class="btn btn-sm btn-outline-secondary">M</a>
+      <a href="#letter-N" class="btn btn-sm btn-outline-secondary">N</a>
+      <a href="#letter-O" class="btn btn-sm btn-outline-secondary">O</a>
+      <a href="#letter-P" class="btn btn-sm btn-outline-secondary">P</a>
+      <a href="#letter-Q" class="btn btn-sm btn-outline-secondary">Q</a>
+      <a href="#letter-R" class="btn btn-sm btn-outline-secondary">R</a>
+      <a href="#letter-S" class="btn btn-sm btn-outline-secondary">S</a>
+      <a href="#letter-T" class="btn btn-sm btn-outline-secondary">T</a>
+      <a href="#letter-U" class="btn btn-sm btn-outline-secondary">U</a>
+      <a href="#letter-V" class="btn btn-sm btn-outline-secondary">V</a>
+      <a href="#letter-W" class="btn btn-sm btn-outline-secondary">W</a>
+      <a href="#letter-X" class="btn btn-sm btn-outline-secondary">X</a>
+      <a href="#letter-Y" class="btn btn-sm btn-outline-secondary">Y</a>
+      <a href="#letter-Z" class="btn btn-sm btn-outline-secondary">Z</a>
+  </div>
+</nav>
+    <h2 id="letter-#" class="h4 mt-5 mb-3 border-bottom pb-2">#</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/1956-olympic-games/" class="text-decoration-none fs-6 fw-semibold">1956 Olympic Games</a><span class="text-muted small ms-2">(6 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The 1956 Melbourne Olympics were the first Games held in the Southern Hemisphere, nicknamed the &#39;Friendly Games&#39;, and opened by Prince Philip after a tour of Papua and New Guinea that Keith Dunstan covered as a young reporter.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/1960-tokyo-olympics/" class="text-decoration-none fs-6 fw-semibold">1960 Tokyo Olympics</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Tokyo was preparing to host the Olympic Games (held in 1964) when Keith Dunstan visited Japan at Christmas 1963 and was shown around the half-built Games venues by an over-enthusiastic public relations official.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/1962-commonwealth-games/" class="text-decoration-none fs-6 fw-semibold">1962 Commonwealth Games</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The 1962 British Empire and Commonwealth Games were held in Perth, where photographers still smarting from a Chelsea Flower Show soaking planted a sprinkler in Prince Philip&#39;s path and got the retaliatory royal outburst that finally gave Keith Dunstan&#39;s royal tour reporting a decent story.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/1963-royal-visit-to-australia/" class="text-decoration-none fs-6 fw-semibold">1963 Royal Visit to Australia</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Queen Elizabeth II and Prince Philip toured Australia from February to March 1963, taking in every state and the outback for the first time, a trip Keith Dunstan covered as a Royal Tour reporter.</dd></dl>
+    <h2 id="letter-A" class="h4 mt-5 mb-3 border-bottom pb-2">A</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/adelaide-festival-of-arts/" class="text-decoration-none fs-6 fw-semibold">Adelaide Festival of Arts</a><span class="text-muted small ms-2">(7 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Adelaide Festival of Arts is Australia&#39;s oldest major arts festival, launched in 1960, whose growing reputation Keith Dunstan cited more than once in the Bulletin as proof Melbourne&#39;s own Moomba festival needed to lift its game.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/anzac-day/" class="text-decoration-none fs-6 fw-semibold">Anzac Day</a><span class="text-muted small ms-2">(5 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Anzac Day, held every 25 April, commemorates the 1915 Gallipoli landing and Australia&#39;s war dead; for Keith Dunstan&#39;s family it was a fraught annual ritual, the one day his Victoria Cross-winning father allowed himself to remember, and briefly relive, the horror of Lone Pine.</dd></dl>
+    <h2 id="letter-B" class="h4 mt-5 mb-3 border-bottom pb-2">B</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/battle-of-waterloo/" class="text-decoration-none fs-6 fw-semibold">Battle of Waterloo</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Battle of Waterloo, fought on 18 June 1815 near Brussels, was Napoleon Bonaparte&#39;s final defeat at the hands of the Duke of Wellington and the Prussians, ending the Napoleonic Wars and Napoleon&#39;s rule; Keith Dunstan described a 1972 re-enactment by the Victorian War Games Association staged at the Oakleigh Motel, where Napoleon was played by the restaurant manager.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/black-line/" class="text-decoration-none fs-6 fw-semibold">Black Line</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Black Line was Governor George Arthur&#39;s 1830 attempt to drive Tasmania&#39;s Aboriginal people into the Tasman Peninsula with a human chain of some 5000 soldiers, settlers and convicts, a costly failure that captured two people.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/black-war/" class="text-decoration-none fs-6 fw-semibold">Black War</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Black War was the conflict between British settlers and Aboriginal Tasmanians from the mid-1820s to the early 1830s, which devastated the island&#39;s Indigenous population.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/boer-war/" class="text-decoration-none fs-6 fw-semibold">Boer War</a><span class="text-muted small ms-2">(4 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Boer War of 1899 to 1902 was the conflict in which Arthur Lynch, one of the Bulletin-era eccentrics Keith Dunstan profiled in &#39;Ratbags&#39;, fought for the Boers against the British Empire before his later trial for treason in London.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/brownlow-medal/" class="text-decoration-none fs-6 fw-semibold">Brownlow Medal</a><span class="text-muted small ms-2">(5 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Brownlow Medal is the Australian Football League&#39;s annual award for the fairest and best player in the home-and-away season, voted by umpires after each game; Keith Dunstan described the drama of Len Thompson bringing his 1972 Brownlow to the footballers&#39; Mass at St Francis Church to be blessed.</dd></dl>
+    <h2 id="letter-C" class="h4 mt-5 mb-3 border-bottom pb-2">C</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/chelsea-flower-show/" class="text-decoration-none fs-6 fw-semibold">Chelsea Flower Show</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Chelsea Flower Show is the Royal Horticultural Society&#39;s flagship London event, where in 1959 a testy Prince Philip denied switching on sprinklers to drench pursuing photographers, a grudge the press finally settled three years later at the Commonwealth Games in Perth, as Keith Dunstan recalled.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/conscription-referendum/" class="text-decoration-none fs-6 fw-semibold">Conscription referendum</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Australia held two conscription referendums during the First World War, in October 1916 and December 1917, both narrowly defeated after some of the bitterest campaigns in the nation&#39;s history.</dd></dl>
+    <h2 id="letter-D" class="h4 mt-5 mb-3 border-bottom pb-2">D</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/davis-cup/" class="text-decoration-none fs-6 fw-semibold">Davis Cup</a><span class="text-muted small ms-2">(7 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Davis Cup is international men&#39;s tennis&#39;s premier team competition, whose declining Australian fortunes Keith Dunstan used to illustrate a theory that Australians lose interest in a sport entirely the moment the national team stops winning it.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/derby-day/" class="text-decoration-none fs-6 fw-semibold">Derby Day</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Derby Day is the Saturday that opens Melbourne&#39;s Flemington Cup week, the day Jean Shrimpton outraged racegoers with her miniskirt in 1965.</dd></dl>
+    <h2 id="letter-E" class="h4 mt-5 mb-3 border-bottom pb-2">E</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/exhibition-street/" class="text-decoration-none fs-6 fw-semibold">Exhibition Street</a><span class="text-muted small ms-2">(7 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Exhibition Street is one of the Melbourne CBD&#39;s main thoroughfares, home in the early 1960s to the newly built Southern Cross Hotel that Keith Dunstan toured for its novelties on opening.</dd></dl>
+    <h2 id="letter-F" class="h4 mt-5 mb-3 border-bottom pb-2">F</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/festival-hall/" class="text-decoration-none fs-6 fw-semibold">Festival Hall</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Festival Hall was one of the Melbourne landmarks passed by the buses taking guests to Harry Miller&#39;s secret first-night party for Hair.</dd></dl>
+    <h2 id="letter-M" class="h4 mt-5 mb-3 border-bottom pb-2">M</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-centennial-exhibition/" class="text-decoration-none fs-6 fw-semibold">Melbourne Centennial Exhibition</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne Centennial International Exhibition of 1888 marked a hundred years of European settlement, for which the Federal Coffee Palace was built.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-cup/" class="text-decoration-none fs-6 fw-semibold">Melbourne Cup</a><span class="text-muted small ms-2">(36 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne Cup is Australia&#39;s premier horse race, run at Flemington each November since 1861, whose surrounding carnival of fashion parades and society spectacle increasingly eclipsed the racing itself in Keith Dunstan&#39;s sceptical Bulletin coverage of the early 1960s.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-exhibition-of-1854/" class="text-decoration-none fs-6 fw-semibold">Melbourne Exhibition of 1854</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne Exhibition of 1854 was the colony&#39;s first exhibition of its products, held in a glass building modelled on London&#39;s Crystal Palace and opened the day the Age first appeared.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-international-exhibition/" class="text-decoration-none fs-6 fw-semibold">Melbourne International Exhibition</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne International Exhibition of 1880 was the vast world&#39;s fair held in the new Royal Exhibition Building, with 32,000 exhibits from around the world.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-international-film-festival/" class="text-decoration-none fs-6 fw-semibold">Melbourne International Film Festival</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne International Film Festival is one of the world&#39;s oldest and most respected film festivals, founded in the early 1950s and recognised by the International Federation of Film Producers&#39; Associations, which by 1964 had made the Palais Theatre at St Kilda its permanent home and which Keith Dunstan covered for the Bulletin.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-royal-show/" class="text-decoration-none fs-6 fw-semibold">Melbourne Royal Show</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne Royal Show is the annual agricultural exhibition held at the Melbourne Showground, the standard against which Jim Allen benchmarked his own South Boorook cattle show, complete with judging, ribbons and champion honours.</dd></dl>
+    <h2 id="letter-S" class="h4 mt-5 mb-3 border-bottom pb-2">S</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/second-world-war/" class="text-decoration-none fs-6 fw-semibold">Second World War</a><span class="text-muted small ms-2">(4 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Second World War of 1939 to 1945 took a generation of young Australians, Keith Dunstan among them as an RAAF trainee pilot, to the Middle East, the Pacific islands and Borneo, and coloured much of his early writing for The Herald.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/sportsmen&#39;s-thousand/" class="text-decoration-none fs-6 fw-semibold">Sportsmen&#39;s Thousand</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Sportsmen&#39;s Thousand was a First World War recruiting drive of 1915 that called on Australia&#39;s footballers, cricketers, boxers and athletes to enlist together in the greatest sporting adventure of all.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/sydney-eisteddfod/" class="text-decoration-none fs-6 fw-semibold">Sydney Eisteddfod</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Sydney Eisteddfod is the city&#39;s performing arts competition, in which Bea Miles entered for poetry reading in 1947 and 1948.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/sydney-international-exhibition/" class="text-decoration-none fs-6 fw-semibold">Sydney International Exhibition</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Sydney International Exhibition of 1879 was held in the Garden Palace in the Domain, the first international exhibition in Australia.</dd></dl>
+    <h2 id="letter-W" class="h4 mt-5 mb-3 border-bottom pb-2">W</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/walk-against-want/" class="text-decoration-none fs-6 fw-semibold">Walk Against Want</a>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Walk Against Want was a 1967 Melbourne charity walk organised for community aid abroad and inter-church union, in which more than 1200 people set out from the Sidney Myer Music Bowl and walked 20 miles to Dandenong Town Hall, raising nearly $18,000 and producing spectacular quantities of blisters.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/waterloo-cup/" class="text-decoration-none fs-6 fw-semibold">Waterloo Cup</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Waterloo Cup is England&#39;s premier coursing event, run annually in Lancashire since 1836, whose format and scoring system Keith Dunstan explained in &#39;Sports&#39; while tracing the history of hare coursing as it was imported to Australia by the same pastoral gentry who brought rabbit shooting and fox hunting.</dd></dl>
+
+<p class="mt-5 text-muted small">See all topics under <a href="/topics/">Topics</a>.</p>
+
+
+
+
+        </div>
+      </div>
+    </main>
+
+    <footer class="container">
+      <div class="row border-top py-5">
+  <div class="col-12">
+    <p class="text-center text-muted">
+      <img src="/img/keith.png" alt="Image of Keith Dunstan" width="60" height="60" class="mt-1 me-3 rounded-circle mb-3">
+      <br><strong class="d-block mb-1">Published by the Keith Dunstan Literary Estate</strong>
+      <small>Keith Dunstan Archive &mdash; a digital edition of the collected journalism and books of Keith Dunstan OAM</small>
+      <br><br>
+      <small>
+        <a href="/about/" class="link-secondary">About this archive</a>
+        &ensp;&middot;&ensp;
+        <a href="/licence/" class="link-secondary">Rights &amp; reuse</a>
+      </small>
+      <br><br>
+      <small>&copy; Literary Estate of Keith Dunstan. Works by Keith Dunstan are published under a <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license" class="link-secondary">Creative Commons Attribution&ndash;NonCommercial&ndash;NoDerivatives 4.0 International Licence</a>.</small>
+    </p>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const yearElement = document.getElementById('copyright-year');
+    if (yearElement) {
+      const currentYear = new Date().getFullYear();
+      yearElement.textContent = '1962-' + currentYear;
+    }
+  });
+</script>
+<script>
+  // Site-wide link behaviour: external links open in a new tab, internal
+  // links stay in the current tab. Runs on every rendered anchor rather than
+  // requiring target="_blank" to be hand-added to templates and the ~170
+  // markdown content files (including the Trove source link appended to
+  // every transcribed article), so new content gets correct behaviour
+  // automatically.
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href]').forEach(function (link) {
+      const href = link.getAttribute('href');
+      if (!href || href.charAt(0) === '#' || /^(mailto|tel|javascript):/i.test(href)) {
+        return;
+      }
+      let url;
+      try {
+        url = new URL(href, window.location.href);
+      } catch (e) {
+        return;
+      }
+      if (url.hostname && url.hostname !== window.location.hostname) {
+        link.setAttribute('target', '_blank');
+        const rel = new Set((link.getAttribute('rel') || '').split(/\s+/).filter(Boolean));
+        rel.add('noopener');
+        link.setAttribute('rel', Array.from(rel).join(' '));
+      } else {
+        link.removeAttribute('target');
+      }
+    });
+  });
+</script>
+<script src="/js/bootstrap.bundle.min.js"></script>
+
+    </footer>
+
+  </body>
+
+</html>

@@ -1,0 +1,406 @@
+<!doctype html>
+<html class="h-100" lang="en">
+
+  <head>
+      <script>
+    // Runs synchronously, before first paint, to avoid a flash of the wrong
+    // theme. Toggle click handling lives in snippets/navbar.njk.
+    (function () {
+      var stored = localStorage.getItem('theme');
+      var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-bs-theme', theme);
+    })();
+  </script>
+  <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications</title>
+<meta name="title" content="Publications">
+<meta name="author" content="Keith Dunstan">
+<meta name="description" content="The collected literary works of Keith Dunstan OAM">
+<meta name="generator" content="11straps">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://keithdunstan.org/publications/">
+<meta property="og:site_name" content="Keith Dunstan">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="Publications">
+<meta property="og:description" content="The collected literary works of Keith Dunstan OAM">
+<meta property="og:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta property="og:image:alt" content="Publications">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://keithdunstan.org/publications/">
+<meta name="twitter:title" content="Publications">
+<meta name="twitter:description" content="The collected literary works of Keith Dunstan OAM">
+<meta name="twitter:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta name="twitter:image:alt" content="Publications">
+<link rel="canonical" href="https://keithdunstan.org/publications/">
+<meta name="geo.placename" content="Melbourne, Australia">
+<meta name="geo.region" content="AU-VIC">
+
+  <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
+  <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
+  <meta name="HandheldFriendly" content="true"/>
+
+
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+<link rel="manifest" href="/img/site.webmanifest">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-138874430-2');
+</script>
+  <!-- Global site tag (gtag.js) - Google Analytics end-->
+  <link rel="stylesheet" href="/css/theme.min.css">
+
+  </head>
+
+  <body>
+
+    <nav class="navbar navbar-expand-lg navbar-light pt-0">
+  <div class="container">
+    <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item me-1 d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" aria-current="page" href="/">Home</a>
+        </li>
+    <li class="nav-item me-1">
+          <a class="nav-link" href="/articles">Articles</a>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/books">Books</a>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/timeline/">Timeline</a>
+        </li>
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
+          <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
+            <li><a class="dropdown-item" href="/themes/">Themes</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/people/">People</a></li>
+            <li><a class="dropdown-item" href="/places/">Places</a></li>
+            <li><a class="dropdown-item" href="/organisations/">Organisations</a></li>
+            <li><a class="dropdown-item" href="/events/">Events</a></li>
+            <li><a class="dropdown-item" href="/publications/">Publications</a></li>
+            <li><a class="dropdown-item" href="/subjects/">Subjects</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
+          </ul>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/search.html">Search</a>
+        </li>
+
+
+       <!-- <li class="nav-item me-1">
+        <a class="nav-link" href="/blog">Sample Blog</a>
+        </li>-->
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var toggle = document.getElementById('theme-toggle');
+    var sunIcon = document.getElementById('theme-toggle-sun');
+    var moonIcon = document.getElementById('theme-toggle-moon');
+    if (!toggle || !sunIcon || !moonIcon) return;
+
+    var themeColorMeta = document.querySelector('meta[name="theme-color"]');
+
+    function applyIcons(theme) {
+      // Sun is shown in dark mode (click to go light); moon in light mode (click to go dark).
+      sunIcon.style.display = theme === 'dark' ? '' : 'none';
+      moonIcon.style.display = theme === 'dark' ? 'none' : '';
+      if (themeColorMeta) {
+        themeColorMeta.setAttribute('content', theme === 'dark' ? '#212529' : '#ffffff');
+      }
+    }
+
+    applyIcons(document.documentElement.getAttribute('data-bs-theme') || 'light');
+
+    toggle.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-bs-theme', next);
+      localStorage.setItem('theme', next);
+      applyIcons(next);
+    });
+  });
+</script>
+
+
+    <main class="container py-vh-5">
+      <div class="row d-flex justify-content-center">
+        <div class="col-12 col-lg-10 col-xl-8 page-prose">
+          <header>
+      <h1 class="h2 mb-2">Publications</h1>
+</header>
+
+
+
+<p class="text-muted mb-4">21 publications mentioned in Keith Dunstan's writing. Jump to a letter or scroll to browse.</p>
+
+<nav class="mb-5" aria-label="Alphabetical index">
+  <div class="d-flex flex-wrap gap-1">
+      <a href="#letter-#" class="btn btn-sm btn-outline-secondary">#</a>
+      <a href="#letter-A" class="btn btn-sm btn-outline-secondary">A</a>
+      <a href="#letter-B" class="btn btn-sm btn-outline-secondary">B</a>
+      <a href="#letter-C" class="btn btn-sm btn-outline-secondary">C</a>
+      <a href="#letter-D" class="btn btn-sm btn-outline-secondary">D</a>
+      <a href="#letter-E" class="btn btn-sm btn-outline-secondary">E</a>
+      <a href="#letter-F" class="btn btn-sm btn-outline-secondary">F</a>
+      <a href="#letter-G" class="btn btn-sm btn-outline-secondary">G</a>
+      <a href="#letter-H" class="btn btn-sm btn-outline-secondary">H</a>
+      <a href="#letter-I" class="btn btn-sm btn-outline-secondary">I</a>
+      <a href="#letter-J" class="btn btn-sm btn-outline-secondary">J</a>
+      <a href="#letter-K" class="btn btn-sm btn-outline-secondary">K</a>
+      <a href="#letter-L" class="btn btn-sm btn-outline-secondary">L</a>
+      <a href="#letter-M" class="btn btn-sm btn-outline-secondary">M</a>
+      <a href="#letter-N" class="btn btn-sm btn-outline-secondary">N</a>
+      <a href="#letter-O" class="btn btn-sm btn-outline-secondary">O</a>
+      <a href="#letter-P" class="btn btn-sm btn-outline-secondary">P</a>
+      <a href="#letter-Q" class="btn btn-sm btn-outline-secondary">Q</a>
+      <a href="#letter-R" class="btn btn-sm btn-outline-secondary">R</a>
+      <a href="#letter-S" class="btn btn-sm btn-outline-secondary">S</a>
+      <a href="#letter-T" class="btn btn-sm btn-outline-secondary">T</a>
+      <a href="#letter-U" class="btn btn-sm btn-outline-secondary">U</a>
+      <a href="#letter-V" class="btn btn-sm btn-outline-secondary">V</a>
+      <a href="#letter-W" class="btn btn-sm btn-outline-secondary">W</a>
+      <a href="#letter-X" class="btn btn-sm btn-outline-secondary">X</a>
+      <a href="#letter-Y" class="btn btn-sm btn-outline-secondary">Y</a>
+      <a href="#letter-Z" class="btn btn-sm btn-outline-secondary">Z</a>
+  </div>
+</nav>
+    <h2 id="letter-A" class="h4 mt-5 mb-3 border-bottom pb-2">A</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/adelaide-news/" class="text-decoration-none fs-6 fw-semibold">Adelaide News</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Adelaide News was the afternoon newspaper a 22-year-old Rupert Murdoch inherited in 1953, and which he turned into a scandal-filled tabloid that became the launching pad for his global media empire.</dd></dl>
+    <h2 id="letter-B" class="h4 mt-5 mb-3 border-bottom pb-2">B</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/brisbane-courier/" class="text-decoration-none fs-6 fw-semibold">Brisbane Courier</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Brisbane Courier was Queensland&#39;s leading morning newspaper, which reported Billy Hughes being pelted with eggs at Warwick in 1917.</dd></dl>
+    <h2 id="letter-D" class="h4 mt-5 mb-3 border-bottom pb-2">D</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/daily-mail/" class="text-decoration-none fs-6 fw-semibold">Daily Mail</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Daily Mail is the London newspaper that reported Tom Campbell Black&#39;s marriage proposal to the actress Florence Desmond on the eve of the 1934 air race.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/daily-mirror/" class="text-decoration-none fs-6 fw-semibold">Daily Mirror</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Daily Mirror is the London newspaper that greeted Britain&#39;s first atomic bomb test in 1952 with &#39;Britain is GREAT BRITAIN once again&#39;.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/daily-telegraph/" class="text-decoration-none fs-6 fw-semibold">Daily Telegraph</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Daily Telegraph is the London newspaper that praised the Australian navy&#39;s humanity after HMAS Sydney sank the Emden in 1914.</dd></dl>
+    <h2 id="letter-H" class="h4 mt-5 mb-3 border-bottom pb-2">H</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/herald-sun/" class="text-decoration-none fs-6 fw-semibold">Herald Sun</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Herald Sun was the tabloid formed by the 1990 merger of Melbourne&#39;s morning Sun News-Pictorial and evening Herald, a consolidation Keith Dunstan mourned in &#39;No Brains on Tuesday&#39; as the death of the scrappy, pictures-first Sun he had grown up inside.</dd></dl>
+    <h2 id="letter-M" class="h4 mt-5 mb-3 border-bottom pb-2">M</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/melbourne-herald/" class="text-decoration-none fs-6 fw-semibold">Melbourne Herald</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Melbourne Herald was Melbourne&#39;s afternoon daily newspaper from 1840 to 1990, when it merged with &#39;The Sun&#39; to become &#39;The Herald Sun&#39;; Keith Dunstan worked there for most of his career, and it appears frequently in his Bulletin columns as the voice of Melbourne civic opinion.</dd></dl>
+    <h2 id="letter-N" class="h4 mt-5 mb-3 border-bottom pb-2">N</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/new-york-times/" class="text-decoration-none fs-6 fw-semibold">New York Times</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The New York Times is the American newspaper of record whose unimpressed review of &#39;The Misfits&#39; Keith Dunstan cited before offering his own, kinder verdict on the film&#39;s denim.</dd></dl>
+    <h2 id="letter-P" class="h4 mt-5 mb-3 border-bottom pb-2">P</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/private-eye/" class="text-decoration-none fs-6 fw-semibold">Private Eye</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Private Eye is the London satirical fortnightly magazine co-founded by Peter Cook in 1961, whose pages gave Barry McKenzie his public life for more than a decade from 1964, running the comic strip that introduced Australian slang to British readers.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/punch/" class="text-decoration-none fs-6 fw-semibold">Punch</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">Punch was the long-running London satirical weekly founded in 1841, which Keith Dunstan drew on in &#39;Knockers&#39; for its 1971 post-cricket-tour commentary suggesting that an exchange of insults was the best way to keep up the Anglo-Australian relationship, and for its Clement Freud-backed verdict that Australians were a second-class people who happened to be wonderfully touchy.</dd></dl>
+    <h2 id="letter-S" class="h4 mt-5 mb-3 border-bottom pb-2">S</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/sydney-gazette/" class="text-decoration-none fs-6 fw-semibold">Sydney Gazette</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Sydney Gazette was Australia&#39;s first newspaper, founded in 1803, which reported the murder of Robert Wardell in 1834.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/sydney-morning-herald/" class="text-decoration-none fs-6 fw-semibold">Sydney Morning Herald</a><span class="text-muted small ms-2">(16 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Sydney Morning Herald was the Fairfax broadsheet that, with the Age, lured Keith Dunstan away from Melbourne&#39;s Sun News-Pictorial in 1985, an offer of double the money he accepted with the guilty sense of having done a Ron Barassi on his own alma mater.</dd></dl>
+    <h2 id="letter-T" class="h4 mt-5 mb-3 border-bottom pb-2">T</h2>
+    <dl>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/the-age/" class="text-decoration-none fs-6 fw-semibold">The Age</a><span class="text-muted small ms-2">(23 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Age is Melbourne&#39;s broadsheet newspaper, founded in 1854 and long the rival of Keith Dunstan&#39;s own Herald and Sun, whose letters pages hosted the public feud between traditionalist and modernist painters that he covered for the Bulletin in 1962.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/the-argus/" class="text-decoration-none fs-6 fw-semibold">The Argus</a><span class="text-muted small ms-2">(49 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Argus was one of Melbourne&#39;s oldest newspapers until its 1957 closure, a masthead Keith Murdoch was secretly plotting to buy and turn against his own Herald and Weekly Times empire when he died in 1952, a near-miss Keith Dunstan recounted through his Murdoch-loyalist father&#39;s eyes.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/the-australasian/" class="text-decoration-none fs-6 fw-semibold">The Australasian</a><span class="text-muted small ms-2">(5 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Australasian was a Melbourne weekly newspaper, sister to the Argus.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/the-australian/" class="text-decoration-none fs-6 fw-semibold">The Australian</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Australian of 1824 was Sydney&#39;s first independent newspaper, founded by Robert Wardell and William Charles Wentworth without the Governor&#39;s permission, not to be confused with the national daily of the same name.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/the-bulletin/" class="text-decoration-none fs-6 fw-semibold">The Bulletin</a><span class="text-muted small ms-2">(16 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Bulletin was the century-old national weekly Keith Dunstan wrote for under the pseudonym John Batman for many years, one of the mastheads he mourned in a long list of newspapers that had died by the time he wrote about his enduring love of the printed page.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/the-herald/" class="text-decoration-none fs-6 fw-semibold">The Herald</a><span class="text-muted small ms-2">(22 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Herald was Melbourne&#39;s evening broadsheet and flagship of the Herald and Weekly Times group, the paper Keith Dunstan joined as a cadet reporter in the late 1940s despite his own father&#39;s warning that journalism led to a hack&#39;s life.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/the-leader/" class="text-decoration-none fs-6 fw-semibold">The Leader</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Leader was a Melbourne weekly newspaper, sister to the Age, whose dramatic account of the 1889 Collins Street fire described flames that simply laughed at the efforts of the fire brigades.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/the-sportsman/" class="text-decoration-none fs-6 fw-semibold">The Sportsman</a><span class="text-muted small ms-2">(1 article)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Sportsman was a Melbourne sporting newspaper of the late nineteenth century.</dd>
+
+  <dt class="mb-1 mt-4">
+    <a href="/topic/the-times/" class="text-decoration-none fs-6 fw-semibold">The Times</a><span class="text-muted small ms-2">(2 articles)</span>
+  </dt>
+    <dd class="text-muted mb-1 ms-0 small">The Times is the London newspaper of record.</dd></dl>
+
+<p class="mt-5 text-muted small">See all topics under <a href="/topics/">Topics</a>.</p>
+
+
+
+
+        </div>
+      </div>
+    </main>
+
+    <footer class="container">
+      <div class="row border-top py-5">
+  <div class="col-12">
+    <p class="text-center text-muted">
+      <img src="/img/keith.png" alt="Image of Keith Dunstan" width="60" height="60" class="mt-1 me-3 rounded-circle mb-3">
+      <br><strong class="d-block mb-1">Published by the Keith Dunstan Literary Estate</strong>
+      <small>Keith Dunstan Archive &mdash; a digital edition of the collected journalism and books of Keith Dunstan OAM</small>
+      <br><br>
+      <small>
+        <a href="/about/" class="link-secondary">About this archive</a>
+        &ensp;&middot;&ensp;
+        <a href="/licence/" class="link-secondary">Rights &amp; reuse</a>
+      </small>
+      <br><br>
+      <small>&copy; Literary Estate of Keith Dunstan. Works by Keith Dunstan are published under a <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license" class="link-secondary">Creative Commons Attribution&ndash;NonCommercial&ndash;NoDerivatives 4.0 International Licence</a>.</small>
+    </p>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const yearElement = document.getElementById('copyright-year');
+    if (yearElement) {
+      const currentYear = new Date().getFullYear();
+      yearElement.textContent = '1962-' + currentYear;
+    }
+  });
+</script>
+<script>
+  // Site-wide link behaviour: external links open in a new tab, internal
+  // links stay in the current tab. Runs on every rendered anchor rather than
+  // requiring target="_blank" to be hand-added to templates and the ~170
+  // markdown content files (including the Trove source link appended to
+  // every transcribed article), so new content gets correct behaviour
+  // automatically.
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href]').forEach(function (link) {
+      const href = link.getAttribute('href');
+      if (!href || href.charAt(0) === '#' || /^(mailto|tel|javascript):/i.test(href)) {
+        return;
+      }
+      let url;
+      try {
+        url = new URL(href, window.location.href);
+      } catch (e) {
+        return;
+      }
+      if (url.hostname && url.hostname !== window.location.hostname) {
+        link.setAttribute('target', '_blank');
+        const rel = new Set((link.getAttribute('rel') || '').split(/\s+/).filter(Boolean));
+        rel.add('noopener');
+        link.setAttribute('rel', Array.from(rel).join(' '));
+      } else {
+        link.removeAttribute('target');
+      }
+    });
+  });
+</script>
+<script src="/js/bootstrap.bundle.min.js"></script>
+
+    </footer>
+
+  </body>
+
+</html>

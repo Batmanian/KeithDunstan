@@ -1,0 +1,357 @@
+<!doctype html>
+<html class="h-100" lang="en">
+
+  <head>
+      <script>
+    // Runs synchronously, before first paint, to avoid a flash of the wrong
+    // theme. Toggle click handling lives in snippets/navbar.njk.
+    (function () {
+      var stored = localStorage.getItem('theme');
+      var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-bs-theme', theme);
+    })();
+  </script>
+  <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social change</title>
+<meta name="title" content="Social change">
+<meta name="author" content="Keith Dunstan">
+<meta name="description" content="The collected literary works of Keith Dunstan OAM">
+<meta name="generator" content="11straps">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://keithdunstan.org/themes/social-change/">
+<meta property="og:site_name" content="Keith Dunstan">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="Social change">
+<meta property="og:description" content="The collected literary works of Keith Dunstan OAM">
+<meta property="og:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta property="og:image:alt" content="Social change">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://keithdunstan.org/themes/social-change/">
+<meta name="twitter:title" content="Social change">
+<meta name="twitter:description" content="The collected literary works of Keith Dunstan OAM">
+<meta name="twitter:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta name="twitter:image:alt" content="Social change">
+<link rel="canonical" href="https://keithdunstan.org/themes/social-change/">
+<meta name="geo.placename" content="Melbourne, Australia">
+<meta name="geo.region" content="AU-VIC">
+
+  <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
+  <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
+  <meta name="HandheldFriendly" content="true"/>
+
+
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+<link rel="manifest" href="/img/site.webmanifest">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-138874430-2');
+</script>
+  <!-- Global site tag (gtag.js) - Google Analytics end-->
+  <link rel="stylesheet" href="/css/theme.min.css">
+
+  </head>
+
+  <body>
+
+    <nav class="navbar navbar-expand-lg navbar-light pt-0">
+  <div class="container">
+    <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item me-1 d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" aria-current="page" href="/">Home</a>
+        </li>
+    <li class="nav-item me-1">
+          <a class="nav-link" href="/articles">Articles</a>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/books">Books</a>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/timeline/">Timeline</a>
+        </li>
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
+          <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
+            <li><a class="dropdown-item" href="/themes/">Themes</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/people/">People</a></li>
+            <li><a class="dropdown-item" href="/places/">Places</a></li>
+            <li><a class="dropdown-item" href="/organisations/">Organisations</a></li>
+            <li><a class="dropdown-item" href="/events/">Events</a></li>
+            <li><a class="dropdown-item" href="/publications/">Publications</a></li>
+            <li><a class="dropdown-item" href="/subjects/">Subjects</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
+          </ul>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/search.html">Search</a>
+        </li>
+
+
+       <!-- <li class="nav-item me-1">
+        <a class="nav-link" href="/blog">Sample Blog</a>
+        </li>-->
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var toggle = document.getElementById('theme-toggle');
+    var sunIcon = document.getElementById('theme-toggle-sun');
+    var moonIcon = document.getElementById('theme-toggle-moon');
+    if (!toggle || !sunIcon || !moonIcon) return;
+
+    var themeColorMeta = document.querySelector('meta[name="theme-color"]');
+
+    function applyIcons(theme) {
+      // Sun is shown in dark mode (click to go light); moon in light mode (click to go dark).
+      sunIcon.style.display = theme === 'dark' ? '' : 'none';
+      moonIcon.style.display = theme === 'dark' ? 'none' : '';
+      if (themeColorMeta) {
+        themeColorMeta.setAttribute('content', theme === 'dark' ? '#212529' : '#ffffff');
+      }
+    }
+
+    applyIcons(document.documentElement.getAttribute('data-bs-theme') || 'light');
+
+    toggle.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-bs-theme', next);
+      localStorage.setItem('theme', next);
+      applyIcons(next);
+    });
+  });
+</script>
+
+
+    <main class="container py-vh-5 theme-page">
+      <div class="row d-flex justify-content-center">
+        <div class="col-12 col-lg-10 col-xl-8">
+
+          <header class="mb-4">
+            <p class="text-muted small mb-1"><a href="/themes/" class="text-decoration-none">Themes</a></p>
+            <h1 class="h2 mb-3">Social change</h1>
+            <p class="lead text-muted mb-0">Australia&#39;s moral and social upheavals, from the wowsers to women&#39;s liberation, tracked across fifty years.</p>
+          </header>
+
+          <!-- Editorial introduction -->
+          <div class="theme-intro mb-5 pb-4 border-bottom">
+            <p>Keith Dunstan was not, by instinct, a social revolutionary. He found comfortable middle-class Melbourne congenial and said so. But the country around him was changing constantly — women's liberation, the end of the White Australia Policy, the decriminalisation of homosexuality, the retreat of the wowsers, the liberalisation of licensing laws — and his journalism tracked these changes with a curiosity that modulated between bemusement and genuine interest.</p>
+<p><em>Wowsers</em> (1968) was his most direct engagement with Australia's puritanical tradition: a history of the temperance movement, Sunday trading restrictions, censorship and moral policing that explained how much of the country's social life had been shaped by people determined to prevent enjoyment. The book was written at the moment when that tradition was finally losing its grip, and it captured the transition with the advantage of hindsight. By the 1990s and 2000s, the wowsers had retreated sufficiently that the battles seemed almost comical — but Dunstan remembered what they had actually been like.</p>
+<p>His Walkabout pieces on beachwear, freedom of access to beaches, and the slow liberalisation of Australian public life catch him in a different register: more amused than alarmed, interested in the gap between official attitudes and actual behaviour. He had lived through enough Australian social history to understand how rapidly things that seemed permanent could change.</p>
+
+          </div>
+
+          <!-- Featured articles -->
+          <section class="mb-5">
+            <h2 class="h4 mb-3">Representative articles</h2>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="p-3 border rounded h-100">
+                  <p class="text-muted small mb-1">Walkabout &middot; Jan 1968</p>
+                  <p class="mb-0 fw-semibold"><a href="/articles/walkabout-magazine/1968/the-bikini-what-next/" class="text-decoration-none">&ldquo;The Bikini, What Next?&rdquo;</a></p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="p-3 border rounded h-100">
+                  <p class="text-muted small mb-1">Walkabout &middot; Jan 1963</p>
+                  <p class="mb-0 fw-semibold"><a href="/articles/walkabout-magazine/1963/freedom-of-beach/" class="text-decoration-none">&ldquo;Freedom of Beach&rdquo;</a></p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="p-3 border rounded h-100">
+                  <p class="text-muted small mb-1">The Age &middot; 6 Jun 2011</p>
+                  <p class="mb-0 fw-semibold"><a href="/articles/the-age/swear-fines-a-nonsense-when-invective-is-so-ineffective/" class="text-decoration-none">&ldquo;Swear fines a nonsense when invective is so ineffective&rdquo;</a></p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Related books -->
+          <section class="mb-5">
+            <h2 class="h4 mb-3">Related books</h2>
+            <ul class="list-unstyled">
+                <li class="mb-3 pb-3 border-bottom">
+                  <p class="mb-1"><a href="/wowsers" class="fw-semibold text-decoration-none">Wowsers</a>
+                    <span class="text-muted small ms-2">(1968)</span>
+                  </p><p class="text-muted small mb-0">Documents the prudery of an early Australia aiming to shed its image as a place of convicts and rough behaviour.</p>
+                </li>
+                <li class="mb-3 pb-3 border-bottom">
+                  <p class="mb-1"><a href="/ratbags" class="fw-semibold text-decoration-none">Ratbags</a>
+                    <span class="text-muted small ms-2">(1980)</span>
+                  </p><p class="text-muted small mb-0">Profiles Australia&#39;s great eccentrics, from Bea Miles to Percy Grainger.</p>
+                </li>
+                <li class="mb-3 pb-3 border-bottom">
+                  <p class="mb-1"><a href="/a-day-in-the-life-of-australia" class="fw-semibold text-decoration-none">A Day in the Life of Australia</a>
+                    <span class="text-muted small ms-2">(1989)</span>
+                  </p><p class="text-muted small mb-0">An historical account of Australia for each day of the year, commissioned by The Age for the 1988 bicentennial.</p>
+                </li>
+            </ul>
+          </section>
+
+          <!-- People, Places, Topics -->
+          <div class="row g-4 mb-5">
+            <div class="col-md-4">
+              <h2 class="h5 border-bottom pb-2 mb-3">People</h2>
+              <ul class="list-unstyled mb-0">
+                <li class="mb-1"><a href="/topic/germaine-greer/" class="text-decoration-none">Germaine Greer</a></li>
+                <li class="mb-1"><a href="/topic/william-gocher/" class="text-decoration-none">William Gocher</a></li>
+                <li class="mb-1"><a href="/topic/barry-humphries/" class="text-decoration-none">Barry Humphries</a></li>
+              </ul>
+            </div>
+            <div class="col-md-4">
+              <h2 class="h5 border-bottom pb-2 mb-3">Places</h2>
+              <ul class="list-unstyled mb-0">
+                <li class="mb-1"><a href="/topic/australia/" class="text-decoration-none">Australia</a></li>
+                <li class="mb-1"><a href="/topic/melbourne/" class="text-decoration-none">Melbourne</a></li>
+                <li class="mb-1"><a href="/topic/manly/" class="text-decoration-none">Manly</a></li>
+              </ul>
+            </div>
+            <div class="col-md-4">
+              <h2 class="h5 border-bottom pb-2 mb-3">Topics</h2>
+              <div class="d-flex flex-wrap gap-1">
+                <a href="/topic/wowsers/" class="badge bg-secondary text-decoration-none">wowsers</a>
+                <a href="/topic/women&#39;s-liberation/" class="badge bg-secondary text-decoration-none">women&#39;s liberation</a>
+                <a href="/topic/censorship/" class="badge bg-secondary text-decoration-none">censorship</a>
+                <a href="/topic/immigration/" class="badge bg-secondary text-decoration-none">immigration</a>
+                <a href="/topic/social-change/" class="badge bg-secondary text-decoration-none">social change</a>
+                <a href="/topic/germaine-greer/" class="badge bg-secondary text-decoration-none">Germaine Greer</a>
+                <a href="/topic/morality/" class="badge bg-secondary text-decoration-none">morality</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Publications and decades row -->
+          <div class="row g-4 mb-5">
+            <div class="col-md-6">
+              <h2 class="h5 border-bottom pb-2 mb-3">Published in</h2>
+              <div class="d-flex flex-wrap gap-1">
+                <a href="/topic/the-bulletin/" class="badge bg-light text-dark border text-decoration-none">The Bulletin</a>
+                <a href="/topic/walkabout/" class="badge bg-light text-dark border text-decoration-none">Walkabout</a>
+                <a href="/topic/the-age/" class="badge bg-light text-dark border text-decoration-none">The Age</a>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <h2 class="h5 border-bottom pb-2 mb-3">Decades covered</h2>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge bg-light text-dark border">1960s</span>
+                <span class="badge bg-light text-dark border">1970s</span>
+                <span class="badge bg-light text-dark border">1980s</span>
+                <span class="badge bg-light text-dark border">1990s</span>
+                <span class="badge bg-light text-dark border">2000s</span>
+                <span class="badge bg-light text-dark border">2010s</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="text-muted small"><a href="/themes/">&#8592; All themes</a></p>
+
+        </div>
+      </div>
+    </main>
+
+    <footer class="container">
+      <div class="row border-top py-5">
+  <div class="col-12">
+    <p class="text-center text-muted">
+      <img src="/img/keith.png" alt="Image of Keith Dunstan" width="60" height="60" class="mt-1 me-3 rounded-circle mb-3">
+      <br><strong class="d-block mb-1">Published by the Keith Dunstan Literary Estate</strong>
+      <small>Keith Dunstan Archive &mdash; a digital edition of the collected journalism and books of Keith Dunstan OAM</small>
+      <br><br>
+      <small>
+        <a href="/about/" class="link-secondary">About this archive</a>
+        &ensp;&middot;&ensp;
+        <a href="/licence/" class="link-secondary">Rights &amp; reuse</a>
+      </small>
+      <br><br>
+      <small>&copy; Literary Estate of Keith Dunstan. Works by Keith Dunstan are published under a <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license" class="link-secondary">Creative Commons Attribution&ndash;NonCommercial&ndash;NoDerivatives 4.0 International Licence</a>.</small>
+    </p>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const yearElement = document.getElementById('copyright-year');
+    if (yearElement) {
+      const currentYear = new Date().getFullYear();
+      yearElement.textContent = '1962-' + currentYear;
+    }
+  });
+</script>
+<script>
+  // Site-wide link behaviour: external links open in a new tab, internal
+  // links stay in the current tab. Runs on every rendered anchor rather than
+  // requiring target="_blank" to be hand-added to templates and the ~170
+  // markdown content files (including the Trove source link appended to
+  // every transcribed article), so new content gets correct behaviour
+  // automatically.
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href]').forEach(function (link) {
+      const href = link.getAttribute('href');
+      if (!href || href.charAt(0) === '#' || /^(mailto|tel|javascript):/i.test(href)) {
+        return;
+      }
+      let url;
+      try {
+        url = new URL(href, window.location.href);
+      } catch (e) {
+        return;
+      }
+      if (url.hostname && url.hostname !== window.location.hostname) {
+        link.setAttribute('target', '_blank');
+        const rel = new Set((link.getAttribute('rel') || '').split(/\s+/).filter(Boolean));
+        rel.add('noopener');
+        link.setAttribute('rel', Array.from(rel).join(' '));
+      } else {
+        link.removeAttribute('target');
+      }
+    });
+  });
+</script>
+<script src="/js/bootstrap.bundle.min.js"></script>
+
+    </footer>
+
+  </body>
+
+</html>

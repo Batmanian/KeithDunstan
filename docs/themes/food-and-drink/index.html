@@ -1,0 +1,361 @@
+<!doctype html>
+<html class="h-100" lang="en">
+
+  <head>
+      <script>
+    // Runs synchronously, before first paint, to avoid a flash of the wrong
+    // theme. Toggle click handling lives in snippets/navbar.njk.
+    (function () {
+      var stored = localStorage.getItem('theme');
+      var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-bs-theme', theme);
+    })();
+  </script>
+  <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food &amp; drink</title>
+<meta name="title" content="Food &amp; drink">
+<meta name="author" content="Keith Dunstan">
+<meta name="description" content="The collected literary works of Keith Dunstan OAM">
+<meta name="generator" content="11straps">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://keithdunstan.org/themes/food-and-drink/">
+<meta property="og:site_name" content="Keith Dunstan">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="Food &amp; drink">
+<meta property="og:description" content="The collected literary works of Keith Dunstan OAM">
+<meta property="og:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta property="og:image:alt" content="Food &amp; drink">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://keithdunstan.org/themes/food-and-drink/">
+<meta name="twitter:title" content="Food &amp; drink">
+<meta name="twitter:description" content="The collected literary works of Keith Dunstan OAM">
+<meta name="twitter:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta name="twitter:image:alt" content="Food &amp; drink">
+<link rel="canonical" href="https://keithdunstan.org/themes/food-and-drink/">
+<meta name="geo.placename" content="Melbourne, Australia">
+<meta name="geo.region" content="AU-VIC">
+
+  <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
+  <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
+  <meta name="HandheldFriendly" content="true"/>
+
+
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+<link rel="manifest" href="/img/site.webmanifest">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-138874430-2');
+</script>
+  <!-- Global site tag (gtag.js) - Google Analytics end-->
+  <link rel="stylesheet" href="/css/theme.min.css">
+
+  </head>
+
+  <body>
+
+    <nav class="navbar navbar-expand-lg navbar-light pt-0">
+  <div class="container">
+    <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item me-1 d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" aria-current="page" href="/">Home</a>
+        </li>
+    <li class="nav-item me-1">
+          <a class="nav-link" href="/articles">Articles</a>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/books">Books</a>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/timeline/">Timeline</a>
+        </li>
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
+          <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
+            <li><a class="dropdown-item" href="/themes/">Themes</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/people/">People</a></li>
+            <li><a class="dropdown-item" href="/places/">Places</a></li>
+            <li><a class="dropdown-item" href="/organisations/">Organisations</a></li>
+            <li><a class="dropdown-item" href="/events/">Events</a></li>
+            <li><a class="dropdown-item" href="/publications/">Publications</a></li>
+            <li><a class="dropdown-item" href="/subjects/">Subjects</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
+          </ul>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/search.html">Search</a>
+        </li>
+
+
+       <!-- <li class="nav-item me-1">
+        <a class="nav-link" href="/blog">Sample Blog</a>
+        </li>-->
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var toggle = document.getElementById('theme-toggle');
+    var sunIcon = document.getElementById('theme-toggle-sun');
+    var moonIcon = document.getElementById('theme-toggle-moon');
+    if (!toggle || !sunIcon || !moonIcon) return;
+
+    var themeColorMeta = document.querySelector('meta[name="theme-color"]');
+
+    function applyIcons(theme) {
+      // Sun is shown in dark mode (click to go light); moon in light mode (click to go dark).
+      sunIcon.style.display = theme === 'dark' ? '' : 'none';
+      moonIcon.style.display = theme === 'dark' ? 'none' : '';
+      if (themeColorMeta) {
+        themeColorMeta.setAttribute('content', theme === 'dark' ? '#212529' : '#ffffff');
+      }
+    }
+
+    applyIcons(document.documentElement.getAttribute('data-bs-theme') || 'light');
+
+    toggle.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-bs-theme', next);
+      localStorage.setItem('theme', next);
+      applyIcons(next);
+    });
+  });
+</script>
+
+
+    <main class="container py-vh-5 theme-page">
+      <div class="row d-flex justify-content-center">
+        <div class="col-12 col-lg-10 col-xl-8">
+
+          <header class="mb-4">
+            <p class="text-muted small mb-1"><a href="/themes/" class="text-decoration-none">Themes</a></p>
+            <h1 class="h2 mb-3">Food &amp; drink</h1>
+            <p class="lead text-muted mb-0">From counter lunches to Carlton trattorias — Melbourne&#39;s food culture across five decades.</p>
+          </header>
+
+          <!-- Editorial introduction -->
+          <div class="theme-intro mb-5 pb-4 border-bottom">
+            <p>Melbourne's transformation from a city of counter lunches and hotel dining rooms into something resembling a food culture was one of the great social stories of Keith Dunstan's writing life. His Walkabout pieces from the early 1960s catch the city on the cusp: Florentino still the summit of formal dining, Carlton slowly discovering what a trattoria was, the Southern Cross Hotel offering something new in the upmarket accommodation market, suburban pubs reluctantly stocking wine.</p>
+<p>By his Age years, the city's restaurants had become a defining civic institution, and Dunstan surveyed the change with his characteristic mixture of pleasure and mild exasperation at anyone who took it all too seriously. He had been writing about Melbourne's eating and drinking since before the food writers arrived, and he retained a journalist's instinct for the story behind the menu: the immigrant families who had opened the first Italian restaurants, the hoteliers navigating the slow liberalisation of licensing laws, the coffee culture that had crept in from Europe along with a generation of post-war arrivals.</p>
+<p>Drink — especially beer and wine — appears throughout his work in a way that reflects both personal affection and genuine cultural interest. Melbourne's pub culture, the six o'clock swill, the long campaign to extend trading hours: these were not minor footnotes but significant documents of how a city lived.</p>
+
+          </div>
+
+          <!-- Featured articles -->
+          <section class="mb-5">
+            <h2 class="h4 mb-3">Representative articles</h2>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="p-3 border rounded h-100">
+                  <p class="text-muted small mb-1">Walkabout &middot; Dec 1962</p>
+                  <p class="mb-0 fw-semibold"><a href="/articles/walkabout-magazine/1962/epicurean-melbourne/" class="text-decoration-none">&ldquo;Epicurean Melbourne&rdquo;</a></p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="p-3 border rounded h-100">
+                  <p class="text-muted small mb-1">Walkabout &middot; 1 Jul 1962</p>
+                  <p class="mb-0 fw-semibold"><a href="/articles/walkabout-magazine/1962/paddys-market-to-luxury-hotel/" class="text-decoration-none">&ldquo;Paddy&#39;s Market to Luxury Hotel&rdquo;</a></p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="p-3 border rounded h-100">
+                  <p class="text-muted small mb-1">The Age &middot; 13 Oct 1997</p>
+                  <p class="mb-0 fw-semibold"><a href="/articles/the-age/this-street-was-made-for-walking/" class="text-decoration-none">&ldquo;This street was made for walking&rdquo;</a></p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Related books -->
+          <section class="mb-5">
+            <h2 class="h4 mb-3">Related books</h2>
+            <ul class="list-unstyled">
+                <li class="mb-3 pb-3 border-bottom">
+                  <p class="mb-1"><a href="/my-life-with-the-demon" class="fw-semibold text-decoration-none">My life with the demon</a>
+                    <span class="text-muted small ms-2">(1994)</span>
+                  </p><p class="text-muted small mb-0">Recounts Keith&#39;s experiences with, around and under the influence of the Demon Drink, from boozy newsroom culture to Melbourne&#39;s six o&#39;clock swill.</p>
+                </li>
+                <li class="mb-3 pb-3 border-bottom">
+                  <p class="mb-1"><a href="/the-amber-nectar" class="fw-semibold text-decoration-none">The amber nectar</a>
+                    <span class="text-muted small ms-2">(1987)</span>
+                  </p><p class="text-muted small mb-0">A history of beer and brewing in Australia, and the drink&#39;s central place in Australian social life.</p>
+                </li>
+                <li class="mb-3 pb-3 border-bottom">
+                  <p class="mb-1"><a href="/the-perfect-cup" class="fw-semibold text-decoration-none">The perfect cup: the story of coffee</a>
+                    <span class="text-muted small ms-2">(1989)</span>
+                  </p><p class="text-muted small mb-0">A history of coffee, its cultivation and trade, and its rise in Australian café culture.</p>
+                </li>
+                <li class="mb-3 pb-3 border-bottom">
+                  <p class="mb-1"><a href="/my-life-with-the-demon" class="fw-semibold text-decoration-none">My life with the demon</a>
+                    <span class="text-muted small ms-2">(1994)</span>
+                  </p><p class="text-muted small mb-0">Recounts Keith&#39;s experiences with, around and under the influence of the Demon Drink, from boozy newsroom culture to Melbourne&#39;s six o&#39;clock swill.</p>
+                </li>
+            </ul>
+          </section>
+
+          <!-- People, Places, Topics -->
+          <div class="row g-4 mb-5">
+            <div class="col-md-4">
+              <h2 class="h5 border-bottom pb-2 mb-3">People</h2>
+              <ul class="list-unstyled mb-0">
+                <li class="mb-1"><a href="/topic/jimmy-watson/" class="text-decoration-none">Jimmy Watson</a></li>
+              </ul>
+            </div>
+            <div class="col-md-4">
+              <h2 class="h5 border-bottom pb-2 mb-3">Places</h2>
+              <ul class="list-unstyled mb-0">
+                <li class="mb-1"><a href="/topic/carlton/" class="text-decoration-none">Carlton</a></li>
+                <li class="mb-1"><a href="/topic/lygon-street/" class="text-decoration-none">Lygon Street</a></li>
+                <li class="mb-1"><a href="/topic/collins-street/" class="text-decoration-none">Collins Street</a></li>
+                <li class="mb-1"><a href="/topic/melbourne/" class="text-decoration-none">Melbourne</a></li>
+              </ul>
+            </div>
+            <div class="col-md-4">
+              <h2 class="h5 border-bottom pb-2 mb-3">Topics</h2>
+              <div class="d-flex flex-wrap gap-1">
+                <a href="/topic/restaurants/" class="badge bg-secondary text-decoration-none">restaurants</a>
+                <a href="/topic/coffee/" class="badge bg-secondary text-decoration-none">coffee</a>
+                <a href="/topic/beer/" class="badge bg-secondary text-decoration-none">beer</a>
+                <a href="/topic/hotels/" class="badge bg-secondary text-decoration-none">hotels</a>
+                <a href="/topic/pubs/" class="badge bg-secondary text-decoration-none">pubs</a>
+                <a href="/topic/carlton/" class="badge bg-secondary text-decoration-none">Carlton</a>
+                <a href="/topic/hospitality/" class="badge bg-secondary text-decoration-none">hospitality</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Publications and decades row -->
+          <div class="row g-4 mb-5">
+            <div class="col-md-6">
+              <h2 class="h5 border-bottom pb-2 mb-3">Published in</h2>
+              <div class="d-flex flex-wrap gap-1">
+                <a href="/topic/walkabout/" class="badge bg-light text-dark border text-decoration-none">Walkabout</a>
+                <a href="/topic/the-age/" class="badge bg-light text-dark border text-decoration-none">The Age</a>
+                <a href="/topic/the-bulletin/" class="badge bg-light text-dark border text-decoration-none">The Bulletin</a>
+                <a href="/topic/the-australian-gourmet/" class="badge bg-light text-dark border text-decoration-none">The Australian Gourmet</a>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <h2 class="h5 border-bottom pb-2 mb-3">Decades covered</h2>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="badge bg-light text-dark border">1960s</span>
+                <span class="badge bg-light text-dark border">1970s</span>
+                <span class="badge bg-light text-dark border">1980s</span>
+                <span class="badge bg-light text-dark border">1990s</span>
+                <span class="badge bg-light text-dark border">2000s</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="text-muted small"><a href="/themes/">&#8592; All themes</a></p>
+
+        </div>
+      </div>
+    </main>
+
+    <footer class="container">
+      <div class="row border-top py-5">
+  <div class="col-12">
+    <p class="text-center text-muted">
+      <img src="/img/keith.png" alt="Image of Keith Dunstan" width="60" height="60" class="mt-1 me-3 rounded-circle mb-3">
+      <br><strong class="d-block mb-1">Published by the Keith Dunstan Literary Estate</strong>
+      <small>Keith Dunstan Archive &mdash; a digital edition of the collected journalism and books of Keith Dunstan OAM</small>
+      <br><br>
+      <small>
+        <a href="/about/" class="link-secondary">About this archive</a>
+        &ensp;&middot;&ensp;
+        <a href="/licence/" class="link-secondary">Rights &amp; reuse</a>
+      </small>
+      <br><br>
+      <small>&copy; Literary Estate of Keith Dunstan. Works by Keith Dunstan are published under a <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license" class="link-secondary">Creative Commons Attribution&ndash;NonCommercial&ndash;NoDerivatives 4.0 International Licence</a>.</small>
+    </p>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const yearElement = document.getElementById('copyright-year');
+    if (yearElement) {
+      const currentYear = new Date().getFullYear();
+      yearElement.textContent = '1962-' + currentYear;
+    }
+  });
+</script>
+<script>
+  // Site-wide link behaviour: external links open in a new tab, internal
+  // links stay in the current tab. Runs on every rendered anchor rather than
+  // requiring target="_blank" to be hand-added to templates and the ~170
+  // markdown content files (including the Trove source link appended to
+  // every transcribed article), so new content gets correct behaviour
+  // automatically.
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href]').forEach(function (link) {
+      const href = link.getAttribute('href');
+      if (!href || href.charAt(0) === '#' || /^(mailto|tel|javascript):/i.test(href)) {
+        return;
+      }
+      let url;
+      try {
+        url = new URL(href, window.location.href);
+      } catch (e) {
+        return;
+      }
+      if (url.hostname && url.hostname !== window.location.hostname) {
+        link.setAttribute('target', '_blank');
+        const rel = new Set((link.getAttribute('rel') || '').split(/\s+/).filter(Boolean));
+        rel.add('noopener');
+        link.setAttribute('rel', Array.from(rel).join(' '));
+      } else {
+        link.removeAttribute('target');
+      }
+    });
+  });
+</script>
+<script src="/js/bootstrap.bundle.min.js"></script>
+
+    </footer>
+
+  </body>
+
+</html>

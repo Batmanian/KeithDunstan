@@ -1,0 +1,268 @@
+<!doctype html>
+<html class="h-100" lang="en">
+
+  <head>
+      <script>
+    // Runs synchronously, before first paint, to avoid a flash of the wrong
+    // theme. Toggle click handling lives in snippets/navbar.njk.
+    (function () {
+      var stored = localStorage.getItem('theme');
+      var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-bs-theme', theme);
+    })();
+  </script>
+  <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Articles by publication</title>
+<meta name="title" content="Articles by publication">
+<meta name="author" content="Keith Dunstan">
+<meta name="description" content="The collected literary works of Keith Dunstan OAM">
+<meta name="generator" content="11straps">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://keithdunstan.org/articles/">
+<meta property="og:site_name" content="Keith Dunstan">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="Articles by publication">
+<meta property="og:description" content="The collected literary works of Keith Dunstan OAM">
+<meta property="og:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta property="og:image:alt" content="Articles by publication">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://keithdunstan.org/articles/">
+<meta name="twitter:title" content="Articles by publication">
+<meta name="twitter:description" content="The collected literary works of Keith Dunstan OAM">
+<meta name="twitter:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta name="twitter:image:alt" content="Articles by publication">
+<link rel="canonical" href="https://keithdunstan.org/articles/">
+<meta name="geo.placename" content="Melbourne, Australia">
+<meta name="geo.region" content="AU-VIC">
+
+  <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
+  <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
+  <meta name="HandheldFriendly" content="true"/>
+
+
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+<link rel="manifest" href="/img/site.webmanifest">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-138874430-2');
+</script>
+  <!-- Global site tag (gtag.js) - Google Analytics end-->
+  <link rel="stylesheet" href="/css/theme.min.css">
+
+  </head>
+
+  <body>
+
+    <nav class="navbar navbar-expand-lg navbar-light pt-0">
+  <div class="container">
+    <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item me-1 d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" aria-current="page" href="/">Home</a>
+        </li>
+    <li class="nav-item me-1">
+          <a class="nav-link" href="/articles">Articles</a>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/books">Books</a>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/timeline/">Timeline</a>
+        </li>
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
+          <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
+            <li><a class="dropdown-item" href="/themes/">Themes</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/people/">People</a></li>
+            <li><a class="dropdown-item" href="/places/">Places</a></li>
+            <li><a class="dropdown-item" href="/organisations/">Organisations</a></li>
+            <li><a class="dropdown-item" href="/events/">Events</a></li>
+            <li><a class="dropdown-item" href="/publications/">Publications</a></li>
+            <li><a class="dropdown-item" href="/subjects/">Subjects</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
+          </ul>
+        </li>
+        <li class="nav-item me-1">
+          <a class="nav-link" href="/search.html">Search</a>
+        </li>
+
+
+       <!-- <li class="nav-item me-1">
+        <a class="nav-link" href="/blog">Sample Blog</a>
+        </li>-->
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var toggle = document.getElementById('theme-toggle');
+    var sunIcon = document.getElementById('theme-toggle-sun');
+    var moonIcon = document.getElementById('theme-toggle-moon');
+    if (!toggle || !sunIcon || !moonIcon) return;
+
+    var themeColorMeta = document.querySelector('meta[name="theme-color"]');
+
+    function applyIcons(theme) {
+      // Sun is shown in dark mode (click to go light); moon in light mode (click to go dark).
+      sunIcon.style.display = theme === 'dark' ? '' : 'none';
+      moonIcon.style.display = theme === 'dark' ? 'none' : '';
+      if (themeColorMeta) {
+        themeColorMeta.setAttribute('content', theme === 'dark' ? '#212529' : '#ffffff');
+      }
+    }
+
+    applyIcons(document.documentElement.getAttribute('data-bs-theme') || 'light');
+
+    toggle.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-bs-theme', next);
+      localStorage.setItem('theme', next);
+      applyIcons(next);
+    });
+  });
+</script>
+
+
+    <main class="container py-vh-5">
+      <div class="row d-flex justify-content-center">
+        <div class="col-12 col-lg-10 col-xl-8 page-prose">
+          <header>
+      <h1 class="display-4">Articles by publication</h1>
+</header>
+
+<h3>The Herald (1944–1953)</h3>
+<p>Melbourne's evening paper, <a href="https://en.wikipedia.org/wiki/The_Herald_(Melbourne)">The Herald</a>, carried Keith's earliest bylined pieces from 1944 and became his home when he joined The Herald and Weekly Times in 1946. From 1949 he was the company's man in New York, writing a weekly Saturday column on Hollywood and the American film business, then in London from 1952, where he reported on everything from the North Sea floods to the 1953 Ashes tour. These pieces, recovered from the National Library's Trove scans, are the apprentice work of the columnist he became.</p>
+    <p><a href="/the-herald/">View available Herald article entries here</a></p>
+<h3>The Australian Home Beautiful (1949–1952)</h3>
+<p>Between 1949 and 1952, Keith Dunstan filed dispatches for <em>The Australian Home Beautiful</em> from New York, where <a href="https://en.wikipedia.org/wiki/The_Herald_and_Weekly_Times">The Herald and Weekly Times</a> had stationed him as their American correspondent. He arrived at twenty-four and was still in his mid-twenties for the whole of this posting — a young reporter in a foreign city, writing for a magazine aimed at the postwar generation of Australian homemakers at the precise moment when American domestic design, its ranch houses, mass-produced furniture and labour-saving kitchens, was beginning to filter through to Australian readers via catalogues and trade shows. His pieces reported on housing trends, design exhibitions and the texture of American domestic life at close quarters: an audience that had no other way of seeing these things could read, in his dispatches, something of the scale and confidence of the American postwar home — and measure it against the fibro bungalows going up in suburban Melbourne.</p>
+    <p><a href="/home-beautiful/">View available Home Beautiful article entries here</a></p>
+<h3>The Sun News-Pictorial (1946–1984)</h3>
+<p>Keith joined <a href="https://en.wikipedia.org/wiki/The_Herald_and_Weekly_Times">The Herald and Weekly Times</a> in 1946 and spent more than three decades at its flagship tabloid, <a href="https://en.wikipedia.org/wiki/The_Sun_News-Pictorial">The Sun News-Pictorial</a>, where from 1958 he wrote the daily 'A Place in the Sun' column — a Melbourne institution that had run since the paper's first edition in 1922. The column was a direct line into the texture of Australian suburban life: wine culture finding its feet, the demolition of old Melbourne, social fashions from Toorak to the outer suburbs, and the thousand small peculiarities that made the city what it was. At a time when most Australians got their picture of the world from a single morning paper, 'A Place in the Sun' was where a generation of Melburnians read about themselves.</p>
+    <p><a href="/the-sun-news-pictorial/">View available Sun News-Pictorial article entries here</a></p>
+<h3>Walkabout Magazine (1962–1969)</h3>
+<p><a href="https://en.wikipedia.org/wiki/Walkabout_(magazine)">Walkabout Magazine</a> was Australia's premier travel and geography monthly from 1934, a publication that took seriously the proposition that Australians should know their own continent before looking elsewhere. Keith contributed between 1962 and 1969, filing long-form pieces from regional towns, outback stations and coastal cities that rarely made the metropolitan press — portraits of a country still in the process of understanding its own scale and diversity. The magazine's combination of lavish photography and literary reportage gave Keith room to write at a length and pace that daily journalism never allowed, and several of his best pieces from this period read as miniature books in their own right.</p>
+<p><a href="/walkabout/">View available Walkabout article entries here</a></p>
+<h3>The Bulletin (1962–1995)</h3>
+<p><a href="https://en.wikipedia.org/wiki/The_Bulletin_(Australian_periodical)">The Bulletin</a> was Australia's oldest and most influential opinion weekly, founded in 1880 and a cradle of the national literary identity through Henry Lawson, Banjo Paterson and generations of satirists and commentators who followed them. Keith wrote for it from 1962 to at least 1995, initially under the pseudonym 'Batman' — a nod to the magazine's tradition of anonymous contributors — filing a column called 'Around Melbourne' that became one of its most-read regular features. Where The Sun gave him daily breadth, The Bulletin gave him the space to be caustic, digressive and funny at greater length, and the column's subjects — football tribalism, pub culture, the sociology of Melbourne's suburbs, the slow vanishing of the old city — add up to an unusually candid social record of the era.</p>
+    <p><a href="/bulletin/">View available Bulletin article entries here</a></p>
+<h3>The Age (1984–2013)</h3>
+<p>Keith joined <a href="https://en.wikipedia.org/wiki/The_Age">The Age</a> in 1984 after nearly four decades at The Herald and Weekly Times, a move that felt to him — and to observers — like a defection of the order of Ron Barassi leaving Melbourne for Carlton. His columns ran until 2013, were regularly reprinted in the Sydney Morning Herald and Canberra Times, and two collections drawn from them became books: 'No Brains on Tuesday' and 'A Day in the Life of Australia', the latter commissioned for the bicentennial. The Age gave his writing a slightly more reflective register than The Sun had demanded — the columns from this period are more essayistic, more willing to sit with a subject and turn it over — and together they form the most complete record we have of his final three decades as a working journalist.</p>
+    <p><a href="/the-age/">View available Age article entries here</a></p>
+<h3>Reader's Digest (1973–1974)</h3>
+<p>The Australian edition of <a href="https://en.wikipedia.org/wiki/Reader%27s_Digest">Reader's Digest</a> was, through the 1960s and 1970s, one of the most widely read magazines in the country — a publication that reached households well beyond the capital-city readership of the dailies and weeklies. Keith contributed several pieces during the 1970s, writing in a register more expansive than his newspaper columns allowed: the articles tend toward the reflective and the panoramic, taking subjects like the Melbourne-versus-Sydney rivalry or the peculiarities of an Australian Christmas and treating them as windows into something larger about how Australians understood themselves. The Digest's enormous circulation meant these pieces were read by more Australians than almost anything else he published.</p>
+    <p><a href="/readers-digest/">View available Reader's Digest article entries here</a></p>
+<h3>The Courier-Mail (1951–1982)</h3>
+<p><a href="https://en.wikipedia.org/wiki/The_Courier-Mail">The Courier-Mail</a> has been Queensland's newspaper of record since 1933, and for most of that time it was the dominant daily voice of a state that considered itself culturally distinct from the southern capitals — more outdoor, more provincial, less encumbered by the old-money conventions that Keith spent much of his career gently lampooning. His contributions were occasional rather than regular, pieces that came when a story or a visit took him north, and they tend to read as a Melburnian's affectionate but clear-eyed dispatches from another country: the Gold Coast's breakneck reinvention of itself, Queensland's particular relationship with heat, leisure and the public beach, and the gap between the two cities' understanding of what constituted the good life.</p>
+    <p><a href="/the-courier-mail/">View available Courier-Mail article entries here</a></p>
+
+
+        </div>
+      </div>
+    </main>
+
+    <footer class="container">
+      <div class="row border-top py-5">
+  <div class="col-12">
+    <p class="text-center text-muted">
+      <img src="/img/keith.png" alt="Image of Keith Dunstan" width="60" height="60" class="mt-1 me-3 rounded-circle mb-3">
+      <br><strong class="d-block mb-1">Published by the Keith Dunstan Literary Estate</strong>
+      <small>Keith Dunstan Archive &mdash; a digital edition of the collected journalism and books of Keith Dunstan OAM</small>
+      <br><br>
+      <small>
+        <a href="/about/" class="link-secondary">About this archive</a>
+        &ensp;&middot;&ensp;
+        <a href="/licence/" class="link-secondary">Rights &amp; reuse</a>
+      </small>
+      <br><br>
+      <small>&copy; Literary Estate of Keith Dunstan. Works by Keith Dunstan are published under a <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license" class="link-secondary">Creative Commons Attribution&ndash;NonCommercial&ndash;NoDerivatives 4.0 International Licence</a>.</small>
+    </p>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const yearElement = document.getElementById('copyright-year');
+    if (yearElement) {
+      const currentYear = new Date().getFullYear();
+      yearElement.textContent = '1962-' + currentYear;
+    }
+  });
+</script>
+<script>
+  // Site-wide link behaviour: external links open in a new tab, internal
+  // links stay in the current tab. Runs on every rendered anchor rather than
+  // requiring target="_blank" to be hand-added to templates and the ~170
+  // markdown content files (including the Trove source link appended to
+  // every transcribed article), so new content gets correct behaviour
+  // automatically.
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href]').forEach(function (link) {
+      const href = link.getAttribute('href');
+      if (!href || href.charAt(0) === '#' || /^(mailto|tel|javascript):/i.test(href)) {
+        return;
+      }
+      let url;
+      try {
+        url = new URL(href, window.location.href);
+      } catch (e) {
+        return;
+      }
+      if (url.hostname && url.hostname !== window.location.hostname) {
+        link.setAttribute('target', '_blank');
+        const rel = new Set((link.getAttribute('rel') || '').split(/\s+/).filter(Boolean));
+        rel.add('noopener');
+        link.setAttribute('rel', Array.from(rel).join(' '));
+      } else {
+        link.removeAttribute('target');
+      }
+    });
+  });
+</script>
+<script src="/js/bootstrap.bundle.min.js"></script>
+
+    </footer>
+
+  </body>
+
+</html>
