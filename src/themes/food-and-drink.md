@@ -19,7 +19,6 @@ related_books:
   - "My life with the demon"
   - "The amber nectar"
   - "The perfect cup: the story of coffee"
-  - "My Life with the Demon"
 important_people:
   - Jimmy Watson
   - Len Evans

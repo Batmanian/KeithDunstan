@@ -22,7 +22,9 @@ related_books:
   - "Batman in the Bulletin: The Melbourne I Remember"
 important_people:
   - Rupert Murdoch
+  - Keith Murdoch
   - Richard Cudlipp
+  - Jeff Hook
 important_places:
   - Melbourne
   - Collins Street
