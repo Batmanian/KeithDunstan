@@ -7,11 +7,13 @@
 
   <body>
 
+    <a href="#main-content" class="skip-link visually-hidden-focusable">Skip to main content</a>
+
     {% include 'snippets/navbar.njk' %}
 
-    <main class="container py-vh-5">
+    <main id="main-content" class="container py-vh-5">
       <div class="row d-flex justify-content-center">
-        <div class="col-12 col-lg-10 col-xl-8 page-prose">
+        <div class="col-12 col-lg-10 col-xl-8{% if prose %} page-prose{% endif %}">
           {% include 'snippets/maincontent.njk' %}
         </div>
       </div>

@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1951/1951-08-18-gay-musicals-give-hollywood-heart.md

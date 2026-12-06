@@ -36,6 +36,15 @@
 <link rel="canonical" href="https://keithdunstan.org/topic/thesun/">
 <meta name="geo.placename" content="Melbourne, Australia">
 <meta name="geo.region" content="AU-VIC">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Keith Dunstan Archive",
+  "url": "https://keithdunstan.org",
+  "description": "The collected literary works of Keith Dunstan OAM"
+}
+</script>
 
   <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
   <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
@@ -49,7 +58,6 @@
 <link rel="manifest" href="/img/site.webmanifest">
 <meta name="msapplication-TileColor" content="#da532c">
 <meta name="theme-color" content="#ffffff">
-<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
@@ -67,6 +75,8 @@
 
   <body>
 
+    <a href="#main-content" class="skip-link visually-hidden-focusable">Skip to main content</a>
+
     <nav class="navbar navbar-expand-lg navbar-light pt-0">
   <div class="container">
     <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
@@ -74,37 +84,20 @@
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item me-1 d-flex align-items-center">
-          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
-            <svg id="theme-toggle-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="4"></circle>
-              <line x1="12" y1="2" x2="12" y2="4"></line>
-              <line x1="12" y1="20" x2="12" y2="22"></line>
-              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
-              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
-              <line x1="2" y1="12" x2="4" y2="12"></line>
-              <line x1="20" y1="12" x2="22" y2="12"></line>
-              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
-              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
-            </svg>
-            <svg id="theme-toggle-moon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-            </svg>
-          </button>
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+
+        <!-- Read -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="readDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Read</a>
+          <ul class="dropdown-menu" aria-labelledby="readDropdown">
+            <li><a class="dropdown-item" href="/books/">Books</a></li>
+            <li><a class="dropdown-item" href="/articles/">Articles</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/timeline/">Timeline</a></li>
+          </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" aria-current="page" href="/">Home</a>
-        </li>
-    <li class="nav-item me-1">
-          <a class="nav-link" href="/articles">Articles</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/books">Books</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/timeline/">Timeline</a>
-        </li>
+
+        <!-- Explore -->
         <li class="nav-item dropdown me-1">
           <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
           <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
@@ -120,14 +113,48 @@
             <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
           </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/search.html">Search</a>
+
+        <!-- About -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">About</a>
+          <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+            <li><a class="dropdown-item" href="/keith/">Keith Dunstan</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/about/">About this archive</a></li>
+            <li><a class="dropdown-item" href="/editorial-principles/">Editorial principles</a></li>
+            <li><a class="dropdown-item" href="/licence/">Rights &amp; reuse</a></li>
+          </ul>
         </li>
 
+        <!-- Search icon -->
+        <li class="nav-item me-2">
+          <a class="nav-link" href="/search.html" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </a>
+        </li>
 
-       <!-- <li class="nav-item me-1">
-        <a class="nav-link" href="/blog">Sample Blog</a>
-        </li>-->
+        <!-- Dark mode toggle -->
+        <li class="nav-item d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
 
       </ul>
     </div>
@@ -144,7 +171,6 @@
     var themeColorMeta = document.querySelector('meta[name="theme-color"]');
 
     function applyIcons(theme) {
-      // Sun is shown in dark mode (click to go light); moon in light mode (click to go dark).
       sunIcon.style.display = theme === 'dark' ? '' : 'none';
       moonIcon.style.display = theme === 'dark' ? 'none' : '';
       if (themeColorMeta) {
@@ -164,9 +190,9 @@
 </script>
 
 
-    <main class="container py-vh-5">
+    <main id="main-content" class="container py-vh-5">
       <div class="row d-flex justify-content-center">
-        <div class="col-12 col-lg-10 col-xl-8 page-prose">
+        <div class="col-12 col-lg-10 col-xl-8">
           <header>
       <h1 class="h2 mb-2">Topic: thesun</h1>
 </header>
@@ -175,10 +201,522 @@
   
   
   
-  <p class="text-muted mb-1">1 item includes the topic of thesun.</p>
+  <p class="text-muted mb-1">20 items include the topic of thesun.</p>
   <p class="fst-italic text-muted mb-5"></p>
   <div class="row d-flex justify-content-center">
   <div class="col-12">
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1946/1946-03-16-black-market-city/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Black Market City”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1946-03-16">16 Mar 1946</time>
+        </p>
+
+        <p>Keith Dunstan reports on the rampant black market conditions in post-war Hong Kong, where prices have reached fantastic levels and police turn a blind eye to widespread illegal trading.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1946/1946-03-16-black-market-city/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hong-kong/" class="link-secondary">Hong Kong</a>,
+              
+              <a href="/topic/black-market/" class="link-secondary">Black Market</a>,
+              
+              <a href="/topic/post-war/" class="link-secondary">Post-War</a>,
+              
+              <a href="/topic/asia/" class="link-secondary">Asia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1948/1948-07-24-memory-by-the-mile/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Memory by the Mile”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1948-07-24">24 Jul 1948</time>
+        </p>
+
+        <p>Keith Dunstan profiles the new magnetic wire recorder being manufactured for the Australian market, exploring its remarkable capabilities and the wide range of professional and domestic uses already found for it in Melbourne.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1948/1948-07-24-memory-by-the-mile/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/technology/" class="link-secondary">Technology</a>,
+              
+              <a href="/topic/recording/" class="link-secondary">Recording</a>,
+              
+              <a href="/topic/science/" class="link-secondary">Science</a>,
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1950/1950-01-06-learning-the-hard-way-can-expensive-in-new-york/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Learning the Hard Way Can Be Expensive in New York”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1950-01-06">06 Jan 1950</time>
+        </p>
+
+        <p>Keith Dunstan recounts his early mishaps in New York — from a street photographer&#39;s con and a ventriloquist&#39;s toy dog to an escalating barber&#39;s bill — as an Australian correspondent learns that New York has a trick for every newcomer.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1950/1950-01-06-learning-the-hard-way-can-expensive-in-new-york/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/travel/" class="link-secondary">Travel</a>,
+              
+              <a href="/topic/humour/" class="link-secondary">Humour</a>,
+              
+              <a href="/topic/united-states/" class="link-secondary">United States</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1950/1950-03-18-the-suns-daily-feature-page-horse-factory-stars-rival-hollywoods/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“&#39;Horse Factory&#39; Stars Rival Hollywood&#39;s”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1950-03-18">18 Mar 1950</time>
+        </p>
+
+        <p>From New York, Keith Dunstan profiles Calumet Farm — the Kentucky thoroughbred operation built by baking powder millionaire Warren Wright that has dominated American horse racing with a systematic, business-minded breeding plan.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1950/1950-03-18-the-suns-daily-feature-page-horse-factory-stars-rival-hollywoods/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/horse-racing/" class="link-secondary">Horse Racing</a>,
+              
+              <a href="/topic/united-states/" class="link-secondary">United States</a>,
+              
+              <a href="/topic/kentucky/" class="link-secondary">Kentucky</a>,
+              
+              <a href="/topic/sport/" class="link-secondary">Sport</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1950/1950-12-01-ngle-spartans-and-the-man-named-kennedy/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Jungle Spartans and the Man Named Kennedy”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1950-12-01">01 Dec 1950</time>
+        </p>
+
+        <p>Keith Dunstan reviews Samuel Eliot Morison&#39;s official US naval history of the Pacific war, drawing out passages that praise Australian soldiers at Milne Bay, the heroism of coastwatcher Donald Kennedy, and the enlightened pre-war administration of New Guinea.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1950/1950-12-01-ngle-spartans-and-the-man-named-kennedy/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/world-war-ii/" class="link-secondary">World War II</a>,
+              
+              <a href="/topic/pacific-war/" class="link-secondary">Pacific War</a>,
+              
+              <a href="/topic/new-guinea/" class="link-secondary">New Guinea</a>,
+              
+              <a href="/topic/military-history/" class="link-secondary">Military History</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1952/1952-06-28-a-weeper-and-his-widgies/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“A Weeper and His Widgies”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-06-28">28 Jun 1952</time>
+        </p>
+
+        <p>Keith Dunstan reports from New York on the extraordinary phenomenon of Johnnie Ray — the weeping, hearing-aided singer who has broken box office records across America — accompanied by an account of Sydney&#39;s bodgie and widgie subculture.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1952/1952-06-28-a-weeper-and-his-widgies/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/johnnie-ray/" class="link-secondary">Johnnie Ray</a>,
+              
+              <a href="/topic/music/" class="link-secondary">Music</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/youth-culture/" class="link-secondary">Youth Culture</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1952/1952-09-18-re-novels-on-way-out/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Are Novels on the Way Out?”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-09-18">18 Sep 1952</time>
+        </p>
+
+        <p>Keith Dunstan visits Compton Mackenzie at his Berkshire estate, where the prolific author — surrounded by 15,000 books and 25,000 gramophone records — explains the brutal economics of novel-writing and his relentless working routine at nearly seventy.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1952/1952-09-18-re-novels-on-way-out/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/literature/" class="link-secondary">Literature</a>,
+              
+              <a href="/topic/compton-mackenzie/" class="link-secondary">Compton Mackenzie</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/authors/" class="link-secondary">Authors</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1952/1952-10-07-athletics-is-no-way-to-slim-reviewed-by-keith-dunstan-in-london/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Athletics Is No Way to Slim”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-10-07">07 Oct 1952</time>
+        </p>
+
+        <p>Keith Dunstan reviews Sir Adolphe Abrahams&#39; book Fitness for the Average Man, in which the British Olympic medical adviser of 40 years debunks popular myths about sport, diet, alcohol, smoking, and the effect of exercise on weight loss.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1952/1952-10-07-athletics-is-no-way-to-slim-reviewed-by-keith-dunstan-in-london/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>,
+              
+              <a href="/topic/athletics/" class="link-secondary">Athletics</a>,
+              
+              <a href="/topic/health/" class="link-secondary">Health</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1952/1952-10-08-castles-cheap/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Castles — Cheap”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-10-08">08 Oct 1952</time>
+        </p>
+
+        <p>From London, Keith Dunstan surveys the crisis facing Britain&#39;s architectural heritage — centuries-old castles, manor houses, and churches going cheap or falling into ruin as punishing taxes and death duties strip the landed gentry of the means to maintain them.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1952/1952-10-08-castles-cheap/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/britain/" class="link-secondary">Britain</a>,
+              
+              <a href="/topic/architecture/" class="link-secondary">Architecture</a>,
+              
+              <a href="/topic/heritage/" class="link-secondary">Heritage</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1952/1952-10-20-nobody-wants-the-princess/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Nobody Wants the Princess”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-10-20">20 Oct 1952</time>
+        </p>
+
+        <p>From London, Keith Dunstan reports on the fate of the Saunders-Roe Princess — the world&#39;s largest flying boat, a magnificent engineering achievement that has been abandoned by BOAC in favour of jet airliners and now sits unwanted at Cowes waiting for a buyer who may never come.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1952/1952-10-20-nobody-wants-the-princess/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/aviation/" class="link-secondary">Aviation</a>,
+              
+              <a href="/topic/britain/" class="link-secondary">Britain</a>,
+              
+              <a href="/topic/technology/" class="link-secondary">Technology</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1952/1952-11-20-women-just-hate-to-be-thirty-the-first-half-of-samplings-of-the-1951-c/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Women Just Hate to Be Thirty!”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-11-20">20 Nov 1952</time>
+        </p>
+
+        <p>From London, Keith Dunstan surveys the findings of the 1951 British census, revealing how women lied about their ages, the puzzle of 130,000 more wives than husbands, two million people who simply don&#39;t work, and the nation&#39;s surprisingly infrequent bathing habits.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1952/1952-11-20-women-just-hate-to-be-thirty-the-first-half-of-samplings-of-the-1951-c/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/britain/" class="link-secondary">Britain</a>,
+              
+              <a href="/topic/census/" class="link-secondary">Census</a>,
+              
+              <a href="/topic/society/" class="link-secondary">Society</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1952/1952-11-29-even-vodka-for-christmas/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Even Vodka for Christmas”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-11-29">29 Nov 1952</time>
+        </p>
+
+        <p>From London, Keith Dunstan reports that England is facing its best Christmas since 1939 — rationing is easing, food is plentiful, coal restrictions are lifting, and even a British firm is making vodka for the first time, as the country slowly sheds the austerity that has bound it since the war.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1952/1952-11-29-even-vodka-for-christmas/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/britain/" class="link-secondary">Britain</a>,
+              
+              <a href="/topic/rationing/" class="link-secondary">Rationing</a>,
+              
+              <a href="/topic/post-war/" class="link-secondary">Post-War</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/christmas/" class="link-secondary">Christmas</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1953/1953-02-18-genius-who-thinks-in-the-bath/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Genius Who Thinks in the Bath!”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-02-18">18 Feb 1953</time>
+        </p>
+
+        <p>From London, Keith Dunstan profiles Peter Ustinov — playwright, actor, mimic, painter, broadcaster — whose play The Love of Four Colonels is running in 14 countries, whose bust sits in the Royal Academy, and who does his best thinking lying in the bath contemplating the ceiling.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1953/1953-02-18-genius-who-thinks-in-the-bath/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/peter-ustinov/" class="link-secondary">Peter Ustinov</a>,
+              
+              <a href="/topic/theatre/" class="link-secondary">Theatre</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/arts/" class="link-secondary">Arts</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1953/1953-03-30-t-power-takes-to-the-water/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Jet Power Takes to the Water”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-03-30">30 Mar 1953</time>
+        </p>
+
+        <p>From London, Keith Dunstan reports on Britain&#39;s plans to build the world&#39;s first turbo-jet navy, with gas turbine engines powering minesweepers and patrol boats, while new innovations — the angled flight deck, steam catapult, and anti-submarine mortar — are transforming naval warfare.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1953/1953-03-30-t-power-takes-to-the-water/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/royal-navy/" class="link-secondary">Royal Navy</a>,
+              
+              <a href="/topic/defence/" class="link-secondary">Defence</a>,
+              
+              <a href="/topic/technology/" class="link-secondary">Technology</a>,
+              
+              <a href="/topic/britain/" class="link-secondary">Britain</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1953/1953-06-15-his-greatest-moment/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“His Greatest Moment”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-06-15">15 Jun 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Trent Bridge on the moment Alec Bedser broke the world Test wicket-taking record, as the entire crowd rose in tribute while a foggy morning lent the ground a Hamlet-like atmosphere.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1953/1953-06-15-his-greatest-moment/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/alec-bedser/" class="link-secondary">Alec Bedser</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/sport/" class="link-secondary">Sport</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1953/1953-06-17-all-alec-did-was-sit-and-sign/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“All Alec Did Was Sit — and Sign”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-06-17">17 Jun 1953</time>
+        </p>
+
+        <p>Keith Dunstan catches up with Alec Bedser in the Nottingham dressing room after his record-breaking Test performance — the big, modest fast bowler signing scorecards and sharing a wry exchange with Australia&#39;s diminutive captain Lindsay Hassett.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1953/1953-06-17-all-alec-did-was-sit-and-sign/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/alec-bedser/" class="link-secondary">Alec Bedser</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/sport/" class="link-secondary">Sport</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1953/1953-06-27-no-palate-for-our-water/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“No Palate for Our Water”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-06-27">27 Jun 1953</time>
+        </p>
+
+        <p>From London, Keith Dunstan reports on a Sotheby&#39;s sale of rare Australian books collected by Britain&#39;s Minister for Works, drawing out the colourful impressions of Victorian-era visitors — including Anthony Trollope&#39;s sharp observations about Melbourne&#39;s self-promotion and his distaste for the Yarra&#39;s water.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1953/1953-06-27-no-palate-for-our-water/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
+              
+              <a href="/topic/history/" class="link-secondary">History</a>,
+              
+              <a href="/topic/anthony-trollope/" class="link-secondary">Anthony Trollope</a>,
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>,
+              
+              <a href="/topic/victoria/" class="link-secondary">Victoria</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1953/1953-07-14-lets-have-no-more-tests-at-manchester/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“&#39;Let&#39;s Have No More Tests at Manchester&#39;”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-07-14">14 Jul 1953</time>
+        </p>
+
+        <p>From Manchester, Keith Dunstan reports on rain washing out the third Ashes Test at Old Trafford, as English newspapers renew the perennial cry to strip Manchester of its Test match status — while the city&#39;s information officer fights back with rainfall statistics.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1953/1953-07-14-lets-have-no-more-tests-at-manchester/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/manchester/" class="link-secondary">Manchester</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/sport/" class="link-secondary">Sport</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1953/1953-10-23-give-em-muck-theatre/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“&quot;Give &#39;em Muck&quot; — Theatre”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-10-23">23 Oct 1953</time>
+        </p>
+
+        <p>From London, Keith Dunstan laments that T.S. Eliot&#39;s new play The Confidential Clerk — already hailed as a masterwork and snapped up by five New York theatres — has no prospect of reaching Australia, as a touring buyer explains what Melbourne audiences will and won&#39;t accept.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1953/1953-10-23-give-em-muck-theatre/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/theatre/" class="link-secondary">Theatre</a>,
+              
+              <a href="/topic/t.s.-eliot/" class="link-secondary">T.S. Eliot</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/arts/" class="link-secondary">Arts</a>
+          </p>
+        
+      </div>
+    
       <div class="py-4 border-bottom">
         <a href="/articles/the-sun-news-pictorial/1968/1968-01-01-a-place-in-the-sun-brown-bros-milawa/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“A Place in the Sun — Brown Bros., Milawa”</h3></a>
         <p class="text-muted small mb-2">Published

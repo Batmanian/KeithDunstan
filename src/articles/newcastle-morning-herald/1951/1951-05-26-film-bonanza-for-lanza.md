@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1951/1951-05-26-film-bonanza-for-lanza.md

@@ -1,0 +1,1 @@
+../../../../vault/articles/the-herald/1953/1953-05-20-he-passed-the-test.md

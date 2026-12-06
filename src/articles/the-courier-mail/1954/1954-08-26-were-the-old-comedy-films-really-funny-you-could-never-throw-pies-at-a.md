@@ -1,0 +1,1 @@
+../../../../vault/articles/the-courier-mail/1954/1954-08-26-were-the-old-comedy-films-really-funny-you-could-never-throw-pies-at-a.md

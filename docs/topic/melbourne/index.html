@@ -36,6 +36,15 @@
 <link rel="canonical" href="https://keithdunstan.org/topic/melbourne/">
 <meta name="geo.placename" content="Melbourne, Australia">
 <meta name="geo.region" content="AU-VIC">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Keith Dunstan Archive",
+  "url": "https://keithdunstan.org",
+  "description": "The collected literary works of Keith Dunstan OAM"
+}
+</script>
 
   <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
   <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
@@ -49,7 +58,6 @@
 <link rel="manifest" href="/img/site.webmanifest">
 <meta name="msapplication-TileColor" content="#da532c">
 <meta name="theme-color" content="#ffffff">
-<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
@@ -67,6 +75,8 @@
 
   <body>
 
+    <a href="#main-content" class="skip-link visually-hidden-focusable">Skip to main content</a>
+
     <nav class="navbar navbar-expand-lg navbar-light pt-0">
   <div class="container">
     <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
@@ -74,37 +84,20 @@
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item me-1 d-flex align-items-center">
-          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
-            <svg id="theme-toggle-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="4"></circle>
-              <line x1="12" y1="2" x2="12" y2="4"></line>
-              <line x1="12" y1="20" x2="12" y2="22"></line>
-              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
-              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
-              <line x1="2" y1="12" x2="4" y2="12"></line>
-              <line x1="20" y1="12" x2="22" y2="12"></line>
-              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
-              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
-            </svg>
-            <svg id="theme-toggle-moon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-            </svg>
-          </button>
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+
+        <!-- Read -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="readDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Read</a>
+          <ul class="dropdown-menu" aria-labelledby="readDropdown">
+            <li><a class="dropdown-item" href="/books/">Books</a></li>
+            <li><a class="dropdown-item" href="/articles/">Articles</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/timeline/">Timeline</a></li>
+          </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" aria-current="page" href="/">Home</a>
-        </li>
-    <li class="nav-item me-1">
-          <a class="nav-link" href="/articles">Articles</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/books">Books</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/timeline/">Timeline</a>
-        </li>
+
+        <!-- Explore -->
         <li class="nav-item dropdown me-1">
           <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
           <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
@@ -120,14 +113,48 @@
             <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
           </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/search.html">Search</a>
+
+        <!-- About -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">About</a>
+          <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+            <li><a class="dropdown-item" href="/keith/">Keith Dunstan</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/about/">About this archive</a></li>
+            <li><a class="dropdown-item" href="/editorial-principles/">Editorial principles</a></li>
+            <li><a class="dropdown-item" href="/licence/">Rights &amp; reuse</a></li>
+          </ul>
         </li>
 
+        <!-- Search icon -->
+        <li class="nav-item me-2">
+          <a class="nav-link" href="/search.html" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </a>
+        </li>
 
-       <!-- <li class="nav-item me-1">
-        <a class="nav-link" href="/blog">Sample Blog</a>
-        </li>-->
+        <!-- Dark mode toggle -->
+        <li class="nav-item d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
 
       </ul>
     </div>
@@ -144,7 +171,6 @@
     var themeColorMeta = document.querySelector('meta[name="theme-color"]');
 
     function applyIcons(theme) {
-      // Sun is shown in dark mode (click to go light); moon in light mode (click to go dark).
       sunIcon.style.display = theme === 'dark' ? '' : 'none';
       moonIcon.style.display = theme === 'dark' ? 'none' : '';
       if (themeColorMeta) {
@@ -164,9 +190,9 @@
 </script>
 
 
-    <main class="container py-vh-5">
+    <main id="main-content" class="container py-vh-5">
       <div class="row d-flex justify-content-center">
-        <div class="col-12 col-lg-10 col-xl-8 page-prose">
+        <div class="col-12 col-lg-10 col-xl-8">
           <header>
       <h1 class="h2 mb-2">Topic: Melbourne</h1>
 </header>
@@ -177,7 +203,7 @@
   
     <p class="mb-3"><a href="/places/" class="entity-type-badge text-decoration-none">Places</a></p>
   
-  <p class="text-muted mb-1">586 items include the topic of Melbourne.</p>
+  <p class="text-muted mb-1">592 items include the topic of Melbourne.</p>
   <p class="fst-italic text-muted mb-5">Melbourne is the Victorian capital and the city Keith Dunstan spent his career chronicling, from its football-mad suburbs and blue-blooded Toorak drawing rooms to its vanishing pubs and theatres, in a body of Bulletin, Sun and Herald writing that amounts to an intimate social history of the city across six decades.</p>
   <div class="row d-flex justify-content-center">
   <div class="col-12">
@@ -271,6 +297,142 @@
               <a href="/topic/russell-street-police-headquarters/" class="link-secondary">Russell Street Police Headquarters</a>,
               
               <a href="/topic/victoria-police/" class="link-secondary">Victoria Police</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1948/1948-07-24-memory-by-the-mile/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Memory by the Mile”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1948-07-24">24 Jul 1948</time>
+        </p>
+
+        <p>Keith Dunstan profiles the new magnetic wire recorder being manufactured for the Australian market, exploring its remarkable capabilities and the wide range of professional and domestic uses already found for it in Melbourne.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1948/1948-07-24-memory-by-the-mile/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/technology/" class="link-secondary">Technology</a>,
+              
+              <a href="/topic/recording/" class="link-secondary">Recording</a>,
+              
+              <a href="/topic/science/" class="link-secondary">Science</a>,
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-06-13-he-finds-recording-absolute-hell/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“He Finds Recording &#39;Absolute Hell&#39;”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-06-13">13 Jun 1953</time>
+        </p>
+
+        <p>Keith Dunstan profiles Melbourne pianist Noel Mewton-Wood, now 30 and one of the world&#39;s top-ranking pianists, whose career began at 17 when Sir Thomas Beecham heard him play for two hours and immediately invited him to perform with the London Philharmonic.</p>
+
+        <a href="/articles/the-herald/1953/1953-06-13-he-finds-recording-absolute-hell/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/music/" class="link-secondary">Music</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/noel-mewton-wood/" class="link-secondary">Noel Mewton-Wood</a>,
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1953/1953-06-27-no-palate-for-our-water/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“No Palate for Our Water”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-06-27">27 Jun 1953</time>
+        </p>
+
+        <p>From London, Keith Dunstan reports on a Sotheby&#39;s sale of rare Australian books collected by Britain&#39;s Minister for Works, drawing out the colourful impressions of Victorian-era visitors — including Anthony Trollope&#39;s sharp observations about Melbourne&#39;s self-promotion and his distaste for the Yarra&#39;s water.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1953/1953-06-27-no-palate-for-our-water/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
+              
+              <a href="/topic/history/" class="link-secondary">History</a>,
+              
+              <a href="/topic/anthony-trollope/" class="link-secondary">Anthony Trollope</a>,
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>,
+              
+              <a href="/topic/victoria/" class="link-secondary">Victoria</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-12-23-where-the-davis-cup-will-be-decided-the-biggest-bathtub-in-the-world/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Where the Davis Cup Will Be Decided — The Biggest Bath-Tub in the World”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-12-23">23 Dec 1953</time>
+        </p>
+
+        <p>Reporting from Melbourne, Dunstan visits the new Kooyong tennis stadium — the largest in the world with room for 17,500 — and assesses the meticulous preparations for the Davis Cup challenge including a charm school for 150 young usherettes.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-12-23-where-the-davis-cup-will-be-decided-the-biggest-bathtub-in-the-world/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/tennis/" class="link-secondary">Tennis</a>,
+              
+              <a href="/topic/davis-cup/" class="link-secondary">Davis Cup</a>,
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-01-08-melbourne-steps-out-a-theatre-that-will-warm-the-bottles/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Melbourne Steps Out — A Theatre That Will Warm the Bottles”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-01-08">08 Jan 1954</time>
+        </p>
+
+        <p>Dunstan reports on Australia&#39;s first American-style drive-in theatre opening at Burwood, Melbourne, and the country&#39;s first motel on the Hume Highway — examining how car culture is reshaping Australian leisure.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-01-08-melbourne-steps-out-a-theatre-that-will-warm-the-bottles/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/cinema/" class="link-secondary">Cinema</a>,
+              
+              <a href="/topic/motor-cars/" class="link-secondary">Motor Cars</a>,
+              
+              <a href="/topic/american-influence/" class="link-secondary">American Influence</a>
           </p>
         
       </div>
@@ -12843,7 +13005,7 @@
           <time datetime="1973-10-01">01 Oct 1973</time>
         </p>
 
-        <p>A Melbourne man&#39;s affectionate account of the long civic rivalry between Melbourne and Sydney, from Parliament&#39;s original seat in Melbourne to the competing airports, opera houses and sporting loyalties that kept the two cities in a state of permanent, mostly enjoyable mutual suspicion.</p>
+        <p>A Melbourne man&#39;s affectionate account of the long civic rivalry between Melbourne and Sydney — from Parliament&#39;s original seat in Melbourne to the competing airports, opera houses, football codes, railway gauges and Captain Cook&#39;s cottage — that kept the two cities in a state of permanent, mostly enjoyable, mutual suspicion.</p>
 
         <a href="/articles/readers-digest/1973/melbourne-v-sydney-the-love-hate-feud/" class="link-fancy">Read more...</a>
 
@@ -12854,19 +13016,37 @@
               
               <a href="/topic/albury/" class="link-secondary">Albury</a>,
               
+              <a href="/topic/canberra/" class="link-secondary">Canberra</a>,
+              
+              <a href="/topic/captain-cook/" class="link-secondary">Captain Cook</a>,
+              
+              <a href="/topic/federation/" class="link-secondary">Federation</a>,
+              
               <a href="/topic/geelong-grammar/" class="link-secondary">Geelong Grammar</a>,
               
               <a href="/topic/henry-bolte/" class="link-secondary">Henry Bolte</a>,
               
+              <a href="/topic/hobart/" class="link-secondary">Hobart</a>,
+              
+              <a href="/topic/launceston/" class="link-secondary">Launceston</a>,
+              
               <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
               
-              <a href="/topic/robert-heffron/" class="link-secondary">Robert Heffron</a>,
+              <a href="/topic/new-south-wales/" class="link-secondary">New South Wales</a>,
+              
+              <a href="/topic/rugby/" class="link-secondary">rugby</a>,
+              
+              <a href="/topic/russell-grimwade/" class="link-secondary">Russell Grimwade</a>,
               
               <a href="/topic/sydney/" class="link-secondary">Sydney</a>,
               
               <a href="/topic/sydney-opera-house/" class="link-secondary">Sydney Opera House</a>,
               
-              <a href="/topic/tullamarine/" class="link-secondary">Tullamarine</a>
+              <a href="/topic/tullamarine/" class="link-secondary">Tullamarine</a>,
+              
+              <a href="/topic/victoria/" class="link-secondary">Victoria</a>,
+              
+              <a href="/topic/wodonga/" class="link-secondary">Wodonga</a>
           </p>
         
       </div>
@@ -14052,6 +14232,44 @@
       </div>
     
       <div class="py-4 border-bottom">
+        <a href="/articles/readers-digest/1974/how-to-enjoy-hot-christmases/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“How to enjoy hot Christmases”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1974-12-01">01 Dec 1974</time>
+        </p>
+
+        <p>Keith Dunstan champions the Australian summer Christmas — turkey in 40-degree heat, camping Christmases at Rosebud on Port Phillip Bay, outback celebrations at remote cattle stations, a lighthouse keeper&#39;s wild Christmas morning — against those who would rather serve cold chicken and Riesling.</p>
+
+        <a href="/articles/readers-digest/1974/how-to-enjoy-hot-christmases/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/christmas/" class="link-secondary">Christmas</a>,
+              
+              <a href="/topic/henry-lawson/" class="link-secondary">Henry Lawson</a>,
+              
+              <a href="/topic/mawson-station/" class="link-secondary">Mawson Station</a>,
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
+              
+              <a href="/topic/mornington-peninsula/" class="link-secondary">Mornington Peninsula</a>,
+              
+              <a href="/topic/rosebud/" class="link-secondary">Rosebud</a>,
+              
+              <a href="/topic/tourism/" class="link-secondary">Tourism</a>,
+              
+              <a href="/topic/victoria-river-downs/" class="link-secondary">Victoria River Downs</a>,
+              
+              <a href="/topic/wilson&#39;s-promontory/" class="link-secondary">Wilson&#39;s Promontory</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
         <a href="/articles/bulletin/1974/1974-12-07-batmans-melbourne-the-sweet-smell-of-abstinence/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The sweet smell of abstinence”</h3></a>
         <p class="text-muted small mb-2">Published
           <time datetime="1974-12-07">07 Dec 1974</time>
@@ -15088,7 +15306,7 @@
           <p class="small text-muted mt-3 mb-0">
             Related topics:
               
-              <a href="/topic/economics/" class="link-secondary">economics</a>,
+              <a href="/topic/economics/" class="link-secondary">Economics</a>,
               
               <a href="/topic/budget/" class="link-secondary">budget</a>,
               
@@ -15256,7 +15474,7 @@
               
               <a href="/topic/death/" class="link-secondary">death</a>,
               
-              <a href="/topic/science/" class="link-secondary">science</a>,
+              <a href="/topic/science/" class="link-secondary">Science</a>,
               
               <a href="/topic/satire/" class="link-secondary">Satire</a>,
               
@@ -17364,7 +17582,7 @@
               
               <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
               
-              <a href="/topic/immigration/" class="link-secondary">immigration</a>,
+              <a href="/topic/immigration/" class="link-secondary">Immigration</a>,
               
               <a href="/topic/racism/" class="link-secondary">racism</a>,
               
@@ -17394,7 +17612,7 @@
               
               <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
               
-              <a href="/topic/arts/" class="link-secondary">arts</a>,
+              <a href="/topic/arts/" class="link-secondary">Arts</a>,
               
               <a href="/topic/arts-centre-melbourne/" class="link-secondary">Arts Centre Melbourne</a>,
               
@@ -17426,7 +17644,7 @@
               
               <a href="/topic/prostitution/" class="link-secondary">Prostitution</a>,
               
-              <a href="/topic/history/" class="link-secondary">history</a>,
+              <a href="/topic/history/" class="link-secondary">History</a>,
               
               <a href="/topic/law-reform/" class="link-secondary">law reform</a>,
               
@@ -17478,11 +17696,11 @@
               
               <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
               
-              <a href="/topic/railways/" class="link-secondary">railways</a>,
+              <a href="/topic/railways/" class="link-secondary">Railways</a>,
               
               <a href="/topic/steam-trains/" class="link-secondary">steam trains</a>,
               
-              <a href="/topic/history/" class="link-secondary">history</a>,
+              <a href="/topic/history/" class="link-secondary">History</a>,
               
               <a href="/topic/williamstown/" class="link-secondary">Williamstown</a>
           </p>
@@ -17510,7 +17728,7 @@
               
               <a href="/topic/security/" class="link-secondary">security</a>,
               
-              <a href="/topic/humour/" class="link-secondary">humour</a>
+              <a href="/topic/uhumour/" class="link-secondary">uhumour</a>
           </p>
         
       </div>
@@ -17538,7 +17756,7 @@
               
               <a href="/topic/david-penman/" class="link-secondary">David Penman</a>,
               
-              <a href="/topic/humour/" class="link-secondary">humour</a>
+              <a href="/topic/uhumour/" class="link-secondary">uhumour</a>
           </p>
         
       </div>
@@ -17564,7 +17782,7 @@
               
               <a href="/topic/swimming-pools/" class="link-secondary">Swimming pools</a>,
               
-              <a href="/topic/humour/" class="link-secondary">humour</a>
+              <a href="/topic/uhumour/" class="link-secondary">uhumour</a>
           </p>
         
       </div>
@@ -17618,7 +17836,7 @@
               
               <a href="/topic/rialto/" class="link-secondary">Rialto</a>,
               
-              <a href="/topic/history/" class="link-secondary">history</a>,
+              <a href="/topic/history/" class="link-secondary">History</a>,
               
               <a href="/topic/heritage/" class="link-secondary">Heritage</a>,
               
@@ -17708,7 +17926,7 @@
               
               <a href="/topic/culture/" class="link-secondary">culture</a>,
               
-              <a href="/topic/humour/" class="link-secondary">humour</a>
+              <a href="/topic/uhumour/" class="link-secondary">uhumour</a>
           </p>
         
       </div>
@@ -17764,7 +17982,7 @@
               
               <a href="/topic/boy-george/" class="link-secondary">Boy George</a>,
               
-              <a href="/topic/humour/" class="link-secondary">humour</a>
+              <a href="/topic/uhumour/" class="link-secondary">uhumour</a>
           </p>
         
       </div>
@@ -17846,9 +18064,9 @@
               
               <a href="/topic/consumer-culture/" class="link-secondary">consumer culture</a>,
               
-              <a href="/topic/travel/" class="link-secondary">travel</a>,
+              <a href="/topic/utravel/" class="link-secondary">utravel</a>,
               
-              <a href="/topic/humour/" class="link-secondary">humour</a>
+              <a href="/topic/uhumour/" class="link-secondary">uhumour</a>
           </p>
         
       </div>
@@ -17898,7 +18116,7 @@
               
               <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
               
-              <a href="/topic/history/" class="link-secondary">history</a>,
+              <a href="/topic/history/" class="link-secondary">History</a>,
               
               <a href="/topic/prostitution/" class="link-secondary">Prostitution</a>,
               
@@ -17982,11 +18200,11 @@
               
               <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
               
-              <a href="/topic/language/" class="link-secondary">language</a>,
+              <a href="/topic/language/" class="link-secondary">Language</a>,
               
               <a href="/topic/social-change/" class="link-secondary">social change</a>,
               
-              <a href="/topic/humour/" class="link-secondary">humour</a>,
+              <a href="/topic/uhumour/" class="link-secondary">uhumour</a>,
               
               <a href="/topic/de-facto-relationships/" class="link-secondary">de facto relationships</a>
           </p>
@@ -18044,7 +18262,7 @@
               
               <a href="/topic/football/" class="link-secondary">football</a>,
               
-              <a href="/topic/humour/" class="link-secondary">humour</a>
+              <a href="/topic/uhumour/" class="link-secondary">uhumour</a>
           </p>
         
       </div>
@@ -18072,7 +18290,7 @@
               
               <a href="/topic/bush-medicine/" class="link-secondary">bush medicine</a>,
               
-              <a href="/topic/humour/" class="link-secondary">humour</a>
+              <a href="/topic/uhumour/" class="link-secondary">uhumour</a>
           </p>
         
       </div>
@@ -18096,11 +18314,11 @@
               
               <a href="/topic/business-culture/" class="link-secondary">business culture</a>,
               
-              <a href="/topic/food/" class="link-secondary">food</a>,
+              <a href="/topic/ufood/" class="link-secondary">ufood</a>,
               
-              <a href="/topic/humour/" class="link-secondary">humour</a>,
+              <a href="/topic/uhumour/" class="link-secondary">uhumour</a>,
               
-              <a href="/topic/american-influence/" class="link-secondary">American influence</a>
+              <a href="/topic/american-influence/" class="link-secondary">American Influence</a>
           </p>
         
       </div>
@@ -18126,7 +18344,7 @@
               
               <a href="/topic/politics/" class="link-secondary">Politics</a>,
               
-              <a href="/topic/humour/" class="link-secondary">humour</a>,
+              <a href="/topic/uhumour/" class="link-secondary">uhumour</a>,
               
               <a href="/topic/media/" class="link-secondary">media</a>
           </p>
@@ -18210,6 +18428,8 @@
               
               <a href="/topic/len-evans/" class="link-secondary">Len Evans</a>,
               
+              <a href="/topic/books/" class="link-secondary">Books</a>,
+              
               <a href="/topic/australian-wine-industry/" class="link-secondary">Australian wine industry</a>
           </p>
         
@@ -18264,7 +18484,7 @@
               
               <a href="/topic/mcg/" class="link-secondary">MCG</a>,
               
-              <a href="/topic/humour/" class="link-secondary">humour</a>,
+              <a href="/topic/uhumour/" class="link-secondary">uhumour</a>,
               
               <a href="/topic/sport/" class="link-secondary">Sport</a>
           </p>
@@ -18294,7 +18514,7 @@
               
               <a href="/topic/victoria-150th/" class="link-secondary">Victoria 150th</a>,
               
-              <a href="/topic/history/" class="link-secondary">history</a>
+              <a href="/topic/history/" class="link-secondary">History</a>
           </p>
         
       </div>

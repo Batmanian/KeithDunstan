@@ -7,9 +7,11 @@
 
   <body>
 
+    <a href="#main-content" class="skip-link visually-hidden-focusable">Skip to main content</a>
+
     {% include 'snippets/navbar.njk' %}
 
-    <main>
+    <main id="main-content">
       {{ content | safe }}
     </main>
 

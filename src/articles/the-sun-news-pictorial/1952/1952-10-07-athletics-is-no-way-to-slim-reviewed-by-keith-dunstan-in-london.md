@@ -1,0 +1,1 @@
+../../../../vault/articles/the-sun-news-pictorial/1952/1952-10-07-athletics-is-no-way-to-slim-reviewed-by-keith-dunstan-in-london.md

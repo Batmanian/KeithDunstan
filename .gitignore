@@ -26,3 +26,6 @@ venv/
 
 # Raw Trove API harvest (data agreement: delete by 31 Dec 2026; regenerate with trove/deep_search.py)
 trove/output/deep_search/
+
+# Topic images — full-size originals are local-only; 500px thumbnails and attribution.json are committed
+/src/images/topics/originals/

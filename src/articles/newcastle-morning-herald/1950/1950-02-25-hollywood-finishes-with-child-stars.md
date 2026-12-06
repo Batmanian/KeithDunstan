@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1950/1950-02-25-hollywood-finishes-with-child-stars.md

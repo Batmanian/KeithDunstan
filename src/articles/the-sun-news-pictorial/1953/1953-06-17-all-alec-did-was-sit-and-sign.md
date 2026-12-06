@@ -1,0 +1,1 @@
+../../../../vault/articles/the-sun-news-pictorial/1953/1953-06-17-all-alec-did-was-sit-and-sign.md

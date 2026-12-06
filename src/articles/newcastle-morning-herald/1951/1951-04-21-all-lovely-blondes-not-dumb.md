@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1951/1951-04-21-all-lovely-blondes-not-dumb.md

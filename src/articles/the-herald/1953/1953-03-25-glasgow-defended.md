@@ -1,0 +1,1 @@
+../../../../vault/articles/the-herald/1953/1953-03-25-glasgow-defended.md

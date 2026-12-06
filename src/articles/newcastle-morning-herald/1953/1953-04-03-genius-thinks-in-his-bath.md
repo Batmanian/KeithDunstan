@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1953/1953-04-03-genius-thinks-in-his-bath.md

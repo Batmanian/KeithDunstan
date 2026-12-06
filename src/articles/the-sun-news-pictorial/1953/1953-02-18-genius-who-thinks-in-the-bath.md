@@ -1,0 +1,1 @@
+../../../../vault/articles/the-sun-news-pictorial/1953/1953-02-18-genius-who-thinks-in-the-bath.md

@@ -12,6 +12,20 @@ permalink: /places/
 
 <p class="text-muted mb-4">{{ entityTopics.length }} places mentioned in Keith Dunstan's writing. Jump to a letter or scroll to browse.</p>
 
+{%- set topEntries = entityTopics | topByCount(collections, 10) %}
+{%- if topEntries.length %}
+<section class="mb-5 pb-4 border-bottom">
+  <h2 class="h5 mb-3">Most referenced</h2>
+  <div class="d-flex flex-wrap gap-2">
+    {%- for topic in topEntries %}
+      <a href="{{ '/topic/' | url }}{{ topic.name | slug }}/" class="text-decoration-none">
+        <span class="fw-semibold">{{ topic.name }}</span><span class="text-muted small ms-1">({{ topic.count }})</span>
+      </a>
+    {%- endfor %}
+  </div>
+</section>
+{%- endif %}
+
 <nav class="mb-5" aria-label="Alphabetical index">
   <div class="d-flex flex-wrap gap-1">
     {%- for letter in letters %}

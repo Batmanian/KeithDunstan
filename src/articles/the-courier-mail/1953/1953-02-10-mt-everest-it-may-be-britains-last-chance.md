@@ -1,0 +1,1 @@
+../../../../vault/articles/the-courier-mail/1953/1953-02-10-mt-everest-it-may-be-britains-last-chance.md

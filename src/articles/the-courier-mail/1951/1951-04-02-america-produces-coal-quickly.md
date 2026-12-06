@@ -1,0 +1,1 @@
+../../../../vault/articles/the-courier-mail/1951/1951-04-02-america-produces-coal-quickly.md

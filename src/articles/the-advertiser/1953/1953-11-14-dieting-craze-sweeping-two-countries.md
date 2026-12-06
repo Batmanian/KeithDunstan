@@ -1,0 +1,1 @@
+../../../../vault/articles/the-advertiser/1953/1953-11-14-dieting-craze-sweeping-two-countries.md

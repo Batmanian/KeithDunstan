@@ -151,6 +151,17 @@ module.exports = function(eleventyConfig) {
 
   // Returns theme pages from collections.theme whose related_topics overlap
   // with the article's tags. Used for "Related themes" onward navigation.
+  // Returns the top N topics sorted by article count, for "most referenced"
+  // sections on entity index pages. Only includes topics that appear in at
+  // least one article (count > 0).
+  eleventyConfig.addFilter("topByCount", (topics, collections, n) => {
+    return (topics || [])
+      .map(topic => ({ ...topic, count: ((collections || {})[topic.name] || []).length }))
+      .filter(t => t.count > 0)
+      .sort((a, b) => b.count - a.count)
+      .slice(0, n || 10);
+  });
+
   eleventyConfig.addFilter("findRelatedThemes", (articleTags, themeCollection) => {
     const tagSet = new Set(articleTags || []);
     return (themeCollection || []).filter(theme => {
@@ -205,6 +216,16 @@ module.exports = function(eleventyConfig) {
 
   eleventyConfig.addCollection("homebeautiful", collection => {
     return collection.getFilteredByGlob("src/articles/home-beautiful/**/*.md")
+      .sort((a, b) => a.date - b.date);
+  });
+
+  eleventyConfig.addCollection("theadvertiser", collection => {
+    return collection.getFilteredByGlob("src/articles/the-advertiser/**/*.md")
+      .sort((a, b) => a.date - b.date);
+  });
+
+  eleventyConfig.addCollection("newcastlemorningherald", collection => {
+    return collection.getFilteredByGlob("src/articles/newcastle-morning-herald/**/*.md")
       .sort((a, b) => a.date - b.date);
   });
 

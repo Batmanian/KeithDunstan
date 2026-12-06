@@ -36,6 +36,15 @@
 <link rel="canonical" href="https://keithdunstan.org/topic/elizabeth-taylor/">
 <meta name="geo.placename" content="Melbourne, Australia">
 <meta name="geo.region" content="AU-VIC">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Keith Dunstan Archive",
+  "url": "https://keithdunstan.org",
+  "description": "The collected literary works of Keith Dunstan OAM"
+}
+</script>
 
   <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
   <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
@@ -49,7 +58,6 @@
 <link rel="manifest" href="/img/site.webmanifest">
 <meta name="msapplication-TileColor" content="#da532c">
 <meta name="theme-color" content="#ffffff">
-<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
@@ -67,6 +75,8 @@
 
   <body>
 
+    <a href="#main-content" class="skip-link visually-hidden-focusable">Skip to main content</a>
+
     <nav class="navbar navbar-expand-lg navbar-light pt-0">
   <div class="container">
     <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
@@ -74,37 +84,20 @@
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item me-1 d-flex align-items-center">
-          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
-            <svg id="theme-toggle-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="4"></circle>
-              <line x1="12" y1="2" x2="12" y2="4"></line>
-              <line x1="12" y1="20" x2="12" y2="22"></line>
-              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
-              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
-              <line x1="2" y1="12" x2="4" y2="12"></line>
-              <line x1="20" y1="12" x2="22" y2="12"></line>
-              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
-              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
-            </svg>
-            <svg id="theme-toggle-moon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-            </svg>
-          </button>
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+
+        <!-- Read -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="readDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Read</a>
+          <ul class="dropdown-menu" aria-labelledby="readDropdown">
+            <li><a class="dropdown-item" href="/books/">Books</a></li>
+            <li><a class="dropdown-item" href="/articles/">Articles</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/timeline/">Timeline</a></li>
+          </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" aria-current="page" href="/">Home</a>
-        </li>
-    <li class="nav-item me-1">
-          <a class="nav-link" href="/articles">Articles</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/books">Books</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/timeline/">Timeline</a>
-        </li>
+
+        <!-- Explore -->
         <li class="nav-item dropdown me-1">
           <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
           <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
@@ -120,14 +113,48 @@
             <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
           </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/search.html">Search</a>
+
+        <!-- About -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">About</a>
+          <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+            <li><a class="dropdown-item" href="/keith/">Keith Dunstan</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/about/">About this archive</a></li>
+            <li><a class="dropdown-item" href="/editorial-principles/">Editorial principles</a></li>
+            <li><a class="dropdown-item" href="/licence/">Rights &amp; reuse</a></li>
+          </ul>
         </li>
 
+        <!-- Search icon -->
+        <li class="nav-item me-2">
+          <a class="nav-link" href="/search.html" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </a>
+        </li>
 
-       <!-- <li class="nav-item me-1">
-        <a class="nav-link" href="/blog">Sample Blog</a>
-        </li>-->
+        <!-- Dark mode toggle -->
+        <li class="nav-item d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
 
       </ul>
     </div>
@@ -144,7 +171,6 @@
     var themeColorMeta = document.querySelector('meta[name="theme-color"]');
 
     function applyIcons(theme) {
-      // Sun is shown in dark mode (click to go light); moon in light mode (click to go dark).
       sunIcon.style.display = theme === 'dark' ? '' : 'none';
       moonIcon.style.display = theme === 'dark' ? 'none' : '';
       if (themeColorMeta) {
@@ -164,9 +190,9 @@
 </script>
 
 
-    <main class="container py-vh-5">
+    <main id="main-content" class="container py-vh-5">
       <div class="row d-flex justify-content-center">
-        <div class="col-12 col-lg-10 col-xl-8 page-prose">
+        <div class="col-12 col-lg-10 col-xl-8">
           <header>
       <h1 class="h2 mb-2">Topic: Elizabeth Taylor</h1>
 </header>
@@ -177,10 +203,484 @@
   
     <p class="mb-3"><a href="/people/" class="entity-type-badge text-decoration-none">People</a></p>
   
-  <p class="text-muted mb-1">1 item includes the topic of Elizabeth Taylor.</p>
+  <p class="text-muted mb-1">13 items include the topic of Elizabeth Taylor.</p>
   <p class="fst-italic text-muted mb-5">Elizabeth Taylor starred in &#39;Cleopatra&#39;, whose huge, hand-painted Melbourne poster required careful re-touching after early proofs ran an unfortunate line straight down her bosom, part of the fanfare Keith Dunstan covered around the film&#39;s belated Melbourne premiere.</p>
   <div class="row d-flex justify-content-center">
   <div class="col-12">
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1950/1950-02-18-hamlet-coins-dollars/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“&#39;Hamlet&#39; Coins Dollars”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1950-02-18">18 Feb 1950</time>
+        </p>
+
+        <p>Laurence Olivier&#39;s film of &quot;Hamlet&quot; has earned four million dollars in America and is still going strong after 18 months, while new faces like Nancy Olsen and young John Barrymore Jr. are rising through Hollywood&#39;s ranks.</p>
+
+        <a href="/articles/newcastle-morning-herald/1950/1950-02-18-hamlet-coins-dollars/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/laurence-olivier/" class="link-secondary">Laurence Olivier</a>,
+              
+              <a href="/topic/hamlet/" class="link-secondary">Hamlet</a>,
+              
+              <a href="/topic/nancy-olsen/" class="link-secondary">Nancy Olsen</a>,
+              
+              <a href="/topic/bing-crosby/" class="link-secondary">Bing Crosby</a>,
+              
+              <a href="/topic/judy-garland/" class="link-secondary">Judy Garland</a>,
+              
+              <a href="/topic/show-boat/" class="link-secondary">Show Boat</a>,
+              
+              <a href="/topic/elizabeth-taylor/" class="link-secondary">Elizabeth Taylor</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1950/1950-02-25-hollywood-finishes-with-child-stars/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Hollywood Finishes With Child Stars”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1950-02-25">25 Feb 1950</time>
+        </p>
+
+        <p>Hollywood has abandoned the child star — once a great box-office draw — as rising costs, labour laws and changing tastes make them impractical, while Elizabeth Taylor emerges as the most beautiful woman ever photographed by Metro&#39;s staff.</p>
+
+        <a href="/articles/newcastle-morning-herald/1950/1950-02-25-hollywood-finishes-with-child-stars/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/elizabeth-taylor/" class="link-secondary">Elizabeth Taylor</a>,
+              
+              <a href="/topic/shirley-temple/" class="link-secondary">Shirley Temple</a>,
+              
+              <a href="/topic/margaret-o&#39;brien/" class="link-secondary">Margaret O&#39;Brien</a>,
+              
+              <a href="/topic/veronica-lake/" class="link-secondary">Veronica Lake</a>,
+              
+              <a href="/topic/charles-chaplin/" class="link-secondary">Charles Chaplin</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1950/1950-04-01-film-industry-is-uneasy/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Film Industry Is Uneasy”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1950-04-01">01 Apr 1950</time>
+        </p>
+
+        <p>Hollywood begins 1950 with declining box office revenue, lay-offs at Paramount and Warner Brothers, and growing fear of television, even as the Motion Picture Association takes a generous step by offering to train foreign film industries in selling to the American market.</p>
+
+        <a href="/articles/newcastle-morning-herald/1950/1950-04-01-film-industry-is-uneasy/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/television/" class="link-secondary">Television</a>,
+              
+              <a href="/topic/quo-vadis/" class="link-secondary">Quo Vadis</a>,
+              
+              <a href="/topic/elizabeth-taylor/" class="link-secondary">Elizabeth Taylor</a>,
+              
+              <a href="/topic/robert-taylor/" class="link-secondary">Robert Taylor</a>,
+              
+              <a href="/topic/dana-andrews/" class="link-secondary">Dana Andrews</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1950/1950-05-20-new-stars-moving-in-on-hollywood/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“New Stars Moving In On Hollywood”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1950-05-20">20 May 1950</time>
+        </p>
+
+        <p>Hollywood scrambles to find the next generation of stars to replace ageing heavyweights like Gable, Dietrich and Davis, with Elizabeth Taylor, Kirk Douglas, Montgomery Clift, Richard Todd and others jostling for position, while Broadway&#39;s Embassy theatre reinvents itself with an Academy Award film series.</p>
+
+        <a href="/articles/newcastle-morning-herald/1950/1950-05-20-new-stars-moving-in-on-hollywood/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/academy-awards/" class="link-secondary">Academy Awards</a>,
+              
+              <a href="/topic/broadway/" class="link-secondary">Broadway</a>,
+              
+              <a href="/topic/elizabeth-taylor/" class="link-secondary">Elizabeth Taylor</a>,
+              
+              <a href="/topic/kirk-douglas/" class="link-secondary">Kirk Douglas</a>,
+              
+              <a href="/topic/montgomery-clift/" class="link-secondary">Montgomery Clift</a>,
+              
+              <a href="/topic/richard-todd/" class="link-secondary">Richard Todd</a>,
+              
+              <a href="/topic/shelley-winters/" class="link-secondary">Shelley Winters</a>,
+              
+              <a href="/topic/howard-keel/" class="link-secondary">Howard Keel</a>,
+              
+              <a href="/topic/ruth-roman/" class="link-secondary">Ruth Roman</a>,
+              
+              <a href="/topic/marlon-brando/" class="link-secondary">Marlon Brando</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1950/1950-07-08-valentino-story-film-begun/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Valentino Story Film Begun”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1950-07-08">08 Jul 1950</time>
+        </p>
+
+        <p>After a 12-year delay, Hollywood finally begins filming the life of Rudolph Valentino — whose legend endures in everything from relic-sellers to devoted female pilgrims — while Warner Brothers struggles to unload expensive long-term star contracts and Judy Garland wins widespread sympathy after a suicide attempt.</p>
+
+        <a href="/articles/newcastle-morning-herald/1950/1950-07-08-valentino-story-film-begun/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/rudolph-valentino/" class="link-secondary">Rudolph Valentino</a>,
+              
+              <a href="/topic/humphrey-bogart/" class="link-secondary">Humphrey Bogart</a>,
+              
+              <a href="/topic/errol-flynn/" class="link-secondary">Errol Flynn</a>,
+              
+              <a href="/topic/gary-cooper/" class="link-secondary">Gary Cooper</a>,
+              
+              <a href="/topic/judy-garland/" class="link-secondary">Judy Garland</a>,
+              
+              <a href="/topic/elizabeth-taylor/" class="link-secondary">Elizabeth Taylor</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1951/1951-02-17-sentimental-us-booms-crosby/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Sentimental U.S. Booms Crosby”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1951-02-17">17 Feb 1951</time>
+        </p>
+
+        <p>Bing Crosby&#39;s 20th anniversary as a top crooner has sent sentimental America into another Crosby craze, as Dunstan tallies the singer&#39;s vast business empire — and notes that Hollywood is planning a convict-era Australian film to be shot in Africa.</p>
+
+        <a href="/articles/newcastle-morning-herald/1951/1951-02-17-sentimental-us-booms-crosby/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/bing-crosby/" class="link-secondary">Bing Crosby</a>,
+              
+              <a href="/topic/gregory-peck/" class="link-secondary">Gregory Peck</a>,
+              
+              <a href="/topic/elizabeth-taylor/" class="link-secondary">Elizabeth Taylor</a>,
+              
+              <a href="/topic/jean-simmons/" class="link-secondary">Jean Simmons</a>,
+              
+              <a href="/topic/stewart-granger/" class="link-secondary">Stewart Granger</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1951/1951-03-17-anniversary-for-bing-boom/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Anniversary For Bing Boom”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1951-03-17">17 Mar 1951</time>
+        </p>
+
+        <p>Bing Crosby&#39;s 20th anniversary as a top crooner has triggered another national craze, as Dunstan tallies the singer&#39;s vast business holdings and notes plans for a Technicolor Australian convict-era film to be shot in Africa.</p>
+
+        <a href="/articles/newcastle-morning-herald/1951/1951-03-17-anniversary-for-bing-boom/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/bing-crosby/" class="link-secondary">Bing Crosby</a>,
+              
+              <a href="/topic/clark-gable/" class="link-secondary">Clark Gable</a>,
+              
+              <a href="/topic/elizabeth-taylor/" class="link-secondary">Elizabeth Taylor</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1951/1951-05-12-bullfighting-new-film-craze/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Bullfighting New Film Craze”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1951-05-12">12 May 1951</time>
+        </p>
+
+        <p>Hollywood enters a bullfighting cycle with three films releasing simultaneously, led by Robert Rossen&#39;s acclaimed &quot;The Brave Bulls&quot; starring Mel Ferrer, while &quot;Father&#39;s Little Dividend&quot; with Spencer Tracy proves sequels can equal the original.</p>
+
+        <a href="/articles/newcastle-morning-herald/1951/1951-05-12-bullfighting-new-film-craze/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/the-brave-bulls/" class="link-secondary">The Brave Bulls</a>,
+              
+              <a href="/topic/mel-ferrer/" class="link-secondary">Mel Ferrer</a>,
+              
+              <a href="/topic/spencer-tracy/" class="link-secondary">Spencer Tracy</a>,
+              
+              <a href="/topic/elizabeth-taylor/" class="link-secondary">Elizabeth Taylor</a>,
+              
+              <a href="/topic/father&#39;s-little-dividend/" class="link-secondary">Father&#39;s Little Dividend</a>,
+              
+              <a href="/topic/mexico/" class="link-secondary">Mexico</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1951/1951-07-14-television-deals-blow-to-films/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Television Deals Blow To Films”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1951-07-14">14 Jul 1951</time>
+        </p>
+
+        <p>Colour television arrives in New York, exposing dyed hair and artificial make-up with brutal honesty and threatening Hollywood&#39;s last advantage over the home screen — while attendance figures in America fall 35 per cent and Australia is revealed to have more cinema seats per person than any other nation.</p>
+
+        <a href="/articles/newcastle-morning-herald/1951/1951-07-14-television-deals-blow-to-films/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/television/" class="link-secondary">Television</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/elizabeth-taylor/" class="link-secondary">Elizabeth Taylor</a>,
+              
+              <a href="/topic/betty-grable/" class="link-secondary">Betty Grable</a>,
+              
+              <a href="/topic/lana-turner/" class="link-secondary">Lana Turner</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1951/1951-08-18-gay-musicals-give-hollywood-heart/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Gay Musicals Give Hollywood Heart”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1951-08-18">18 Aug 1951</time>
+        </p>
+
+        <p>Three lavish musicals — &quot;The Great Caruso,&quot; &quot;Show Boat&quot; and &quot;On the Riviera&quot; — have reversed Hollywood&#39;s gloom and lifted box-office receipts by 15 per cent, sending the studios back into colossal-budget mode with Quo Vadis, David and Bathsheba and Cecil B. DeMille&#39;s circus epic.</p>
+
+        <a href="/articles/newcastle-morning-herald/1951/1951-08-18-gay-musicals-give-hollywood-heart/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/mario-lanza/" class="link-secondary">Mario Lanza</a>,
+              
+              <a href="/topic/the-great-caruso/" class="link-secondary">The Great Caruso</a>,
+              
+              <a href="/topic/show-boat/" class="link-secondary">Show Boat</a>,
+              
+              <a href="/topic/ava-gardner/" class="link-secondary">Ava Gardner</a>,
+              
+              <a href="/topic/danny-kaye/" class="link-secondary">Danny Kaye</a>,
+              
+              <a href="/topic/alice-in-wonderland/" class="link-secondary">Alice in Wonderland</a>,
+              
+              <a href="/topic/quo-vadis/" class="link-secondary">Quo Vadis</a>,
+              
+              <a href="/topic/cecil-b.-demille/" class="link-secondary">Cecil B. DeMille</a>,
+              
+              <a href="/topic/gregory-peck/" class="link-secondary">Gregory Peck</a>,
+              
+              <a href="/topic/elizabeth-taylor/" class="link-secondary">Elizabeth Taylor</a>,
+              
+              <a href="/topic/robert-taylor/" class="link-secondary">Robert Taylor</a>,
+              
+              <a href="/topic/betty-hutton/" class="link-secondary">Betty Hutton</a>,
+              
+              <a href="/topic/jimmy-stewart/" class="link-secondary">Jimmy Stewart</a>,
+              
+              <a href="/topic/television/" class="link-secondary">Television</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1951/1951-09-29-awardchasing-season-opens/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Award-Chasing Season Opens”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1951-09-29">29 Sep 1951</time>
+        </p>
+
+        <p>Montgomery Clift and Elizabeth Taylor are tipped to win Oscars for &quot;A Place in the Sun,&quot; Vivien Leigh is coming with &quot;A Streetcar Named Desire,&quot; but the film receiving the most acclaim is an Indian production made by a former California drive-in flower shop owner — Jean Renoir&#39;s &quot;The River.&quot;</p>
+
+        <a href="/articles/newcastle-morning-herald/1951/1951-09-29-awardchasing-season-opens/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/academy-awards/" class="link-secondary">Academy Awards</a>,
+              
+              <a href="/topic/montgomery-clift/" class="link-secondary">Montgomery Clift</a>,
+              
+              <a href="/topic/elizabeth-taylor/" class="link-secondary">Elizabeth Taylor</a>,
+              
+              <a href="/topic/a-place-in-the-sun/" class="link-secondary">A Place in the Sun</a>,
+              
+              <a href="/topic/vivien-leigh/" class="link-secondary">Vivien Leigh</a>,
+              
+              <a href="/topic/a-streetcar-named-desire/" class="link-secondary">A Streetcar Named Desire</a>,
+              
+              <a href="/topic/cary-grant/" class="link-secondary">Cary Grant</a>,
+              
+              <a href="/topic/jean-renoir/" class="link-secondary">Jean Renoir</a>,
+              
+              <a href="/topic/india/" class="link-secondary">India</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1952/1952-01-19-hollywood-beams-about-its-future/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Hollywood Beams About Its Future”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-01-19">19 Jan 1952</time>
+        </p>
+
+        <p>Dunstan surveys Hollywood&#39;s confident mood at the start of 1952, reviewing the top money-makers and new stars of 1951 and assessing the challenge of television.</p>
+
+        <a href="/articles/newcastle-morning-herald/1952/1952-01-19-hollywood-beams-about-its-future/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/gregory-peck/" class="link-secondary">Gregory Peck</a>,
+              
+              <a href="/topic/gene-kelly/" class="link-secondary">Gene Kelly</a>,
+              
+              <a href="/topic/elizabeth-taylor/" class="link-secondary">Elizabeth Taylor</a>,
+              
+              <a href="/topic/burt-lancaster/" class="link-secondary">Burt Lancaster</a>,
+              
+              <a href="/topic/kirk-douglas/" class="link-secondary">Kirk Douglas</a>,
+              
+              <a href="/topic/montgomery-clift/" class="link-secondary">Montgomery Clift</a>,
+              
+              <a href="/topic/vivien-leigh/" class="link-secondary">Vivien Leigh</a>,
+              
+              <a href="/topic/marilyn-monroe/" class="link-secondary">Marilyn Monroe</a>
+          </p>
+        
+      </div>
+    
       <div class="py-4 border-bottom">
         <a href="/articles/bulletin/1964/when-flappers-fluttered-through-the-flames/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“When Flappers Fluttered Through the Flames”</h3></a>
         <p class="text-muted small mb-2">Published

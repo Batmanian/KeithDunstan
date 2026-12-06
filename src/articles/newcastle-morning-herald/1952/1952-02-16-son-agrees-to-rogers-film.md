@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1952/1952-02-16-son-agrees-to-rogers-film.md

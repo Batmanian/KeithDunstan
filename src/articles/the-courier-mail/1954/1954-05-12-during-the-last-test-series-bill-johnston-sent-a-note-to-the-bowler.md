@@ -1,0 +1,1 @@
+../../../../vault/articles/the-courier-mail/1954/1954-05-12-during-the-last-test-series-bill-johnston-sent-a-note-to-the-bowler.md

@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1952/1952-08-30-two-angles-on-uk-efficiency-makes-britain-happier-than-it-knows.md

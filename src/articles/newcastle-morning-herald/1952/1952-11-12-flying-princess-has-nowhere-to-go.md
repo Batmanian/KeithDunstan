@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1952/1952-11-12-flying-princess-has-nowhere-to-go.md

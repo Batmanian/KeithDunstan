@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1951/1951-10-13-famous-opera-film-for-australia.md

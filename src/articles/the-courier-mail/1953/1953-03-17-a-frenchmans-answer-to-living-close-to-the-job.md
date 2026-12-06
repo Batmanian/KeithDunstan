@@ -1,0 +1,1 @@
+../../../../vault/articles/the-courier-mail/1953/1953-03-17-a-frenchmans-answer-to-living-close-to-the-job.md

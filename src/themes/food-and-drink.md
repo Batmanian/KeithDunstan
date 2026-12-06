@@ -22,6 +22,9 @@ related_books:
   - "My Life with the Demon"
 important_people:
   - Jimmy Watson
+  - Len Evans
+  - Dr Max Lake
+  - Dan Murphy
 important_places:
   - Carlton
   - Lygon Street
@@ -33,13 +36,12 @@ related_publications:
   - The Bulletin
   - The Australian Gourmet
 related_topics:
-  - restaurants
-  - coffee
+  - food
   - beer
+  - wine
+  - winemaking
   - hotels
-  - pubs
   - Carlton
-  - hospitality
 decades:
   - 1960
   - 1970

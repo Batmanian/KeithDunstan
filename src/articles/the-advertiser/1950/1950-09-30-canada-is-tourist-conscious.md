@@ -1,0 +1,1 @@
+../../../../vault/articles/the-advertiser/1950/1950-09-30-canada-is-tourist-conscious.md

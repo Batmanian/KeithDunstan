@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1952/1952-07-19-scots-sad-sack-for-androcles.md

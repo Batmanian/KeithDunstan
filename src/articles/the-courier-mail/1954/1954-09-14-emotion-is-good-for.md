@@ -1,0 +1,1 @@
+../../../../vault/articles/the-courier-mail/1954/1954-09-14-emotion-is-good-for.md

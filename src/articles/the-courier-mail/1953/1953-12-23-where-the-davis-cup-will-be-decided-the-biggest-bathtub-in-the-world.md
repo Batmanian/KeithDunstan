@@ -1,0 +1,1 @@
+../../../../vault/articles/the-courier-mail/1953/1953-12-23-where-the-davis-cup-will-be-decided-the-biggest-bathtub-in-the-world.md

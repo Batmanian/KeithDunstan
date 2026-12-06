@@ -1,0 +1,1 @@
+../../../../vault/articles/the-advertiser/1952/1952-02-02-americans-dont-use-their-legs.md

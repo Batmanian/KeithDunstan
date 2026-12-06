@@ -1,0 +1,1 @@
+../../../../vault/articles/the-sun-news-pictorial/1952/1952-10-20-nobody-wants-the-princess.md

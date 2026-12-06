@@ -121,9 +121,31 @@ body {
 :root {
   --bs-link-color-rgb: var(--bs-success-rgb);
   --bs-link-hover-color-rgb: var(--bs-success-rgb);
+  // Focus ring colour — matched to the success/green link colour so keyboard
+  // focus indicators are consistent with the site's accent colour.
+  --bs-focus-ring-color: rgba(var(--bs-success-rgb), 0.35);
   // Background behind <mark> text — what Pagefind wraps matched terms in in
   // search.njk's results excerpts.
   --bs-highlight-bg: rgba(var(--bs-success-rgb), 0.35);
+}
+
+// Skip-to-content link — visually hidden until focused; appears top-left at
+// full size when a keyboard user tabs to it. Bootstrap's visually-hidden-
+// focusable utility handles the hiding; this block handles the appearance.
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 9999;
+  padding: 0.5rem 1rem;
+  background: var(--bs-body-bg);
+  border: 2px solid var(--bs-success);
+  border-radius: $border-radius;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--bs-success-text-emphasis);
+  text-decoration: none;
+  &:focus { outline: 3px solid var(--bs-success); outline-offset: 2px; }
 }
 
 // Accordion chevron and expanded state — success green to match the link
@@ -148,6 +170,34 @@ $accordion-btn-active-icon-success-dark: $accordion-btn-icon-success-dark;
   --bs-accordion-active-color: var(--bs-success-text-emphasis);
   --bs-accordion-btn-icon: #{escape-svg($accordion-btn-icon-success)};
   --bs-accordion-btn-active-icon: #{escape-svg($accordion-btn-active-icon-success)};
+}
+
+// Publications list accordion (articles.njk)
+// Keeps the button at h3 scale; title fills the flex row so the date range
+// lands right-aligned just before the chevron.
+.pub-accordion {
+  .pub-accordion-btn {
+    font-family: $font-family-serif;
+    font-size: $h3-font-size;
+    font-weight: 600;
+    font-optical-sizing: auto;
+    letter-spacing: 0;
+
+    .pub-title {
+      flex: 1;
+    }
+
+    .pub-dates {
+      white-space: nowrap;
+      font-size: $h4-font-size;
+      font-weight: 400;
+      margin-right: 0.5rem;
+    }
+
+    &::after {
+      margin-left: 0;
+    }
+  }
 }
 
 // Entity type pill — outline style on topic pages
@@ -324,4 +374,9 @@ $accordion-btn-active-icon-success-dark: $accordion-btn-icon-success-dark;
   blockquote {
     background: var(--bs-tertiary-bg);
   }
+}
+
+// Respect user motion preference — disable non-essential animations.
+@media (prefers-reduced-motion: reduce) {
+  .link-fancy:before { transition: none; }
 }

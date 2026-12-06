@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1950/1950-05-27-originality-rare-in-hollywood.md

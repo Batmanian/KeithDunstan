@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1951/1951-08-11-master-of-mystery-plans-new-film.md

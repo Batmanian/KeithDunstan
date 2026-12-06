@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1952/1952-01-19-hollywood-beams-about-its-future.md

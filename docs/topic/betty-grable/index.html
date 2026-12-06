@@ -36,6 +36,15 @@
 <link rel="canonical" href="https://keithdunstan.org/topic/betty-grable/">
 <meta name="geo.placename" content="Melbourne, Australia">
 <meta name="geo.region" content="AU-VIC">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Keith Dunstan Archive",
+  "url": "https://keithdunstan.org",
+  "description": "The collected literary works of Keith Dunstan OAM"
+}
+</script>
 
   <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
   <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
@@ -49,7 +58,6 @@
 <link rel="manifest" href="/img/site.webmanifest">
 <meta name="msapplication-TileColor" content="#da532c">
 <meta name="theme-color" content="#ffffff">
-<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
@@ -67,6 +75,8 @@
 
   <body>
 
+    <a href="#main-content" class="skip-link visually-hidden-focusable">Skip to main content</a>
+
     <nav class="navbar navbar-expand-lg navbar-light pt-0">
   <div class="container">
     <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
@@ -74,37 +84,20 @@
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item me-1 d-flex align-items-center">
-          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
-            <svg id="theme-toggle-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="4"></circle>
-              <line x1="12" y1="2" x2="12" y2="4"></line>
-              <line x1="12" y1="20" x2="12" y2="22"></line>
-              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
-              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
-              <line x1="2" y1="12" x2="4" y2="12"></line>
-              <line x1="20" y1="12" x2="22" y2="12"></line>
-              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
-              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
-            </svg>
-            <svg id="theme-toggle-moon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-            </svg>
-          </button>
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+
+        <!-- Read -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="readDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Read</a>
+          <ul class="dropdown-menu" aria-labelledby="readDropdown">
+            <li><a class="dropdown-item" href="/books/">Books</a></li>
+            <li><a class="dropdown-item" href="/articles/">Articles</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/timeline/">Timeline</a></li>
+          </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" aria-current="page" href="/">Home</a>
-        </li>
-    <li class="nav-item me-1">
-          <a class="nav-link" href="/articles">Articles</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/books">Books</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/timeline/">Timeline</a>
-        </li>
+
+        <!-- Explore -->
         <li class="nav-item dropdown me-1">
           <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
           <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
@@ -120,14 +113,48 @@
             <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
           </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/search.html">Search</a>
+
+        <!-- About -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">About</a>
+          <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+            <li><a class="dropdown-item" href="/keith/">Keith Dunstan</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/about/">About this archive</a></li>
+            <li><a class="dropdown-item" href="/editorial-principles/">Editorial principles</a></li>
+            <li><a class="dropdown-item" href="/licence/">Rights &amp; reuse</a></li>
+          </ul>
         </li>
 
+        <!-- Search icon -->
+        <li class="nav-item me-2">
+          <a class="nav-link" href="/search.html" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </a>
+        </li>
 
-       <!-- <li class="nav-item me-1">
-        <a class="nav-link" href="/blog">Sample Blog</a>
-        </li>-->
+        <!-- Dark mode toggle -->
+        <li class="nav-item d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
 
       </ul>
     </div>
@@ -144,7 +171,6 @@
     var themeColorMeta = document.querySelector('meta[name="theme-color"]');
 
     function applyIcons(theme) {
-      // Sun is shown in dark mode (click to go light); moon in light mode (click to go dark).
       sunIcon.style.display = theme === 'dark' ? '' : 'none';
       moonIcon.style.display = theme === 'dark' ? 'none' : '';
       if (themeColorMeta) {
@@ -164,9 +190,9 @@
 </script>
 
 
-    <main class="container py-vh-5">
+    <main id="main-content" class="container py-vh-5">
       <div class="row d-flex justify-content-center">
-        <div class="col-12 col-lg-10 col-xl-8 page-prose">
+        <div class="col-12 col-lg-10 col-xl-8">
           <header>
       <h1 class="h2 mb-2">Topic: Betty Grable</h1>
 </header>
@@ -177,10 +203,200 @@
   
     <p class="mb-3"><a href="/people/" class="entity-type-badge text-decoration-none">People</a></p>
   
-  <p class="text-muted mb-1">1 item includes the topic of Betty Grable.</p>
+  <p class="text-muted mb-1">6 items include the topic of Betty Grable.</p>
   <p class="fst-italic text-muted mb-5">Betty Grable was the American film star and pin-up who appeared among the seventy-nine alleged infidelities cited by Rory Calhoun&#39;s first wife Lita Baron in their divorce, a colourful backdrop to the marriage Keith Dunstan noted between Calhoun and Australian writer Sue K. Langley.</p>
   <div class="row d-flex justify-content-center">
   <div class="col-12">
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1950/1950-02-04-film-cheques-too-small/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Film Cheques &#39;Too Small&#39;”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1950-02-04">04 Feb 1950</time>
+        </p>
+
+        <p>Hollywood producers are questioning the value of the British market after sterling earnings remain capped at 17 million dollars, while a new horse opera starring Robert Taylor and Richard Todd&#39;s &quot;The Hasty Heart&quot; generate buzz in New York.</p>
+
+        <a href="/articles/newcastle-morning-herald/1950/1950-02-04-film-cheques-too-small/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/academy-awards/" class="link-secondary">Academy Awards</a>,
+              
+              <a href="/topic/broadway/" class="link-secondary">Broadway</a>,
+              
+              <a href="/topic/robert-taylor/" class="link-secondary">Robert Taylor</a>,
+              
+              <a href="/topic/richard-todd/" class="link-secondary">Richard Todd</a>,
+              
+              <a href="/topic/betty-grable/" class="link-secondary">Betty Grable</a>,
+              
+              <a href="/topic/peter-lawford/" class="link-secondary">Peter Lawford</a>,
+              
+              <a href="/topic/james-mason/" class="link-secondary">James Mason</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1950/1950-03-04-hughes-has-two-controversial-films/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Hughes Has Two Controversial Films”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1950-03-04">04 Mar 1950</time>
+        </p>
+
+        <p>Howard Hughes is behind America&#39;s two most talked-about films of 1950 — &quot;Stromboli&quot; with Ingrid Bergman and &quot;The Outlaw&quot; with Jane Russell, the latter finally passing censors after nine years — while Darryl Zanuck plans a film about Rommel.</p>
+
+        <a href="/articles/newcastle-morning-herald/1950/1950-03-04-hughes-has-two-controversial-films/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/howard-hughes/" class="link-secondary">Howard Hughes</a>,
+              
+              <a href="/topic/stromboli/" class="link-secondary">Stromboli</a>,
+              
+              <a href="/topic/the-outlaw/" class="link-secondary">The Outlaw</a>,
+              
+              <a href="/topic/jane-russell/" class="link-secondary">Jane Russell</a>,
+              
+              <a href="/topic/ingrid-bergman/" class="link-secondary">Ingrid Bergman</a>,
+              
+              <a href="/topic/roberto-rossellini/" class="link-secondary">Roberto Rossellini</a>,
+              
+              <a href="/topic/mickey-rooney/" class="link-secondary">Mickey Rooney</a>,
+              
+              <a href="/topic/betty-grable/" class="link-secondary">Betty Grable</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1950/1950-04-22-movie-violence-draws-protests/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Movie Violence Draws Protests”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1950-04-22">22 Apr 1950</time>
+        </p>
+
+        <p>Hollywood&#39;s growing appetite for graphic on-screen violence has provoked protests from church, school and civic leaders, with producers defending it as a response to public demand, while Stan Laurel and Oliver Hardy announce a comeback film in Paris.</p>
+
+        <a href="/articles/newcastle-morning-herald/1950/1950-04-22-movie-violence-draws-protests/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/burt-lancaster/" class="link-secondary">Burt Lancaster</a>,
+              
+              <a href="/topic/betty-davis/" class="link-secondary">Betty Davis</a>,
+              
+              <a href="/topic/roy-rogers/" class="link-secondary">Roy Rogers</a>,
+              
+              <a href="/topic/stan-laurel/" class="link-secondary">Stan Laurel</a>,
+              
+              <a href="/topic/oliver-hardy/" class="link-secondary">Oliver Hardy</a>,
+              
+              <a href="/topic/betty-grable/" class="link-secondary">Betty Grable</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1951/1951-01-13-hollywood-to-go-sentimental/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Hollywood To Go Sentimental”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1951-01-13">13 Jan 1951</time>
+        </p>
+
+        <p>Hollywood bets on nostalgia to lure audiences back as attendance figures continue to slide, while a New York censor bans Roberto Rossellini&#39;s &quot;The Miracle&quot; as blasphemous.</p>
+
+        <a href="/articles/newcastle-morning-herald/1951/1951-01-13-hollywood-to-go-sentimental/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/roberto-rossellini/" class="link-secondary">Roberto Rossellini</a>,
+              
+              <a href="/topic/the-miracle/" class="link-secondary">The Miracle</a>,
+              
+              <a href="/topic/betty-grable/" class="link-secondary">Betty Grable</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1951/1951-07-14-television-deals-blow-to-films/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Television Deals Blow To Films”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1951-07-14">14 Jul 1951</time>
+        </p>
+
+        <p>Colour television arrives in New York, exposing dyed hair and artificial make-up with brutal honesty and threatening Hollywood&#39;s last advantage over the home screen — while attendance figures in America fall 35 per cent and Australia is revealed to have more cinema seats per person than any other nation.</p>
+
+        <a href="/articles/newcastle-morning-herald/1951/1951-07-14-television-deals-blow-to-films/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/television/" class="link-secondary">Television</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/elizabeth-taylor/" class="link-secondary">Elizabeth Taylor</a>,
+              
+              <a href="/topic/betty-grable/" class="link-secondary">Betty Grable</a>,
+              
+              <a href="/topic/lana-turner/" class="link-secondary">Lana Turner</a>
+          </p>
+        
+      </div>
+    
       <div class="py-4 border-bottom">
         <a href="/books/knockers/4-the-australian-female/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Australian Female”</h3></a>
         <p class="text-muted small mb-2">Published

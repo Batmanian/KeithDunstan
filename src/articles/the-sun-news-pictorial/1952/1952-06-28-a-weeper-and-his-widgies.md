@@ -1,0 +1,1 @@
+../../../../vault/articles/the-sun-news-pictorial/1952/1952-06-28-a-weeper-and-his-widgies.md

@@ -1,0 +1,1 @@
+../../../../vault/articles/the-sun-news-pictorial/1952/1952-09-18-re-novels-on-way-out.md

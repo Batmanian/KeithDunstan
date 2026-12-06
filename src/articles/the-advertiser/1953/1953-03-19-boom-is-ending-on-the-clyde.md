@@ -1,0 +1,1 @@
+../../../../vault/articles/the-advertiser/1953/1953-03-19-boom-is-ending-on-the-clyde.md

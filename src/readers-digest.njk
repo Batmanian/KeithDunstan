@@ -1,28 +1,24 @@
 ---
 layout: layouts/default.njk
 title: Reader's Digest
-summary: Keith Dunstan contributed articles to the Australian edition of Reader's Digest during the 1970s, on subjects ranging from the Christmas traditions of a hot-climate country to the long-running civic rivalry between Melbourne and Sydney.
 ---
-<div class="row">
-    <div class="col-12 col-md-3">
-        <img src="{{ '/img/no-cover.svg' | url }}" class="img-fluid" alt="Cover not yet available">
+
+<p class="text-muted mb-5">Keith Dunstan contributed to the Australian edition of Reader's Digest in the 1970s, writing reflective pieces on subjects from the Melbourne–Sydney rivalry to the pleasures of an Australian summer Christmas.</p>
+
+{% include 'snippets/readersdigest.njk' %}
+
+<ol class="list-unstyled">
+  {%- for article in collections.readersdigest %}
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">{{ article.data.edition if article.data.edition else (article.date | readableDate) }}</span>
+    <div>
+      <a href="{{ article.url | url }}" class="fw-semibold text-decoration-none">{{ article.data.title }}</a>
+      {%- if article.data.summary %}
+      <p class="text-muted small mb-0 mt-1">{{ article.data.summary }}</p>
+      {%- endif %}
     </div>
-    <div class="col-12 col-md-9">
-        <p class="lead">Keith Dunstan contributed articles to the Australian edition of <em>Reader's Digest</em> during the 1970s.</p>
-        <p>The two articles held in this collection come from the October 1973 and December 1974 editions. Both are transcribed from physical copies of the magazine.</p>
-    </div>
-</div>
-<div class="row mt-3">
-<div class="col-12 col-lg-8 offset-lg-2">
-<h4>Articles</h4>
-
-    {% include 'snippets/readersdigest.njk' %}
-
-    <ul>
-    {%- for article in collections.readersdigest %}
-      <li><a href="{{ article.url | url }}">{{ article.data.title }}</a> <span class="text-muted small">({{ article.data.edition }})</span>{% if article.data.summary %}<span class="text-muted ms-2" style="font-size: 0.8em;">{{ article.data.summary }}</span>{% endif %}</li>
-    {%- endfor %}
-    </ul>
-
-</div>
-</div>
+  </li>
+  {%- else %}
+  <li class="py-3 text-muted">No articles available yet.</li>
+  {%- endfor %}
+</ol>

@@ -5,15 +5,30 @@ layout: layouts/default.njk
 permalink: search.html
 ---
 
-
 <div class="mb-3">
-  <input type="search" id="search-input" class="form-control" placeholder="Search articles and books&hellip;" autocomplete="off" disabled>
+  <label for="search-input" class="visually-hidden">Search articles and books</label>
+  <input type="search" id="search-input" class="form-control form-control-lg" placeholder="Search articles and books&hellip;" autocomplete="off" disabled>
 </div>
+
+<div class="d-flex flex-wrap gap-2 mb-4 align-items-center" id="search-filters" style="display:none!important">
+  <label for="filter-publication" class="visually-hidden">Filter by publication</label>
+  <select id="filter-publication" class="form-select form-select-sm w-auto">
+    <option value="">All publications</option>
+  </select>
+  <label for="filter-decade" class="visually-hidden">Filter by decade</label>
+  <select id="filter-decade" class="form-select form-select-sm w-auto">
+    <option value="">All decades</option>
+  </select>
+</div>
+
 <div id="search-results" class="mb-5"></div>
 
 <script type="module">
   const input = document.getElementById("search-input");
   const resultsEl = document.getElementById("search-results");
+  const filtersEl = document.getElementById("search-filters");
+  const pubSelect = document.getElementById("filter-publication");
+  const decadeSelect = document.getElementById("filter-decade");
 
   function escapeHtml(str) {
     return (str || "").replace(/[&<>"']/g, (c) => ({
@@ -28,13 +43,13 @@ permalink: search.html
     }
     resultsEl.innerHTML = items.map((item) => {
       const meta = item.meta || {};
-      const byline = [meta.publication, meta.date].filter(Boolean).join(" &middot; ");
+      const byline = [meta.publication, meta.date ? meta.date.slice(0, 4) : ""].filter(Boolean).join(" &middot; ");
       return `
         <div class="py-4 border-bottom">
-          <a href="${item.url}" class="text-decoration-none text-dark"><h3 class="h5 mb-1">${escapeHtml(meta.title)}</h3></a>
+          <a href="${item.url}" class="text-decoration-none"><h3 class="h5 mb-1">${escapeHtml(meta.title)}</h3></a>
           ${byline ? `<p class="text-muted small mb-2">${byline}</p>` : ""}
-          <p>${item.excerpt}</p>
-          <a href="${item.url}" class="link-fancy">Read more...</a>
+          <p class="mb-1">${item.excerpt}</p>
+          <a href="${item.url}" class="link-fancy small">Read &rarr;</a>
         </div>
       `;
     }).join("");
@@ -49,23 +64,62 @@ permalink: search.html
       resultsEl.innerHTML = "";
       return;
     }
-    const search = await pagefind.search(term);
+    const filters = {};
+    if (pubSelect.value) filters.publication = pubSelect.value;
+    if (decadeSelect.value) filters.decade = decadeSelect.value;
+    const search = await pagefind.search(term, { filters });
     const items = await Promise.all(search.results.slice(0, 20).map((r) => r.data()));
     renderResults(items);
+  }
+
+  function onFilterChange() {
+    clearTimeout(debounceTimer);
+    doSearch();
   }
 
   (async () => {
     pagefind = await import("{{ '/pagefind/pagefind.js' | url }}");
     await pagefind.init();
+
+    // Populate filter dropdowns from the index
+    const available = await pagefind.filters();
+
+    if (available.publication) {
+      const pubs = Object.keys(available.publication).sort();
+      pubs.forEach(pub => {
+        const opt = document.createElement("option");
+        opt.value = pub;
+        opt.textContent = `${pub} (${available.publication[pub]})`;
+        pubSelect.appendChild(opt);
+      });
+    }
+
+    if (available.decade) {
+      const decades = Object.keys(available.decade).sort();
+      decades.forEach(dec => {
+        const opt = document.createElement("option");
+        opt.value = dec;
+        opt.textContent = dec;
+        decadeSelect.appendChild(opt);
+      });
+    }
+
+    filtersEl.style.removeProperty("display");
     input.disabled = false;
     input.placeholder = "Search articles and books…";
+    input.focus();
   })();
 
   input.addEventListener("input", () => {
     clearTimeout(debounceTimer);
     debounceTimer = setTimeout(doSearch, 200);
   });
+
+  pubSelect.addEventListener("change", onFilterChange);
+  decadeSelect.addEventListener("change", onFilterChange);
 </script>
 
-<h2 class="h5">Browse by popular topics</h2>
-{% include 'snippets/tagslist.njk' %}
+<div class="mt-5 pt-4 border-top">
+  <h2 class="h5 mb-3">Browse by popular topics</h2>
+  {% include 'snippets/tagslist.njk' %}
+</div>

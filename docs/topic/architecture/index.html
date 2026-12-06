@@ -36,6 +36,15 @@
 <link rel="canonical" href="https://keithdunstan.org/topic/architecture/">
 <meta name="geo.placename" content="Melbourne, Australia">
 <meta name="geo.region" content="AU-VIC">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Keith Dunstan Archive",
+  "url": "https://keithdunstan.org",
+  "description": "The collected literary works of Keith Dunstan OAM"
+}
+</script>
 
   <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
   <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
@@ -49,7 +58,6 @@
 <link rel="manifest" href="/img/site.webmanifest">
 <meta name="msapplication-TileColor" content="#da532c">
 <meta name="theme-color" content="#ffffff">
-<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
@@ -67,6 +75,8 @@
 
   <body>
 
+    <a href="#main-content" class="skip-link visually-hidden-focusable">Skip to main content</a>
+
     <nav class="navbar navbar-expand-lg navbar-light pt-0">
   <div class="container">
     <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
@@ -74,37 +84,20 @@
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item me-1 d-flex align-items-center">
-          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
-            <svg id="theme-toggle-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="4"></circle>
-              <line x1="12" y1="2" x2="12" y2="4"></line>
-              <line x1="12" y1="20" x2="12" y2="22"></line>
-              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
-              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
-              <line x1="2" y1="12" x2="4" y2="12"></line>
-              <line x1="20" y1="12" x2="22" y2="12"></line>
-              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
-              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
-            </svg>
-            <svg id="theme-toggle-moon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-            </svg>
-          </button>
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+
+        <!-- Read -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="readDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Read</a>
+          <ul class="dropdown-menu" aria-labelledby="readDropdown">
+            <li><a class="dropdown-item" href="/books/">Books</a></li>
+            <li><a class="dropdown-item" href="/articles/">Articles</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/timeline/">Timeline</a></li>
+          </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" aria-current="page" href="/">Home</a>
-        </li>
-    <li class="nav-item me-1">
-          <a class="nav-link" href="/articles">Articles</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/books">Books</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/timeline/">Timeline</a>
-        </li>
+
+        <!-- Explore -->
         <li class="nav-item dropdown me-1">
           <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
           <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
@@ -120,14 +113,48 @@
             <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
           </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/search.html">Search</a>
+
+        <!-- About -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">About</a>
+          <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+            <li><a class="dropdown-item" href="/keith/">Keith Dunstan</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/about/">About this archive</a></li>
+            <li><a class="dropdown-item" href="/editorial-principles/">Editorial principles</a></li>
+            <li><a class="dropdown-item" href="/licence/">Rights &amp; reuse</a></li>
+          </ul>
         </li>
 
+        <!-- Search icon -->
+        <li class="nav-item me-2">
+          <a class="nav-link" href="/search.html" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </a>
+        </li>
 
-       <!-- <li class="nav-item me-1">
-        <a class="nav-link" href="/blog">Sample Blog</a>
-        </li>-->
+        <!-- Dark mode toggle -->
+        <li class="nav-item d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
 
       </ul>
     </div>
@@ -144,7 +171,6 @@
     var themeColorMeta = document.querySelector('meta[name="theme-color"]');
 
     function applyIcons(theme) {
-      // Sun is shown in dark mode (click to go light); moon in light mode (click to go dark).
       sunIcon.style.display = theme === 'dark' ? '' : 'none';
       moonIcon.style.display = theme === 'dark' ? 'none' : '';
       if (themeColorMeta) {
@@ -164,9 +190,9 @@
 </script>
 
 
-    <main class="container py-vh-5">
+    <main id="main-content" class="container py-vh-5">
       <div class="row d-flex justify-content-center">
-        <div class="col-12 col-lg-10 col-xl-8 page-prose">
+        <div class="col-12 col-lg-10 col-xl-8">
           <header>
       <h1 class="h2 mb-2">Topic: Architecture</h1>
 </header>
@@ -175,7 +201,7 @@
   
   
   
-  <p class="text-muted mb-1">10 items include the topic of Architecture.</p>
+  <p class="text-muted mb-1">13 items include the topic of Architecture.</p>
   <p class="fst-italic text-muted mb-5"></p>
   <div class="row d-flex justify-content-center">
   <div class="col-12">
@@ -372,6 +398,84 @@
       </div>
     
       <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1952/1952-10-08-castles-cheap/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Castles — Cheap”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-10-08">08 Oct 1952</time>
+        </p>
+
+        <p>From London, Keith Dunstan surveys the crisis facing Britain&#39;s architectural heritage — centuries-old castles, manor houses, and churches going cheap or falling into ruin as punishing taxes and death duties strip the landed gentry of the means to maintain them.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1952/1952-10-08-castles-cheap/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/britain/" class="link-secondary">Britain</a>,
+              
+              <a href="/topic/architecture/" class="link-secondary">Architecture</a>,
+              
+              <a href="/topic/heritage/" class="link-secondary">Heritage</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-02-21-he-despises-the-little-house/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“He Despises the Little House”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-02-21">21 Feb 1953</time>
+        </p>
+
+        <p>Keith Dunstan profiles Le Corbusier, the French architect and champion of the &quot;vertical city,&quot; who has just been awarded the Royal Institute of British Architects&#39; gold medal for 1953.</p>
+
+        <a href="/articles/the-herald/1953/1953-02-21-he-despises-the-little-house/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/architecture/" class="link-secondary">Architecture</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/france/" class="link-secondary">France</a>,
+              
+              <a href="/topic/le-corbusier/" class="link-secondary">Le Corbusier</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-03-17-a-frenchmans-answer-to-living-close-to-the-job/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“A Frenchman&#39;s Answer to Living Close to the Job”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-03-17">17 Mar 1953</time>
+        </p>
+
+        <p>Reporting from London, Dunstan profiles Le Corbusier — newly awarded the RIBA gold medal — and his &quot;Radiant City&quot; apartment block in Marseilles, a 17-storey self-contained community that its admirers call a paradise and its critics call an eyesore.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-03-17-a-frenchmans-answer-to-living-close-to-the-job/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/architecture/" class="link-secondary">Architecture</a>,
+              
+              <a href="/topic/urban-planning/" class="link-secondary">Urban Planning</a>,
+              
+              <a href="/topic/france/" class="link-secondary">France</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
         <a href="/articles/bulletin/1975/1975-08-09-batmans-melbourne-the-fate-of-flinders-street-station/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The fate of Flinders Street Station”</h3></a>
         <p class="text-muted small mb-2">Published
           <time datetime="1975-08-09">09 Aug 1975</time>
@@ -422,7 +526,7 @@
               
               <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
               
-              <a href="/topic/arts/" class="link-secondary">arts</a>,
+              <a href="/topic/arts/" class="link-secondary">Arts</a>,
               
               <a href="/topic/arts-centre-melbourne/" class="link-secondary">Arts Centre Melbourne</a>,
               
@@ -456,7 +560,7 @@
               
               <a href="/topic/rialto/" class="link-secondary">Rialto</a>,
               
-              <a href="/topic/history/" class="link-secondary">history</a>,
+              <a href="/topic/history/" class="link-secondary">History</a>,
               
               <a href="/topic/heritage/" class="link-secondary">Heritage</a>,
               

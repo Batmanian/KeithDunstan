@@ -36,6 +36,15 @@
 <link rel="canonical" href="https://keithdunstan.org/topic/united-kingdom/">
 <meta name="geo.placename" content="Melbourne, Australia">
 <meta name="geo.region" content="AU-VIC">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Keith Dunstan Archive",
+  "url": "https://keithdunstan.org",
+  "description": "The collected literary works of Keith Dunstan OAM"
+}
+</script>
 
   <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
   <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
@@ -49,7 +58,6 @@
 <link rel="manifest" href="/img/site.webmanifest">
 <meta name="msapplication-TileColor" content="#da532c">
 <meta name="theme-color" content="#ffffff">
-<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
@@ -67,6 +75,8 @@
 
   <body>
 
+    <a href="#main-content" class="skip-link visually-hidden-focusable">Skip to main content</a>
+
     <nav class="navbar navbar-expand-lg navbar-light pt-0">
   <div class="container">
     <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
@@ -74,37 +84,20 @@
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item me-1 d-flex align-items-center">
-          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
-            <svg id="theme-toggle-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="4"></circle>
-              <line x1="12" y1="2" x2="12" y2="4"></line>
-              <line x1="12" y1="20" x2="12" y2="22"></line>
-              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
-              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
-              <line x1="2" y1="12" x2="4" y2="12"></line>
-              <line x1="20" y1="12" x2="22" y2="12"></line>
-              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
-              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
-            </svg>
-            <svg id="theme-toggle-moon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-            </svg>
-          </button>
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+
+        <!-- Read -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="readDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Read</a>
+          <ul class="dropdown-menu" aria-labelledby="readDropdown">
+            <li><a class="dropdown-item" href="/books/">Books</a></li>
+            <li><a class="dropdown-item" href="/articles/">Articles</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/timeline/">Timeline</a></li>
+          </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" aria-current="page" href="/">Home</a>
-        </li>
-    <li class="nav-item me-1">
-          <a class="nav-link" href="/articles">Articles</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/books">Books</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/timeline/">Timeline</a>
-        </li>
+
+        <!-- Explore -->
         <li class="nav-item dropdown me-1">
           <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
           <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
@@ -120,14 +113,48 @@
             <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
           </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/search.html">Search</a>
+
+        <!-- About -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">About</a>
+          <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+            <li><a class="dropdown-item" href="/keith/">Keith Dunstan</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/about/">About this archive</a></li>
+            <li><a class="dropdown-item" href="/editorial-principles/">Editorial principles</a></li>
+            <li><a class="dropdown-item" href="/licence/">Rights &amp; reuse</a></li>
+          </ul>
         </li>
 
+        <!-- Search icon -->
+        <li class="nav-item me-2">
+          <a class="nav-link" href="/search.html" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </a>
+        </li>
 
-       <!-- <li class="nav-item me-1">
-        <a class="nav-link" href="/blog">Sample Blog</a>
-        </li>-->
+        <!-- Dark mode toggle -->
+        <li class="nav-item d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
 
       </ul>
     </div>
@@ -144,7 +171,6 @@
     var themeColorMeta = document.querySelector('meta[name="theme-color"]');
 
     function applyIcons(theme) {
-      // Sun is shown in dark mode (click to go light); moon in light mode (click to go dark).
       sunIcon.style.display = theme === 'dark' ? '' : 'none';
       moonIcon.style.display = theme === 'dark' ? 'none' : '';
       if (themeColorMeta) {
@@ -164,9 +190,9 @@
 </script>
 
 
-    <main class="container py-vh-5">
+    <main id="main-content" class="container py-vh-5">
       <div class="row d-flex justify-content-center">
-        <div class="col-12 col-lg-10 col-xl-8 page-prose">
+        <div class="col-12 col-lg-10 col-xl-8">
           <header>
       <h1 class="h2 mb-2">Topic: United Kingdom</h1>
 </header>
@@ -175,10 +201,1338 @@
   
   
   
-  <p class="text-muted mb-1">1 item includes the topic of United Kingdom.</p>
+  <p class="text-muted mb-1">41 items include the topic of United Kingdom.</p>
   <p class="fst-italic text-muted mb-5"></p>
   <div class="row d-flex justify-content-center">
   <div class="col-12">
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1950/1950-02-04-film-cheques-too-small/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Film Cheques &#39;Too Small&#39;”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1950-02-04">04 Feb 1950</time>
+        </p>
+
+        <p>Hollywood producers are questioning the value of the British market after sterling earnings remain capped at 17 million dollars, while a new horse opera starring Robert Taylor and Richard Todd&#39;s &quot;The Hasty Heart&quot; generate buzz in New York.</p>
+
+        <a href="/articles/newcastle-morning-herald/1950/1950-02-04-film-cheques-too-small/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/academy-awards/" class="link-secondary">Academy Awards</a>,
+              
+              <a href="/topic/broadway/" class="link-secondary">Broadway</a>,
+              
+              <a href="/topic/robert-taylor/" class="link-secondary">Robert Taylor</a>,
+              
+              <a href="/topic/richard-todd/" class="link-secondary">Richard Todd</a>,
+              
+              <a href="/topic/betty-grable/" class="link-secondary">Betty Grable</a>,
+              
+              <a href="/topic/peter-lawford/" class="link-secondary">Peter Lawford</a>,
+              
+              <a href="/topic/james-mason/" class="link-secondary">James Mason</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1950/1950-02-18-hamlet-coins-dollars/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“&#39;Hamlet&#39; Coins Dollars”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1950-02-18">18 Feb 1950</time>
+        </p>
+
+        <p>Laurence Olivier&#39;s film of &quot;Hamlet&quot; has earned four million dollars in America and is still going strong after 18 months, while new faces like Nancy Olsen and young John Barrymore Jr. are rising through Hollywood&#39;s ranks.</p>
+
+        <a href="/articles/newcastle-morning-herald/1950/1950-02-18-hamlet-coins-dollars/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/laurence-olivier/" class="link-secondary">Laurence Olivier</a>,
+              
+              <a href="/topic/hamlet/" class="link-secondary">Hamlet</a>,
+              
+              <a href="/topic/nancy-olsen/" class="link-secondary">Nancy Olsen</a>,
+              
+              <a href="/topic/bing-crosby/" class="link-secondary">Bing Crosby</a>,
+              
+              <a href="/topic/judy-garland/" class="link-secondary">Judy Garland</a>,
+              
+              <a href="/topic/show-boat/" class="link-secondary">Show Boat</a>,
+              
+              <a href="/topic/elizabeth-taylor/" class="link-secondary">Elizabeth Taylor</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1950/1950-07-15-british-films-at-peak-in-us/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“British Films At Peak In U.S.”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1950-07-15">15 Jul 1950</time>
+        </p>
+
+        <p>British films — including &quot;Tight Little Island,&quot; &quot;Kind Hearts and Coronets&quot; and &quot;The Winslow Boy&quot; — are packing American theatres while most houses sit half-empty, though their reach outside big cities remains limited by the fact that the average American filmgoer is only 19 years old.</p>
+
+        <a href="/articles/newcastle-morning-herald/1950/1950-07-15-british-films-at-peak-in-us/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/hamlet/" class="link-secondary">Hamlet</a>,
+              
+              <a href="/topic/the-third-man/" class="link-secondary">The Third Man</a>,
+              
+              <a href="/topic/destination-moon/" class="link-secondary">Destination Moon</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1952/1952-05-17-new-starand-hes-british/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“New Star — And He&#39;s British”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-05-17">17 May 1952</time>
+        </p>
+
+        <p>Dunstan profiles Alec Guinness as the rare British star with a genuine American following, examining his chameleonic acting style and the growing popularity of British films in the United States.</p>
+
+        <a href="/articles/newcastle-morning-herald/1952/1952-05-17-new-starand-hes-british/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/alec-guinness/" class="link-secondary">Alec Guinness</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/british-films/" class="link-secondary">British Films</a>,
+              
+              <a href="/topic/kind-hearts-and-coronets/" class="link-secondary">Kind Hearts and Coronets</a>,
+              
+              <a href="/topic/the-lavender-hill-mob/" class="link-secondary">The Lavender Hill Mob</a>,
+              
+              <a href="/topic/the-man-in-the-white-suit/" class="link-secondary">The Man in the White Suit</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1952/1952-08-02-musical-without-plot-words/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Musical Without Plot, Words”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-08-02">02 Aug 1952</time>
+        </p>
+
+        <p>Dunstan reports on Gene Kelly&#39;s bold experiment in London — a wordless all-ballet film — and surveys the spread of ballet sequences into mainstream Hollywood musicals, closing with two comic vignettes about Robert Newton and Johnnie Ray.</p>
+
+        <a href="/articles/newcastle-morning-herald/1952/1952-08-02-musical-without-plot-words/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/gene-kelly/" class="link-secondary">Gene Kelly</a>,
+              
+              <a href="/topic/robert-newton/" class="link-secondary">Robert Newton</a>,
+              
+              <a href="/topic/johnnie-ray/" class="link-secondary">Johnnie Ray</a>,
+              
+              <a href="/topic/ballet/" class="link-secondary">Ballet</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1952/1952-08-29-the-fastest-earth-tries-water/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Fastest Man on Earth Tries Water”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-08-29">29 Aug 1952</time>
+        </p>
+
+        <p>Reporting from London, Dunstan profiles John Cobb — holder of the world land speed record — as he prepares to attempt a water speed record of 200 mph on Loch Ness in his jet boat, the Crusader.</p>
+
+        <a href="/articles/the-courier-mail/1952/1952-08-29-the-fastest-earth-tries-water/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/speed-records/" class="link-secondary">Speed Records</a>,
+              
+              <a href="/topic/sport/" class="link-secondary">Sport</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1952/1952-08-30-two-angles-on-uk-efficiency-makes-britain-happier-than-it-knows/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Efficiency Makes Britain Happier Than It Knows”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-08-30">30 Aug 1952</time>
+        </p>
+
+        <p>Dunstan arrives in London from New York and argues that Britain&#39;s shops, cars, transport and food are far better than Americans warned him to expect — and that the British fail to appreciate the qualities of their own country.</p>
+
+        <a href="/articles/newcastle-morning-herald/1952/1952-08-30-two-angles-on-uk-efficiency-makes-britain-happier-than-it-knows/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/alec-guinness/" class="link-secondary">Alec Guinness</a>,
+              
+              <a href="/topic/kensington-gardens/" class="link-secondary">Kensington Gardens</a>,
+              
+              <a href="/topic/buckingham-palace/" class="link-secondary">Buckingham Palace</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1952/1952-09-05-britains-best-kept-secret-since-radar-guided-missiles-will-replace-the/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Britain&#39;s Best Kept Secret Since Radar — Guided Missiles Will Replace the Spitfires”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-09-05">05 Sep 1952</time>
+        </p>
+
+        <p>Reporting from London, Dunstan examines Britain&#39;s secret programme to develop ground-to-air guided missiles as the country&#39;s chief defence against potential Soviet air attack — described as the most important military development since radar.</p>
+
+        <a href="/articles/the-courier-mail/1952/1952-09-05-britains-best-kept-secret-since-radar-guided-missiles-will-replace-the/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/defence/" class="link-secondary">Defence</a>,
+              
+              <a href="/topic/cold-war/" class="link-secondary">Cold War</a>,
+              
+              <a href="/topic/technology/" class="link-secondary">Technology</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1952/1952-10-25-they-want-to-save-the-cutty-sark/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“They Want to Save the Cutty Sark”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-10-25">25 Oct 1952</time>
+        </p>
+
+        <p>Reporting from London, Dunstan visits the decaying Cutty Sark at Gravesend and profiles the campaign to restore the great clipper ship — famous on the Australian wool run — to a permanent dry dock at Greenwich.</p>
+
+        <a href="/articles/the-courier-mail/1952/1952-10-25-they-want-to-save-the-cutty-sark/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/maritime-history/" class="link-secondary">Maritime History</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/heritage/" class="link-secondary">Heritage</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1952/1952-11-03-it-is-a-race-against-starvation-starvation/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“It Is a Race Against Starvation”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-11-03">03 Nov 1952</time>
+        </p>
+
+        <p>Reporting from London, Dunstan covers a United Nations conference on arid zone research, examining how scientists from nine nations are working to halt the global spread of deserts and find ways to make them productive.</p>
+
+        <a href="/articles/the-courier-mail/1952/1952-11-03-it-is-a-race-against-starvation-starvation/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/science/" class="link-secondary">Science</a>,
+              
+              <a href="/topic/food-security/" class="link-secondary">Food Security</a>,
+              
+              <a href="/topic/environment/" class="link-secondary">Environment</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1952/1952-11-07-britain-is-losing-her-treasures/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Britain Is Losing Her Treasures”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-11-07">07 Nov 1952</time>
+        </p>
+
+        <p>Reporting from London, Dunstan examines the accelerating drain of British art treasures to America and Australia as death duties force great estates to sell, and museums lack funds to compete.</p>
+
+        <a href="/articles/the-courier-mail/1952/1952-11-07-britain-is-losing-her-treasures/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/art/" class="link-secondary">Art</a>,
+              
+              <a href="/topic/heritage/" class="link-secondary">Heritage</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1952/1952-11-08-500-a-night-at-factory-fair/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“£500 a Night &quot;At Factory Fair&quot;”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-11-08">08 Nov 1952</time>
+        </p>
+
+        <p>Dunstan profiles Sir Bernard and Lady Docker — Britain&#39;s most publicised, most extravagant couple — whose gold-plated Daimler and Casino winnings make them stand out spectacularly in austerity-era England.</p>
+
+        <a href="/articles/newcastle-morning-herald/1952/1952-11-08-500-a-night-at-factory-fair/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/bernard-docker/" class="link-secondary">Bernard Docker</a>,
+              
+              <a href="/topic/lady-docker/" class="link-secondary">Lady Docker</a>,
+              
+              <a href="/topic/austerity/" class="link-secondary">Austerity</a>,
+              
+              <a href="/topic/monte-carlo/" class="link-secondary">Monte Carlo</a>,
+              
+              <a href="/topic/daimler/" class="link-secondary">Daimler</a>,
+              
+              <a href="/topic/birmingham/" class="link-secondary">Birmingham</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1952/1952-11-12-flying-princess-has-nowhere-to-go/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Flying Princess Has Nowhere to Go”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-11-12">12 Nov 1952</time>
+        </p>
+
+        <p>Dunstan reports on the fate of the Saunders-Roe Princess flying-boat — the largest in the world — which has been abandoned by British Overseas Airways and faces an uncertain future in mothballs, despite its remarkable engineering.</p>
+
+        <a href="/articles/newcastle-morning-herald/1952/1952-11-12-flying-princess-has-nowhere-to-go/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/aviation/" class="link-secondary">Aviation</a>,
+              
+              <a href="/topic/saunders-roe-princess/" class="link-secondary">Saunders-Roe Princess</a>,
+              
+              <a href="/topic/flying-boats/" class="link-secondary">Flying Boats</a>,
+              
+              <a href="/topic/southampton/" class="link-secondary">Southampton</a>,
+              
+              <a href="/topic/isle-of-wight/" class="link-secondary">Isle of Wight</a>,
+              
+              <a href="/topic/boac/" class="link-secondary">BOAC</a>,
+              
+              <a href="/topic/comet-(aircraft)/" class="link-secondary">Comet (aircraft)</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1952/1952-11-25-women-just-hate-to-be-30/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Women Just Hate to Be 30!”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-11-25">25 Nov 1952</time>
+        </p>
+
+        <p>Dunstan reports on the British census results, noting women falsifying their ages, the mysterious surplus of 130,000 &quot;wives,&quot; a population of non-workers living on investments, and the revelation that only 45 per cent of British homes have a fixed bath.</p>
+
+        <a href="/articles/newcastle-morning-herald/1952/1952-11-25-women-just-hate-to-be-30/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/census/" class="link-secondary">Census</a>,
+              
+              <a href="/topic/population/" class="link-secondary">Population</a>,
+              
+              <a href="/topic/british-society/" class="link-secondary">British Society</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-advertiser/1952/1952-11-26-its-to-be-englands-best-christmas-since-1939-london-nov-25/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“It&#39;s to be England&#39;s best Christmas since 1939”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-11-26">26 Nov 1952</time>
+        </p>
+
+        <p>From London, Keith Dunstan reports on the lifting of wartime and post-war rationing, with English shops filling with food, cars and luxury goods for the first time since 1939, as the country shakes off more than a decade of restrictions.</p>
+
+        <a href="/articles/the-advertiser/1952/1952-11-26-its-to-be-englands-best-christmas-since-1939-london-nov-25/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/austin/" class="link-secondary">Austin</a>,
+              
+              <a href="/topic/ford/" class="link-secondary">Ford</a>,
+              
+              <a href="/topic/hillman/" class="link-secondary">Hillman</a>,
+              
+              <a href="/topic/jaguar/" class="link-secondary">Jaguar</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/ministry-of-food/" class="link-secondary">Ministry of Food</a>,
+              
+              <a href="/topic/morris-minor/" class="link-secondary">Morris Minor</a>,
+              
+              <a href="/topic/pierre-smirnoff/" class="link-secondary">Pierre Smirnoff</a>,
+              
+              <a href="/topic/post-war-britain/" class="link-secondary">post-war Britain</a>,
+              
+              <a href="/topic/urationing/" class="link-secondary">urationing</a>,
+              
+              <a href="/topic/rover/" class="link-secondary">Rover</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/vodka/" class="link-secondary">vodka</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1952/1952-12-01-britain-steals-the-thunder-in-rising-aircraft-sales/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Britain Steals the Thunder in Rising Aircraft Sales”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-12-01">01 Dec 1952</time>
+        </p>
+
+        <p>Reporting from London, Dunstan surveys Britain&#39;s postwar aircraft industry — the best-selling Dove, the workhorse Bristol Freighter, and the coming Comets and Britannias poised to challenge America for the world&#39;s airline market.</p>
+
+        <a href="/articles/the-courier-mail/1952/1952-12-01-britain-steals-the-thunder-in-rising-aircraft-sales/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/aviation/" class="link-secondary">Aviation</a>,
+              
+              <a href="/topic/industry/" class="link-secondary">Industry</a>,
+              
+              <a href="/topic/technology/" class="link-secondary">Technology</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1952/1952-12-11-rockets-ready-for-battle/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Rockets Ready for Battle”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-12-11">11 Dec 1952</time>
+        </p>
+
+        <p>Dunstan surveys Britain&#39;s guided missile development, arguing that rockets superseding fighter aircraft will define any future battle of Britain, and traces progress from German V2s to American multi-stage rockets.</p>
+
+        <a href="/articles/newcastle-morning-herald/1952/1952-12-11-rockets-ready-for-battle/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/defence/" class="link-secondary">Defence</a>,
+              
+              <a href="/topic/guided-missiles/" class="link-secondary">Guided Missiles</a>,
+              
+              <a href="/topic/aviation/" class="link-secondary">Aviation</a>,
+              
+              <a href="/topic/cold-war/" class="link-secondary">Cold War</a>,
+              
+              <a href="/topic/wernher-von-braun/" class="link-secondary">Wernher von Braun</a>,
+              
+              <a href="/topic/second-world-war/" class="link-secondary">Second World War</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1952/1952-12-26-the-ballerina-they-wont-let-out/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Ballerina They Won&#39;t Let Out”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-12-26">26 Dec 1952</time>
+        </p>
+
+        <p>Reporting from London, Dunstan profiles Galina Ulanova — the legendary Soviet ballerina whom Field Marshal Montgomery and Lord Beaverbrook both praised on returning from Moscow — as her colour film premieres at Covent Garden while she remains behind the Iron Curtain.</p>
+
+        <a href="/articles/the-courier-mail/1952/1952-12-26-the-ballerina-they-wont-let-out/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/soviet-union/" class="link-secondary">Soviet Union</a>,
+              
+              <a href="/topic/ballet/" class="link-secondary">Ballet</a>,
+              
+              <a href="/topic/cold-war/" class="link-secondary">Cold War</a>,
+              
+              <a href="/topic/arts/" class="link-secondary">Arts</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-01-10-a-tower-thats-awed-the-world-for-900-years-saddest-spot-on-earth-will/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“A Tower That&#39;s Awed the World for 900 Years — &#39;Saddest Spot on Earth&#39; Will Reap a Fortune”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-01-10">10 Jan 1953</time>
+        </p>
+
+        <p>Reporting from London, Dunstan visits the Tower of London as it prepares for Coronation-year tourism — the ravens, the Beefeaters, the Crown Jewels and the macabre history that draws up to 9000 visitors a day.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-01-10-a-tower-thats-awed-the-world-for-900-years-saddest-spot-on-earth-will/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/history/" class="link-secondary">History</a>,
+              
+              <a href="/topic/coronation/" class="link-secondary">Coronation</a>,
+              
+              <a href="/topic/tourism/" class="link-secondary">Tourism</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-advertiser/1953/1953-01-27-new-abadans-on-british-oilfields-london-jan-26/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“New &#39;Abadans&#39; on British oilfields”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-01-27">27 Jan 1953</time>
+        </p>
+
+        <p>From London, Keith Dunstan reports on Britain&#39;s twelve new oil refineries emerging after the loss of the Abadan refinery in Persia, with Anglo-Iranian&#39;s new facility at the Isle of Grain leading the expansion.</p>
+
+        <a href="/articles/the-advertiser/1953/1953-01-27-new-abadans-on-british-oilfields-london-jan-26/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/abadan/" class="link-secondary">Abadan</a>,
+              
+              <a href="/topic/anglo-iranian-oil-company/" class="link-secondary">Anglo-Iranian Oil Company</a>,
+              
+              <a href="/topic/bahrain/" class="link-secondary">Bahrain</a>,
+              
+              <a href="/topic/iraq/" class="link-secondary">Iraq</a>,
+              
+              <a href="/topic/isle-of-grain/" class="link-secondary">Isle of Grain</a>,
+              
+              <a href="/topic/kuwait/" class="link-secondary">Kuwait</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/oil-industry/" class="link-secondary">oil industry</a>,
+              
+              <a href="/topic/persia/" class="link-secondary">Persia</a>,
+              
+              <a href="/topic/qatar/" class="link-secondary">Qatar</a>,
+              
+              <a href="/topic/saudi-arabia/" class="link-secondary">Saudi Arabia</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-advertiser/1953/1953-02-04-aftermath-in-three-flood-areas-london-feb-3/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Aftermath in three flood areas”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-02-04">04 Feb 1953</time>
+        </p>
+
+        <p>Filed hours after the catastrophic 1953 North Sea flood, Keith Dunstan reports from Canvey Island and Benfleet in Essex as thousands flee their homes; with further dispatches from Douglas Brass at King&#39;s Lynn and Daniel Schorr reporting from a bomber over flooded Zeeland.</p>
+
+        <a href="/articles/the-advertiser/1953/1953-02-04-aftermath-in-three-flood-areas-london-feb-3/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/benfleet/" class="link-secondary">Benfleet</a>,
+              
+              <a href="/topic/canvey-island/" class="link-secondary">Canvey Island</a>,
+              
+              <a href="/topic/essex/" class="link-secondary">Essex</a>,
+              
+              <a href="/topic/holland/" class="link-secondary">Holland</a>,
+              
+              <a href="/topic/king&#39;s-lynn/" class="link-secondary">King&#39;s Lynn</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/natural-disasters/" class="link-secondary">natural disasters</a>,
+              
+              <a href="/topic/norfolk/" class="link-secondary">Norfolk</a>,
+              
+              <a href="/topic/north-sea-flood-1953/" class="link-secondary">North Sea flood 1953</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/zeeland/" class="link-secondary">Zeeland</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1953/1953-02-07-billys-niche-in-st-pauls/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“&quot;Billy&#39;s&quot; Niche in St. Paul&#39;s”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-02-07">07 Feb 1953</time>
+        </p>
+
+        <p>Dunstan visits St. Paul&#39;s Cathedral crypt to view the spot reserved for W. M. Hughes&#39;s memorial plaque, and muses on London&#39;s greatest monuments — from Nelson&#39;s casket to Wellington&#39;s vast triumphal car.</p>
+
+        <a href="/articles/newcastle-morning-herald/1953/1953-02-07-billys-niche-in-st-pauls/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/w.-m.-hughes/" class="link-secondary">W. M. Hughes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/st-paul&#39;s-cathedral/" class="link-secondary">St Paul&#39;s Cathedral</a>,
+              
+              <a href="/topic/lord-nelson/" class="link-secondary">Lord Nelson</a>,
+              
+              <a href="/topic/duke-of-wellington/" class="link-secondary">Duke of Wellington</a>,
+              
+              <a href="/topic/christopher-wren/" class="link-secondary">Christopher Wren</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-advertiser/1953/1953-02-10-why-not-a-fivedayold-sandwich/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Why not a five-day-old sandwich?”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-02-10">10 Feb 1953</time>
+        </p>
+
+        <p>From London, Keith Dunstan attends the National Packaging Exhibition, where new plastic wrapping technology keeps food fresh for days and packaging has become a precision science — with stunning commercial and military applications.</p>
+
+        <a href="/articles/the-advertiser/1953/1953-02-10-why-not-a-fivedayold-sandwich/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/gwilym-lloyd-george/" class="link-secondary">Gwilym Lloyd George</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/ministry-of-food/" class="link-secondary">Ministry of Food</a>,
+              
+              <a href="/topic/national-packaging-exhibition/" class="link-secondary">National Packaging Exhibition</a>,
+              
+              <a href="/topic/packaging/" class="link-secondary">packaging</a>,
+              
+              <a href="/topic/technology/" class="link-secondary">Technology</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-02-10-mt-everest-it-may-be-britains-last-chance/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Mt Everest — It May Be Britain&#39;s Last Chance”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-02-10">10 Feb 1953</time>
+        </p>
+
+        <p>Reporting from London, Dunstan previews Colonel Hunt&#39;s British Everest expedition departing for India, explaining the new oxygen equipment and lightweight boots designed to overcome the mountain&#39;s greatest obstacle — the relentless hurricane winds and crushing weight of gear.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-02-10-mt-everest-it-may-be-britains-last-chance/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/mountaineering/" class="link-secondary">Mountaineering</a>,
+              
+              <a href="/topic/mount-everest/" class="link-secondary">Mount Everest</a>,
+              
+              <a href="/topic/exploration/" class="link-secondary">Exploration</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-advertiser/1953/1953-02-16-first-australian-to-be-honored-in-st-pauls/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“First Australian to be honored in St. Paul&#39;s”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-02-16">16 Feb 1953</time>
+        </p>
+
+        <p>From London, Keith Dunstan explores St. Paul&#39;s Cathedral crypt with a verger, where a memorial plaque for WM Hughes will make the former Australian Prime Minister the first Australian honoured at the cathedral, alongside Nelson, Wellington and Florence Nightingale.</p>
+
+        <a href="/articles/the-advertiser/1953/1953-02-16-first-australian-to-be-honored-in-st-pauls/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/christopher-wren/" class="link-secondary">Christopher Wren</a>,
+              
+              <a href="/topic/duke-of-wellington/" class="link-secondary">Duke of Wellington</a>,
+              
+              <a href="/topic/florence-nightingale/" class="link-secondary">Florence Nightingale</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/nelson/" class="link-secondary">Nelson</a>,
+              
+              <a href="/topic/prime-ministers-of-australia/" class="link-secondary">Prime Ministers of Australia</a>,
+              
+              <a href="/topic/st-paul&#39;s-cathedral/" class="link-secondary">St Paul&#39;s Cathedral</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/william-morris-hughes/" class="link-secondary">William Morris Hughes</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-advertiser/1953/1953-02-28-hell-put-the-color-and-magic-into-the-coronation-route-a-minister-with/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“He&#39;ll put the color and magic into the Coronation route”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-02-28">28 Feb 1953</time>
+        </p>
+
+        <p>From London, Keith Dunstan profiles David Eccles, Minister of Works and the man responsible for decorating the Coronation route, who describes his vision of the Mall draped in scarlet, festooned with gilded arches 65 feet high, and scented with millions of flowers.</p>
+
+        <a href="/articles/the-advertiser/1953/1953-02-28-hell-put-the-color-and-magic-into-the-coronation-route-a-minister-with/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/coronation-1953/" class="link-secondary">Coronation 1953</a>,
+              
+              <a href="/topic/david-eccles/" class="link-secondary">David Eccles</a>,
+              
+              <a href="/topic/duke-of-norfolk/" class="link-secondary">Duke of Norfolk</a>,
+              
+              <a href="/topic/elizabeth-ii/" class="link-secondary">Elizabeth II</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/the-mall/" class="link-secondary">the Mall</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/westminster-abbey/" class="link-secondary">Westminster Abbey</a>,
+              
+              <a href="/topic/winston-churchill/" class="link-secondary">Winston Churchill</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-advertiser/1953/1953-03-02-memorial-for-lost-airmen/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Memorial for lost airmen”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-03-02">02 Mar 1953</time>
+        </p>
+
+        <p>From London, Keith Dunstan visits Cooper&#39;s Hill at Runnymede, where a new memorial to Commonwealth airmen killed over North-West Europe in World War II is nearing completion, with over 1,400 Australians among those commemorated.</p>
+
+        <a href="/articles/the-advertiser/1953/1953-03-02-memorial-for-lost-airmen/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cooper&#39;s-hill/" class="link-secondary">Cooper&#39;s Hill</a>,
+              
+              <a href="/topic/edward-maufe/" class="link-secondary">Edward Maufe</a>,
+              
+              <a href="/topic/imperial-war-graves-commission/" class="link-secondary">Imperial War Graves Commission</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/magna-carta/" class="link-secondary">Magna Carta</a>,
+              
+              <a href="/topic/memorial/" class="link-secondary">memorial</a>,
+              
+              <a href="/topic/royal-australian-air-force/" class="link-secondary">Royal Australian Air Force</a>,
+              
+              <a href="/topic/royal-air-force/" class="link-secondary">Royal Air Force</a>,
+              
+              <a href="/topic/runnymede/" class="link-secondary">Runnymede</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/world-war-ii/" class="link-secondary">World War II</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-03-10-hes-putting-the-magic-into-the-coronation/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“He&#39;s Putting the Magic Into the Coronation”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-03-10">10 Mar 1953</time>
+        </p>
+
+        <p>Reporting from London, Dunstan profiles David Eccles, Minister of Works — the energetic and charismatic man responsible for transforming London&#39;s streets into a spectacular stage for the Coronation of Queen Elizabeth II.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-03-10-hes-putting-the-magic-into-the-coronation/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/coronation/" class="link-secondary">Coronation</a>,
+              
+              <a href="/topic/queen-elizabeth-ii/" class="link-secondary">Queen Elizabeth II</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1953/1953-03-14-monster-liners-in-bathtub/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Monster Liners in &quot;Bathtub&quot;”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-03-14">14 Mar 1953</time>
+        </p>
+
+        <p>Dunstan reports on the Queen Elizabeth&#39;s refit in dry dock at Southampton ahead of Coronation year — a mammoth overhaul involving 2000 workers, six tons of hull paint, and new machinery to convert sea water to fresh — and considers the competitive threat of the SS United States.</p>
+
+        <a href="/articles/newcastle-morning-herald/1953/1953-03-14-monster-liners-in-bathtub/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/southampton/" class="link-secondary">Southampton</a>,
+              
+              <a href="/topic/ships/" class="link-secondary">Ships</a>,
+              
+              <a href="/topic/queen-elizabeth-(ship)/" class="link-secondary">Queen Elizabeth (ship)</a>,
+              
+              <a href="/topic/queen-mary-(ship)/" class="link-secondary">Queen Mary (ship)</a>,
+              
+              <a href="/topic/ss-united-states/" class="link-secondary">SS United States</a>,
+              
+              <a href="/topic/cunard/" class="link-secondary">Cunard</a>,
+              
+              <a href="/topic/coronation-1953/" class="link-secondary">Coronation 1953</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-03-17-a-frenchmans-answer-to-living-close-to-the-job/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“A Frenchman&#39;s Answer to Living Close to the Job”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-03-17">17 Mar 1953</time>
+        </p>
+
+        <p>Reporting from London, Dunstan profiles Le Corbusier — newly awarded the RIBA gold medal — and his &quot;Radiant City&quot; apartment block in Marseilles, a 17-storey self-contained community that its admirers call a paradise and its critics call an eyesore.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-03-17-a-frenchmans-answer-to-living-close-to-the-job/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/architecture/" class="link-secondary">Architecture</a>,
+              
+              <a href="/topic/urban-planning/" class="link-secondary">Urban Planning</a>,
+              
+              <a href="/topic/france/" class="link-secondary">France</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-advertiser/1953/1953-03-19-boom-is-ending-on-the-clyde/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Boom is ending on the Clyde”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-03-19">19 Mar 1953</time>
+        </p>
+
+        <p>From Glasgow, Keith Dunstan visits Alexander Stephen &amp; Sons shipyard on the Clyde, where workers are using new prefabrication techniques to build ships faster — but fear that the post-war ordering boom is ending and foreign competition from Sweden, Germany and Japan is tightening.</p>
+
+        <a href="/articles/the-advertiser/1953/1953-03-19-boom-is-ending-on-the-clyde/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/alexander-stephen-and-sons/" class="link-secondary">Alexander Stephen &amp; Sons</a>,
+              
+              <a href="/topic/clyde/" class="link-secondary">Clyde</a>,
+              
+              <a href="/topic/germany/" class="link-secondary">Germany</a>,
+              
+              <a href="/topic/glasgow/" class="link-secondary">Glasgow</a>,
+              
+              <a href="/topic/industry/" class="link-secondary">Industry</a>,
+              
+              <a href="/topic/japan/" class="link-secondary">Japan</a>,
+              
+              <a href="/topic/scotland/" class="link-secondary">Scotland</a>,
+              
+              <a href="/topic/ushipbuilding/" class="link-secondary">ushipbuilding</a>,
+              
+              <a href="/topic/steel-industry/" class="link-secondary">steel industry</a>,
+              
+              <a href="/topic/sweden/" class="link-secondary">Sweden</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-advertiser/1953/1953-03-24-where-the-lazy-man-is-best-soldier-cairngorm-mountains-inverness/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Where the lazy man is best soldier”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-03-24">24 Mar 1953</time>
+        </p>
+
+        <p>From the Cairngorm Mountains, Keith Dunstan joins Royal Marines commandos on Arctic survival training in the Scottish Highlands, learning that the greatest danger in sub-zero warfare is not the enemy but exhaustion — and that the lazy man, pacing himself, makes the best soldier.</p>
+
+        <a href="/articles/the-advertiser/1953/1953-03-24-where-the-lazy-man-is-best-soldier-cairngorm-mountains-inverness/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/arctic-warfare/" class="link-secondary">Arctic warfare</a>,
+              
+              <a href="/topic/cairngorm-mountains/" class="link-secondary">Cairngorm Mountains</a>,
+              
+              <a href="/topic/inverness/" class="link-secondary">Inverness</a>,
+              
+              <a href="/topic/military-training/" class="link-secondary">military training</a>,
+              
+              <a href="/topic/royal-marines/" class="link-secondary">Royal Marines</a>,
+              
+              <a href="/topic/scotland/" class="link-secondary">Scotland</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1953/1953-04-03-genius-thinks-in-his-bath/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Genius Thinks in His Bath”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-04-03">03 Apr 1953</time>
+        </p>
+
+        <p>Dunstan profiles Peter Ustinov — playwright, actor, mimic, painter, broadcaster, novelist — who at 32 is the most brilliantly multi-talented figure on the London stage, his play &quot;The Love of Four Colonels&quot; a worldwide hit.</p>
+
+        <a href="/articles/newcastle-morning-herald/1953/1953-04-03-genius-thinks-in-his-bath/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/peter-ustinov/" class="link-secondary">Peter Ustinov</a>,
+              
+              <a href="/topic/theatre/" class="link-secondary">Theatre</a>,
+              
+              <a href="/topic/chelsea/" class="link-secondary">Chelsea</a>,
+              
+              <a href="/topic/bbc/" class="link-secondary">BBC</a>,
+              
+              <a href="/topic/quo-vadis-(film)/" class="link-secondary">Quo Vadis (film)</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-advertiser/1953/1953-04-04-the-bubble-gum-maestra-scores/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The bubble gum maestra scores”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-04-04">04 Apr 1953</time>
+        </p>
+
+        <p>From London, Keith Dunstan watches eight-year-old Italian prodigy Giannella de Marco conduct the London Philharmonic Orchestra at the Royal Albert Hall — to the orchestra&#39;s reluctant amazement and the audience&#39;s thunderous approval.</p>
+
+        <a href="/articles/the-advertiser/1953/1953-04-04-the-bubble-gum-maestra-scores/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/child-prodigies/" class="link-secondary">child prodigies</a>,
+              
+              <a href="/topic/giannella-de-marco/" class="link-secondary">Giannella de Marco</a>,
+              
+              <a href="/topic/italy/" class="link-secondary">Italy</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/london-philharmonic-orchestra/" class="link-secondary">London Philharmonic Orchestra</a>,
+              
+              <a href="/topic/music/" class="link-secondary">Music</a>,
+              
+              <a href="/topic/pescara/" class="link-secondary">Pescara</a>,
+              
+              <a href="/topic/royal-albert-hall/" class="link-secondary">Royal Albert Hall</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1953/1953-04-06-kentish-coast-terror-sands/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Kentish Coast Terror Sands”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-04-06">06 Apr 1953</time>
+        </p>
+
+        <p>Dunstan rides out with the Walmer lifeboat crew off the Kentish coast to the Goodwin Sands — the notorious shifting sandbars that have swallowed countless ships — and profiles coxswain Fred Upton, whose silver medal exploits include a four-hour night rescue of a French freighter.</p>
+
+        <a href="/articles/newcastle-morning-herald/1953/1953-04-06-kentish-coast-terror-sands/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/kent/" class="link-secondary">Kent</a>,
+              
+              <a href="/topic/goodwin-sands/" class="link-secondary">Goodwin Sands</a>,
+              
+              <a href="/topic/lifeboats/" class="link-secondary">Lifeboats</a>,
+              
+              <a href="/topic/dover/" class="link-secondary">Dover</a>,
+              
+              <a href="/topic/english-channel/" class="link-secondary">English Channel</a>,
+              
+              <a href="/topic/ships/" class="link-secondary">Ships</a>,
+              
+              <a href="/topic/royal-national-lifeboat-institution/" class="link-secondary">Royal National Lifeboat Institution</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-04-11-meeting-the-challenge-of-australian-roads-where-new-cars-are-tortured/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Meeting the Challenge of Australian Roads — Where New Cars Are Tortured”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-04-11">11 Apr 1953</time>
+        </p>
+
+        <p>Reporting from Nuneaton, Dunstan visits the Motor Industry Research Association&#39;s proving ground where British car makers systematically torture new models over Belgian paving, corrugated tracks and dust tunnels to make their cars ready for Australian outback conditions.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-04-11-meeting-the-challenge-of-australian-roads-where-new-cars-are-tortured/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/motor-cars/" class="link-secondary">Motor Cars</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/technology/" class="link-secondary">Technology</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-advertiser/1953/1953-11-14-dieting-craze-sweeping-two-countries/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Dieting craze sweeping two countries”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-11-14">14 Nov 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from London and John Maughan from New York on the dieting craze gripping Britain and America — with Londoners embracing slimness after years of rationing while American business cashes in on a nation obsessed with counting calories.</p>
+
+        <a href="/articles/the-advertiser/1953/1953-11-14-dieting-craze-sweeping-two-countries/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/dieting/" class="link-secondary">dieting</a>,
+              
+              <a href="/topic/ufood/" class="link-secondary">ufood</a>,
+              
+              <a href="/topic/gallup-poll/" class="link-secondary">Gallup Poll</a>,
+              
+              <a href="/topic/gina-lollobrigida/" class="link-secondary">Gina Lollobrigida</a>,
+              
+              <a href="/topic/harvard-university/" class="link-secondary">Harvard University</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/obesity/" class="link-secondary">obesity</a>,
+              
+              <a href="/topic/urationing/" class="link-secondary">urationing</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/venus-de-milo/" class="link-secondary">Venus de Milo</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-01-14-an-englishman-looks-at-england-britains-only-chancean-export-trade-in/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“An Englishman Looks at England — &#39;Britain&#39;s Only Chance: an Export Trade in Humans&#39;”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-01-14">14 Jan 1954</time>
+        </p>
+
+        <p>Dunstan reviews physicist Fred Hoyle&#39;s alarming book &quot;A Decade of Decision,&quot; which argues that Britain can only escape economic collapse by exporting 30 million of its population to the dominions — with seven million destined for Australia.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-01-14-an-englishman-looks-at-england-britains-only-chancean-export-trade-in/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/economics/" class="link-secondary">Economics</a>,
+              
+              <a href="/topic/immigration/" class="link-secondary">Immigration</a>,
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-06-22-tea-experts-are-horrified-its-truepeople-dont-know-how-to-boil-water/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Tea Experts Are Horrified — It&#39;s True, People Don&#39;t Know How to Boil Water”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-06-22">22 Jun 1954</time>
+        </p>
+
+        <p>Wandering into London&#39;s Tea Bureau, Dunstan is taught the correct way to brew tea — and discovers that Queenslanders, who drink more tea than anyone else in Australia, are just as bad at making it as the British.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-06-22-tea-experts-are-horrified-its-truepeople-dont-know-how-to-boil-water/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/food-and-drink/" class="link-secondary">Food and Drink</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-07-03-wimbledon-theres-something-about-the-atmosphere/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Wimbledon — There&#39;s Something About the Atmosphere”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-07-03">03 Jul 1954</time>
+        </p>
+
+        <p>Dunstan surveys the history, atmosphere and social rituals of Wimbledon as the 1954 championship concludes — from Lew Hoad&#39;s shock loss to the Royal Box etiquette, the fleet of limousines, and the origins of the game in 1874 as &quot;Sphairistike.&quot;</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-07-03-wimbledon-theres-something-about-the-atmosphere/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/tennis/" class="link-secondary">Tennis</a>,
+              
+              <a href="/topic/wimbledon/" class="link-secondary">Wimbledon</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/lew-hoad/" class="link-secondary">Lew Hoad</a>
+          </p>
+        
+      </div>
+    
       <div class="py-4 border-bottom">
         <a href="/articles/bulletin/1978/1978-12-19-tourism-more-dollars-going-than-coming/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“More dollars going than coming”</h3></a>
         <p class="text-muted small mb-2">Published

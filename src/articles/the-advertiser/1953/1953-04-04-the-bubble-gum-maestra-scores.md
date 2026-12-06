@@ -1,0 +1,1 @@
+../../../../vault/articles/the-advertiser/1953/1953-04-04-the-bubble-gum-maestra-scores.md

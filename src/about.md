@@ -1,10 +1,29 @@
 ---
 layout: layouts/default.njk
-title: About this site
+title: About this archive
+prose: true
 summary: How this archive works, how to follow updates via RSS, how to reach Keith Dunstan's literary estate, and the numbers behind the collection.
 ---
 
 <p class="lead">This site is a growing digital archive of the writing of Keith Dunstan (1925&ndash;2013), Australian journalist and author. It's maintained by his literary estate and volunteers, and new chapters and articles are added regularly.</p>
+
+<hr>
+
+<h2>About the archive</h2>
+<p>Keith Dunstan wrote daily newspaper columns and books for more than sixty years. His work is a primary source for Australian social life, Melbourne, journalism, sport, food and wine culture, and much else — but most of it was published in formats that have never been digitised, and without this archive, it would be effectively invisible.</p>
+<p>The archive is published by the Keith Dunstan Literary Estate. Its aim is to make Keith's writing discoverable, readable, citable and durable — to give it the kind of scholarly and public accessibility that his output, in breadth and quality, warrants.</p>
+<p>We publish transcriptions of newspaper and magazine articles, complete books, and book chapters. All material is transcribed from physical copies or from digitised microfilm, chiefly via the <a href="https://trove.nla.gov.au">National Library of Australia's Trove</a> service. See the <a href="{{ '/editorial-principles/' | url }}">editorial principles</a> page for how transcription works and what our standards are.</p>
+
+<h3>Coverage and status</h3>
+<p>Keith's total output is estimated at approximately six million words — a daily column five days a week from 1946 to 1978, a weekly Bulletin column from 1962 to the mid-1990s, more than 35 books, and substantial journalism in The Age and other outlets thereafter. The archive contains a fraction of this.</p>
+<p>Current coverage is concentrated in:</p>
+<ul>
+  <li><strong>The Bulletin</strong> — 'Batman's Melbourne' column, 1965–1979 (1980–1983 on hiatus; 1984 resumed)</li>
+  <li><strong>The Herald</strong> — 1944–1953, recovered from Trove microfilm scans</li>
+  <li><strong>The Australian Home Beautiful</strong> — New York dispatches, 1949–1952</li>
+  <li><strong>Books</strong> — several complete or near-complete, with more in progress</li>
+</ul>
+<p>The Sun News-Pictorial 'A Place in the Sun' column (1958–1984, five days a week) and the full run of Age columns (1984–2013) are not yet indexed, though selected pieces appear. These are the largest outstanding gaps.</p>
 
 <hr>
 
@@ -22,7 +41,7 @@ summary: How this archive works, how to follow updates via RSS, how to reach Kei
   <li>Paste <code>{{ metadata.url }}/feed.xml</code> into the reader's "add feed" or "subscribe" box.</li>
   <li>New book chapters and articles will then appear in your reader as they're published here, newest first.</li>
 </ol>
-<p><small><a href="{{ '/feed.xml' | url }}"><i class="fa fa-rss" aria-hidden="true"></i> Subscribe via RSS</a></small></p>
+<p><small><a href="{{ '/feed.xml' | url }}"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" style="vertical-align:-.1em;margin-right:.3em"><path d="M6.18 15.64a2.18 2.18 0 0 1 2.18 2.18C8.36 19.01 7.38 20 6.18 20C4.98 20 4 19.01 4 17.82a2.18 2.18 0 0 1 2.18-2.18M4 4.44A15.56 15.56 0 0 1 19.56 20h-2.83A12.73 12.73 0 0 0 4 7.27V4.44m0 5.66a9.9 9.9 0 0 1 9.9 9.9h-2.83A7.07 7.07 0 0 0 4 12.93V10.1z"/></svg>Subscribe via RSS</a></small></p>
 
 <hr>
 

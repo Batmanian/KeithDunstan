@@ -35,7 +35,10 @@
     "photos:promote": "node scripts/photos/index.js promote",
     "photos:digest": "node scripts/photos/index.js digest",
     "photos:test": "node --test scripts/photos/photos.test.js",
-    "photos:priorities": "node scripts/photos/priorities.js"
+    "photos:priorities": "node scripts/photos/priorities.js",
+    "images:review": "python3 scripts/image-review-server.py",
+    "images:fetch": "python3 scripts/fetch-topic-images.py",
+    "images:retry-flagged": "python3 scripts/fetch-topic-images.py --retry-flagged"
   },
   "dependencies": {
     "@11ty/eleventy": "^3.1.5",

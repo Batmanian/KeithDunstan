@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1951/1951-07-07-rita-advised-to-study-the-koran.md

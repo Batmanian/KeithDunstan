@@ -1,0 +1,1 @@
+../../../../vault/articles/the-advertiser/1953/1953-03-24-where-the-lazy-man-is-best-soldier-cairngorm-mountains-inverness.md

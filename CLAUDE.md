@@ -100,6 +100,36 @@ tags:
 
 ---
 
+## Publication listing page design
+
+Each publication has a listing page (`src/[pub-slug].njk`) whose layout tier is determined by article count. As more articles are added, a page may need to be promoted to the next tier. All tiers share the same visual language as the `/books/` page (books-style flat list items).
+
+**Tier 1 — simple titled list (< 20 articles)**
+Flat `ol.list-unstyled`. Each `<li>` is `py-3 border-bottom d-flex gap-3 align-items-baseline`:
+- Left column: `span.text-muted.small.flex-shrink-0` `style="min-width:7rem"` — `readableDate` (or `article.data.edition` if set, as on Reader's Digest)
+- Right column: `div` — `a.fw-semibold.text-decoration-none` for title + `p.text-muted.small.mb-0.mt-1` for summary (if present)
+
+Current Tier 1 pages: the-herald (5), walkabout (17), home-beautiful (18), the-advertiser (14), readers-digest (3), the-sun-news-pictorial (1), the-courier-mail (1)
+
+**Tier 2 — decade-grouped list (20–50 articles)**
+Same list items as Tier 1, but prefixed by decade headers (`li` containing `h2.h6.text-muted.text-uppercase` `style="letter-spacing:0.1em"`) using the existing `groupByDecade` filter. No accordion — open sections like `/books/`.
+
+No pages currently at this tier (promote a Tier 1 page when it crosses 20 articles).
+
+**Tier 3 — yearly accordion (> 50 articles)**
+Bootstrap accordion, one panel per year, using the existing `groupByYear` filter. Accordion body uses `p-0` and contains an `ol.list-unstyled.mb-0` with `li.py-2.border-bottom.d-flex.gap-3.align-items-baseline.px-3` items (same two-column pattern, `min-width:7rem` on the date span).
+
+Current Tier 3 pages: bulletin (780), the-age (125)
+
+**All tiers share:**
+- Intro: `p.text-muted.mb-5` — 1–2 sentences, no `prose: true`
+- Top topics snippet (`{% include 'snippets/[collection].njk' %}`) placed between the intro paragraph and the list/accordion, where a snippet file exists
+- No two-column image layout, no `prose: true`, no `h4 Articles` subheading
+
+**Snippet files** (`src/_includes/snippets/[collection].njk`) exist for: bulletin, walkabout, theage, thecouriermail, theherald, thesun, readersdigest, theadvertiser. The pattern is identical across all — replace the collection name and variable prefix.
+
+---
+
 ## Style and typography
 
 These rules apply when transcribing body text. The archive spans work from the 1960s to the 2000s and some earlier transcriptions are inconsistent — apply these standards to new transcriptions and when editing existing files.

@@ -65,3 +65,13 @@
 /books/ratbags/26-kevin-charles-pro-hart/              /books/ratbags/25-kevin-charles-pro-hart/              301
 /books/the-paddock-that-grew/1-foreword/               /books/the-paddock-that-grew/0-foreword/               301
 /books/the-paddock-that-grew/2-introduction/           /books/the-paddock-that-grew/1-introduction/           301
+
+# 2026 redesign — stale pages removed and redirected
+# /writing/ was a hand-maintained catalogue page; superseded by /articles/
+/writing/                                              /articles/                                             301
+# /read-online/ was a placeholder; superseded by /articles/
+/read-online/                                          /articles/                                             301
+# /sources/ was an abandoned "sources and characters" stub; superseded by entity pages
+/sources/                                              /topics/                                               301
+# Search moved from directory URL to /search.html with the Pagefind upgrade
+/search/                                               /search.html                                           301

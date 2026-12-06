@@ -36,6 +36,15 @@
 <link rel="canonical" href="https://keithdunstan.org/topic/queensland/">
 <meta name="geo.placename" content="Melbourne, Australia">
 <meta name="geo.region" content="AU-VIC">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Keith Dunstan Archive",
+  "url": "https://keithdunstan.org",
+  "description": "The collected literary works of Keith Dunstan OAM"
+}
+</script>
 
   <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
   <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
@@ -49,7 +58,6 @@
 <link rel="manifest" href="/img/site.webmanifest">
 <meta name="msapplication-TileColor" content="#da532c">
 <meta name="theme-color" content="#ffffff">
-<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
@@ -67,6 +75,8 @@
 
   <body>
 
+    <a href="#main-content" class="skip-link visually-hidden-focusable">Skip to main content</a>
+
     <nav class="navbar navbar-expand-lg navbar-light pt-0">
   <div class="container">
     <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
@@ -74,37 +84,20 @@
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item me-1 d-flex align-items-center">
-          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
-            <svg id="theme-toggle-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="4"></circle>
-              <line x1="12" y1="2" x2="12" y2="4"></line>
-              <line x1="12" y1="20" x2="12" y2="22"></line>
-              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
-              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
-              <line x1="2" y1="12" x2="4" y2="12"></line>
-              <line x1="20" y1="12" x2="22" y2="12"></line>
-              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
-              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
-            </svg>
-            <svg id="theme-toggle-moon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-            </svg>
-          </button>
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+
+        <!-- Read -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="readDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Read</a>
+          <ul class="dropdown-menu" aria-labelledby="readDropdown">
+            <li><a class="dropdown-item" href="/books/">Books</a></li>
+            <li><a class="dropdown-item" href="/articles/">Articles</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/timeline/">Timeline</a></li>
+          </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" aria-current="page" href="/">Home</a>
-        </li>
-    <li class="nav-item me-1">
-          <a class="nav-link" href="/articles">Articles</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/books">Books</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/timeline/">Timeline</a>
-        </li>
+
+        <!-- Explore -->
         <li class="nav-item dropdown me-1">
           <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
           <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
@@ -120,14 +113,48 @@
             <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
           </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/search.html">Search</a>
+
+        <!-- About -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">About</a>
+          <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+            <li><a class="dropdown-item" href="/keith/">Keith Dunstan</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/about/">About this archive</a></li>
+            <li><a class="dropdown-item" href="/editorial-principles/">Editorial principles</a></li>
+            <li><a class="dropdown-item" href="/licence/">Rights &amp; reuse</a></li>
+          </ul>
         </li>
 
+        <!-- Search icon -->
+        <li class="nav-item me-2">
+          <a class="nav-link" href="/search.html" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </a>
+        </li>
 
-       <!-- <li class="nav-item me-1">
-        <a class="nav-link" href="/blog">Sample Blog</a>
-        </li>-->
+        <!-- Dark mode toggle -->
+        <li class="nav-item d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
 
       </ul>
     </div>
@@ -144,7 +171,6 @@
     var themeColorMeta = document.querySelector('meta[name="theme-color"]');
 
     function applyIcons(theme) {
-      // Sun is shown in dark mode (click to go light); moon in light mode (click to go dark).
       sunIcon.style.display = theme === 'dark' ? '' : 'none';
       moonIcon.style.display = theme === 'dark' ? 'none' : '';
       if (themeColorMeta) {
@@ -164,9 +190,9 @@
 </script>
 
 
-    <main class="container py-vh-5">
+    <main id="main-content" class="container py-vh-5">
       <div class="row d-flex justify-content-center">
-        <div class="col-12 col-lg-10 col-xl-8 page-prose">
+        <div class="col-12 col-lg-10 col-xl-8">
           <header>
       <h1 class="h2 mb-2">Topic: Queensland</h1>
 </header>
@@ -177,10 +203,236 @@
   
     <p class="mb-3"><a href="/places/" class="entity-type-badge text-decoration-none">Places</a></p>
   
-  <p class="text-muted mb-1">31 items include the topic of Queensland.</p>
+  <p class="text-muted mb-1">39 items include the topic of Queensland.</p>
   <p class="fst-italic text-muted mb-5"></p>
   <div class="row d-flex justify-content-center">
   <div class="col-12">
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-05-13-bananabender-shocked-the-oval/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“&#39;Banana-Bender&#39; Shocked The Oval”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-05-13">13 May 1953</time>
+        </p>
+
+        <p>A brief dispatch from The Oval as the Australians complete their rout of Surrey in less than two days, with a raucous Queensland barracker providing the day&#39;s most memorable commentary on Ron Archer&#39;s performance.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-05-13-bananabender-shocked-the-oval/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/ron-archer/" class="link-secondary">Ron Archer</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-01-06-the-australian-accent-letters-to-the-editor/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Australian Accent — Letters to the Editor”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-01-06">06 Jan 1954</time>
+        </p>
+
+        <p>Reader responses to Keith Dunstan&#39;s earlier article on the Australian accent, with correspondents debating whether the accent is comparable to cockney, defending country speech, and discussing unrelated topics including the McKay tartan, racehorse speeds, and Mt Coot-tha&#39;s history.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-01-06-the-australian-accent-letters-to-the-editor/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/language/" class="link-secondary">Language</a>,
+              
+              <a href="/topic/letters-to-the-editor/" class="link-secondary">Letters to the Editor</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/brisbane/" class="link-secondary">Brisbane</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-01-07-the-queen-here-in-nine-weeks-its-time-we-got-busy/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Queen Here in Nine Weeks — It&#39;s Time We Got Busy”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-01-07">07 Jan 1954</time>
+        </p>
+
+        <p>Dunstan drives the route of the Royal Procession through Brisbane and urges residents to decorate their houses and gardens before the Queen&#39;s arrival on 9 March — drawing comparisons with the enthusiastic Londoners who decorated every house for the Coronation.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-01-07-the-queen-here-in-nine-weeks-its-time-we-got-busy/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/queen-elizabeth-ii/" class="link-secondary">Queen Elizabeth II</a>,
+              
+              <a href="/topic/royal-visit/" class="link-secondary">Royal Visit</a>,
+              
+              <a href="/topic/brisbane/" class="link-secondary">Brisbane</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-01-27-our-transport-muddle2-itll-cost-big-money-to-put-things-right/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Our Transport Muddle — It&#39;ll Cost Big Money to Put Things Right”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-01-27">27 Jan 1954</time>
+        </p>
+
+        <p>Dunstan surveys Australia&#39;s transport crisis — underfunded roads, restrictive interstate freight regulations, and the bitter battle between railways and road hauliers — concluding that until vast sums are spent, the muddle will only worsen.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-01-27-our-transport-muddle2-itll-cost-big-money-to-put-things-right/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/transport/" class="link-secondary">Transport</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/roads/" class="link-secondary">Roads</a>,
+              
+              <a href="/topic/railways/" class="link-secondary">Railways</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-03-10-it-was-a-relaxed-uninhibited-welcome-march-9-the-day-that-went-without/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“It Was a Relaxed, Uninhibited Welcome — March 9: The Day That Went Without a Hitch”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-03-10">10 Mar 1954</time>
+        </p>
+
+        <p>Dunstan reports on Brisbane&#39;s joyful reception of Queen Elizabeth II and the Duke of Edinburgh — 500,000 people lining the route, the Queen looking enchanting in pale blue, and the whole city joining in the National Anthem at the Exhibition Grounds.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-03-10-it-was-a-relaxed-uninhibited-welcome-march-9-the-day-that-went-without/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/queen-elizabeth-ii/" class="link-secondary">Queen Elizabeth II</a>,
+              
+              <a href="/topic/royal-visit/" class="link-secondary">Royal Visit</a>,
+              
+              <a href="/topic/brisbane/" class="link-secondary">Brisbane</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-05-22-some-men-have-a-passion-for-the-pure-sporting-car-they-dont-like-ducoe/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Some Men Have a Passion for the Pure Sporting Car — They Don&#39;t Like Ducoed Whales”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-05-22">22 May 1954</time>
+        </p>
+
+        <p>Dunstan visits the Queensland Motor Sporting Club at Strathpine and profiles the growing world of motor sport in Queensland — from hand-built specials and vintage car enthusiasts to the forthcoming Redex reliability trial circumnavigating Australia.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-05-22-some-men-have-a-passion-for-the-pure-sporting-car-they-dont-like-ducoe/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/motor-cars/" class="link-secondary">Motor Cars</a>,
+              
+              <a href="/topic/motor-sport/" class="link-secondary">Motor Sport</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/brisbane/" class="link-secondary">Brisbane</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-06-22-tea-experts-are-horrified-its-truepeople-dont-know-how-to-boil-water/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Tea Experts Are Horrified — It&#39;s True, People Don&#39;t Know How to Boil Water”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-06-22">22 Jun 1954</time>
+        </p>
+
+        <p>Wandering into London&#39;s Tea Bureau, Dunstan is taught the correct way to brew tea — and discovers that Queenslanders, who drink more tea than anyone else in Australia, are just as bad at making it as the British.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-06-22-tea-experts-are-horrified-its-truepeople-dont-know-how-to-boil-water/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/food-and-drink/" class="link-secondary">Food and Drink</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-09-22-they-prefer-old-bombs-to-blondes/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“They Prefer &#39;Old Bombs&#39; to Blondes”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-09-22">22 Sep 1954</time>
+        </p>
+
+        <p>Dunstan surveys the growing craze for vintage cars in Brisbane — from conservative Queenslanders who keep their old Fords running for 30 years to passionate enthusiasts who go into raptures over Bentleys — and profiles American chemist Dr Schlumbohm, who thinks modern car design is so wrong that we need to start all over again.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-09-22-they-prefer-old-bombs-to-blondes/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/motor-cars/" class="link-secondary">Motor Cars</a>,
+              
+              <a href="/topic/brisbane/" class="link-secondary">Brisbane</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>
+          </p>
+        
+      </div>
+    
       <div class="py-4 border-bottom">
         <a href="/books/the-paddock-that-grew/10-the-return-of-grace/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Return of Grace”</h3></a>
         <p class="text-muted small mb-2">Published

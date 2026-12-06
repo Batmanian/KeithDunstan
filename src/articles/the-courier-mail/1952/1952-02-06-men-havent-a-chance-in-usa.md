@@ -1,0 +1,1 @@
+../../../../vault/articles/the-courier-mail/1952/1952-02-06-men-havent-a-chance-in-usa.md

@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1952/1952-11-08-500-a-night-at-factory-fair.md

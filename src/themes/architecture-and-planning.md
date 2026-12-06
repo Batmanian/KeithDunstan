@@ -20,12 +20,16 @@ related_books:
   - "Seven Cities of Australia"
 important_people:
   - Frank Lloyd Wright
+  - Robin Boyd
+  - Harry Seidler
+  - Walter Burley Griffin
   - Sir Henry Bolte
 important_places:
   - Collins Street
   - Melbourne
   - Swanston Street
   - Federation Square
+  - Southern Cross Hotel
 related_publications:
   - The Age
   - The Australian Home Beautiful

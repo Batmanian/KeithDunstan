@@ -46,6 +46,7 @@ Pushes to `master` trigger automatic Netlify build and deploy.
 │   ├── books/[book-slug]/*.md     # Book chapters — edit here, not in src/
 │   └── articles/[publication-slug]/*.md
 ├── src/
+│   ├── images/topics/            # Topic images (see Topic Images section below)
 │   ├── books/                    # Symlinks into vault/books/ (created by `npm run link:vault`)
 │   │   └── [book-slug]/
 │   │       ├── 0-introduction.md  -> ../../../vault/books/[book-slug]/0-introduction.md
@@ -59,7 +60,9 @@ Pushes to `master` trigger automatic Netlify build and deploy.
 ├── dev/                          # Dev build output (do not edit)
 ├── docs/                         # Production build output, deployed by Netlify (do not edit)
 ├── ocr/                          # Working directory for OCR source files
-├── scripts/link-vault-content.js # Symlinks vault/ content into src/ (`npm run link:vault`)
+├── scripts/fetch-topic-images.py  # Wikimedia Commons image fetcher (era-aware)
+├── scripts/image-review-server.py # Local image review app
+├── scripts/link-vault-content.js  # Symlinks vault/ content into src/ (`npm run link:vault`)
 ├── _redirects                    # Netlify redirect rules (legacy URL support only)
 ├── .eleventy.js
 ├── gulpfile.js
@@ -98,6 +101,64 @@ Pushes to `master` trigger automatic Netlify build and deploy.
 | `bulletin` | The Bulletin |
 | `walkabout-magazine` | Walkabout Magazine |
 | `the-australian-gourmet` | The Australian Gourmet |
+
+---
+
+## Topic Images
+
+CC-licensed images are sourced from Wikimedia Commons for the top ~230 topics by article frequency. The workflow has three stages: **fetch → review → re-mine**.
+
+### Running the review app
+
+```bash
+npm run images:review        # start review server at http://localhost:8765
+```
+
+The app opens automatically in your browser. Use keyboard shortcuts to move quickly:
+
+| Key | Action |
+|-----|--------|
+| `A` | Accept image |
+| `R` | Reject image |
+| `F` | Flag for re-mining |
+| `←` / `→` | Previous / next topic |
+| `N` | Jump to next unreviewed |
+| `U` | Undo last decision |
+
+### Other image commands
+
+```bash
+npm run images:fetch          # (re-)fetch all topics that don't yet have an image
+npm run images:retry-flagged  # re-mine every flagged topic using its saved alt-search query
+```
+
+### Era preference
+
+Images are preferentially sourced from **1950–2000**, the period of Keith Dunstan's writing. The fetch script tries decade-keyed searches first (`1950s 1960s 1970s…`) and checks `DateTimeOriginal` metadata on each candidate. The review app shows the image year in green (in-era) or orange (outside era) so out-of-period images are easy to spot and flag.
+
+### File layout
+
+```
+src/images/topics/
+├── originals/            # Full-resolution downloads — gitignored, local only
+│   └── <slug>.jpg
+├── <slug>.jpg            # 500px-wide thumbnail — committed, used in the site
+├── attribution.json      # CC attribution record (title, author, licence, year, source URL)
+└── review.json           # Accept / reject / flag decisions and alt-search suggestions
+```
+
+### Re-mining a rejected image
+
+1. In the review app, type a better search query in the **Alternative search** field (e.g. `Collins Street Melbourne 1960s tram`).
+2. Click **↻ Mine now** to trigger an immediate re-fetch, or save and run `npm run images:retry-flagged` to batch-retry all flagged topics at once.
+3. The new image replaces the old one; the original is overwritten in `originals/`.
+
+### Scripts
+
+| Script | Purpose |
+|--------|---------|
+| `scripts/fetch-topic-images.py` | Batch image fetcher — era-aware Wikimedia Commons search |
+| `scripts/image-review-server.py` | Standalone HTTP review app (no framework dependencies) |
 
 ---
 

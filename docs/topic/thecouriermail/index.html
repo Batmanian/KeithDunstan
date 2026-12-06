@@ -36,6 +36,15 @@
 <link rel="canonical" href="https://keithdunstan.org/topic/thecouriermail/">
 <meta name="geo.placename" content="Melbourne, Australia">
 <meta name="geo.region" content="AU-VIC">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Keith Dunstan Archive",
+  "url": "https://keithdunstan.org",
+  "description": "The collected literary works of Keith Dunstan OAM"
+}
+</script>
 
   <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
   <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
@@ -49,7 +58,6 @@
 <link rel="manifest" href="/img/site.webmanifest">
 <meta name="msapplication-TileColor" content="#da532c">
 <meta name="theme-color" content="#ffffff">
-<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
@@ -67,6 +75,8 @@
 
   <body>
 
+    <a href="#main-content" class="skip-link visually-hidden-focusable">Skip to main content</a>
+
     <nav class="navbar navbar-expand-lg navbar-light pt-0">
   <div class="container">
     <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
@@ -74,37 +84,20 @@
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item me-1 d-flex align-items-center">
-          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
-            <svg id="theme-toggle-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="4"></circle>
-              <line x1="12" y1="2" x2="12" y2="4"></line>
-              <line x1="12" y1="20" x2="12" y2="22"></line>
-              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
-              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
-              <line x1="2" y1="12" x2="4" y2="12"></line>
-              <line x1="20" y1="12" x2="22" y2="12"></line>
-              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
-              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
-            </svg>
-            <svg id="theme-toggle-moon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-            </svg>
-          </button>
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+
+        <!-- Read -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="readDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Read</a>
+          <ul class="dropdown-menu" aria-labelledby="readDropdown">
+            <li><a class="dropdown-item" href="/books/">Books</a></li>
+            <li><a class="dropdown-item" href="/articles/">Articles</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/timeline/">Timeline</a></li>
+          </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" aria-current="page" href="/">Home</a>
-        </li>
-    <li class="nav-item me-1">
-          <a class="nav-link" href="/articles">Articles</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/books">Books</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/timeline/">Timeline</a>
-        </li>
+
+        <!-- Explore -->
         <li class="nav-item dropdown me-1">
           <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
           <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
@@ -120,14 +113,48 @@
             <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
           </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/search.html">Search</a>
+
+        <!-- About -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">About</a>
+          <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+            <li><a class="dropdown-item" href="/keith/">Keith Dunstan</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/about/">About this archive</a></li>
+            <li><a class="dropdown-item" href="/editorial-principles/">Editorial principles</a></li>
+            <li><a class="dropdown-item" href="/licence/">Rights &amp; reuse</a></li>
+          </ul>
         </li>
 
+        <!-- Search icon -->
+        <li class="nav-item me-2">
+          <a class="nav-link" href="/search.html" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </a>
+        </li>
 
-       <!-- <li class="nav-item me-1">
-        <a class="nav-link" href="/blog">Sample Blog</a>
-        </li>-->
+        <!-- Dark mode toggle -->
+        <li class="nav-item d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
 
       </ul>
     </div>
@@ -144,7 +171,6 @@
     var themeColorMeta = document.querySelector('meta[name="theme-color"]');
 
     function applyIcons(theme) {
-      // Sun is shown in dark mode (click to go light); moon in light mode (click to go dark).
       sunIcon.style.display = theme === 'dark' ? '' : 'none';
       moonIcon.style.display = theme === 'dark' ? 'none' : '';
       if (themeColorMeta) {
@@ -164,9 +190,9 @@
 </script>
 
 
-    <main class="container py-vh-5">
+    <main id="main-content" class="container py-vh-5">
       <div class="row d-flex justify-content-center">
-        <div class="col-12 col-lg-10 col-xl-8 page-prose">
+        <div class="col-12 col-lg-10 col-xl-8">
           <header>
       <h1 class="h2 mb-2">Topic: thecouriermail</h1>
 </header>
@@ -175,10 +201,1016 @@
   
   
   
-  <p class="text-muted mb-1">1 item includes the topic of thecouriermail.</p>
+  <p class="text-muted mb-1">37 items include the topic of thecouriermail.</p>
   <p class="fst-italic text-muted mb-5"></p>
   <div class="row d-flex justify-content-center">
   <div class="col-12">
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1951/1951-04-02-america-produces-coal-quickly/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“America Produces Coal Quickly”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1951-04-02">02 Apr 1951</time>
+        </p>
+
+        <p>Reporting from New York, Dunstan examines the booming American coal industry — its high mechanisation, the role of union leader John L. Lewis, and what Australia might learn from US mining methods.</p>
+
+        <a href="/articles/the-courier-mail/1951/1951-04-02-america-produces-coal-quickly/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/coal-mining/" class="link-secondary">Coal Mining</a>,
+              
+              <a href="/topic/industry/" class="link-secondary">Industry</a>,
+              
+              <a href="/topic/labour-relations/" class="link-secondary">Labour Relations</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1952/1952-02-06-men-havent-a-chance-in-usa/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Men Haven&#39;t a Chance in USA”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-02-06">06 Feb 1952</time>
+        </p>
+
+        <p>Reporting from New York, Dunstan surveys the economic and political dominance of American women — who control 85 cents of every dollar spent and hold positions at the highest levels of government.</p>
+
+        <a href="/articles/the-courier-mail/1952/1952-02-06-men-havent-a-chance-in-usa/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/women/" class="link-secondary">Women</a>,
+              
+              <a href="/topic/society/" class="link-secondary">Society</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1952/1952-08-29-the-fastest-earth-tries-water/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Fastest Man on Earth Tries Water”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-08-29">29 Aug 1952</time>
+        </p>
+
+        <p>Reporting from London, Dunstan profiles John Cobb — holder of the world land speed record — as he prepares to attempt a water speed record of 200 mph on Loch Ness in his jet boat, the Crusader.</p>
+
+        <a href="/articles/the-courier-mail/1952/1952-08-29-the-fastest-earth-tries-water/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/speed-records/" class="link-secondary">Speed Records</a>,
+              
+              <a href="/topic/sport/" class="link-secondary">Sport</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1952/1952-09-05-britains-best-kept-secret-since-radar-guided-missiles-will-replace-the/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Britain&#39;s Best Kept Secret Since Radar — Guided Missiles Will Replace the Spitfires”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-09-05">05 Sep 1952</time>
+        </p>
+
+        <p>Reporting from London, Dunstan examines Britain&#39;s secret programme to develop ground-to-air guided missiles as the country&#39;s chief defence against potential Soviet air attack — described as the most important military development since radar.</p>
+
+        <a href="/articles/the-courier-mail/1952/1952-09-05-britains-best-kept-secret-since-radar-guided-missiles-will-replace-the/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/defence/" class="link-secondary">Defence</a>,
+              
+              <a href="/topic/cold-war/" class="link-secondary">Cold War</a>,
+              
+              <a href="/topic/technology/" class="link-secondary">Technology</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1952/1952-10-25-they-want-to-save-the-cutty-sark/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“They Want to Save the Cutty Sark”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-10-25">25 Oct 1952</time>
+        </p>
+
+        <p>Reporting from London, Dunstan visits the decaying Cutty Sark at Gravesend and profiles the campaign to restore the great clipper ship — famous on the Australian wool run — to a permanent dry dock at Greenwich.</p>
+
+        <a href="/articles/the-courier-mail/1952/1952-10-25-they-want-to-save-the-cutty-sark/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/maritime-history/" class="link-secondary">Maritime History</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/heritage/" class="link-secondary">Heritage</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1952/1952-11-03-it-is-a-race-against-starvation-starvation/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“It Is a Race Against Starvation”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-11-03">03 Nov 1952</time>
+        </p>
+
+        <p>Reporting from London, Dunstan covers a United Nations conference on arid zone research, examining how scientists from nine nations are working to halt the global spread of deserts and find ways to make them productive.</p>
+
+        <a href="/articles/the-courier-mail/1952/1952-11-03-it-is-a-race-against-starvation-starvation/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/science/" class="link-secondary">Science</a>,
+              
+              <a href="/topic/food-security/" class="link-secondary">Food Security</a>,
+              
+              <a href="/topic/environment/" class="link-secondary">Environment</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1952/1952-11-07-britain-is-losing-her-treasures/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Britain Is Losing Her Treasures”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-11-07">07 Nov 1952</time>
+        </p>
+
+        <p>Reporting from London, Dunstan examines the accelerating drain of British art treasures to America and Australia as death duties force great estates to sell, and museums lack funds to compete.</p>
+
+        <a href="/articles/the-courier-mail/1952/1952-11-07-britain-is-losing-her-treasures/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/art/" class="link-secondary">Art</a>,
+              
+              <a href="/topic/heritage/" class="link-secondary">Heritage</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1952/1952-12-01-britain-steals-the-thunder-in-rising-aircraft-sales/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Britain Steals the Thunder in Rising Aircraft Sales”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-12-01">01 Dec 1952</time>
+        </p>
+
+        <p>Reporting from London, Dunstan surveys Britain&#39;s postwar aircraft industry — the best-selling Dove, the workhorse Bristol Freighter, and the coming Comets and Britannias poised to challenge America for the world&#39;s airline market.</p>
+
+        <a href="/articles/the-courier-mail/1952/1952-12-01-britain-steals-the-thunder-in-rising-aircraft-sales/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/aviation/" class="link-secondary">Aviation</a>,
+              
+              <a href="/topic/industry/" class="link-secondary">Industry</a>,
+              
+              <a href="/topic/technology/" class="link-secondary">Technology</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1952/1952-12-26-the-ballerina-they-wont-let-out/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Ballerina They Won&#39;t Let Out”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-12-26">26 Dec 1952</time>
+        </p>
+
+        <p>Reporting from London, Dunstan profiles Galina Ulanova — the legendary Soviet ballerina whom Field Marshal Montgomery and Lord Beaverbrook both praised on returning from Moscow — as her colour film premieres at Covent Garden while she remains behind the Iron Curtain.</p>
+
+        <a href="/articles/the-courier-mail/1952/1952-12-26-the-ballerina-they-wont-let-out/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/soviet-union/" class="link-secondary">Soviet Union</a>,
+              
+              <a href="/topic/ballet/" class="link-secondary">Ballet</a>,
+              
+              <a href="/topic/cold-war/" class="link-secondary">Cold War</a>,
+              
+              <a href="/topic/arts/" class="link-secondary">Arts</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-01-10-a-tower-thats-awed-the-world-for-900-years-saddest-spot-on-earth-will/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“A Tower That&#39;s Awed the World for 900 Years — &#39;Saddest Spot on Earth&#39; Will Reap a Fortune”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-01-10">10 Jan 1953</time>
+        </p>
+
+        <p>Reporting from London, Dunstan visits the Tower of London as it prepares for Coronation-year tourism — the ravens, the Beefeaters, the Crown Jewels and the macabre history that draws up to 9000 visitors a day.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-01-10-a-tower-thats-awed-the-world-for-900-years-saddest-spot-on-earth-will/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/history/" class="link-secondary">History</a>,
+              
+              <a href="/topic/coronation/" class="link-secondary">Coronation</a>,
+              
+              <a href="/topic/tourism/" class="link-secondary">Tourism</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-02-10-mt-everest-it-may-be-britains-last-chance/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Mt Everest — It May Be Britain&#39;s Last Chance”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-02-10">10 Feb 1953</time>
+        </p>
+
+        <p>Reporting from London, Dunstan previews Colonel Hunt&#39;s British Everest expedition departing for India, explaining the new oxygen equipment and lightweight boots designed to overcome the mountain&#39;s greatest obstacle — the relentless hurricane winds and crushing weight of gear.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-02-10-mt-everest-it-may-be-britains-last-chance/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/mountaineering/" class="link-secondary">Mountaineering</a>,
+              
+              <a href="/topic/mount-everest/" class="link-secondary">Mount Everest</a>,
+              
+              <a href="/topic/exploration/" class="link-secondary">Exploration</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-03-10-hes-putting-the-magic-into-the-coronation/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“He&#39;s Putting the Magic Into the Coronation”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-03-10">10 Mar 1953</time>
+        </p>
+
+        <p>Reporting from London, Dunstan profiles David Eccles, Minister of Works — the energetic and charismatic man responsible for transforming London&#39;s streets into a spectacular stage for the Coronation of Queen Elizabeth II.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-03-10-hes-putting-the-magic-into-the-coronation/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/coronation/" class="link-secondary">Coronation</a>,
+              
+              <a href="/topic/queen-elizabeth-ii/" class="link-secondary">Queen Elizabeth II</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-03-17-a-frenchmans-answer-to-living-close-to-the-job/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“A Frenchman&#39;s Answer to Living Close to the Job”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-03-17">17 Mar 1953</time>
+        </p>
+
+        <p>Reporting from London, Dunstan profiles Le Corbusier — newly awarded the RIBA gold medal — and his &quot;Radiant City&quot; apartment block in Marseilles, a 17-storey self-contained community that its admirers call a paradise and its critics call an eyesore.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-03-17-a-frenchmans-answer-to-living-close-to-the-job/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/architecture/" class="link-secondary">Architecture</a>,
+              
+              <a href="/topic/urban-planning/" class="link-secondary">Urban Planning</a>,
+              
+              <a href="/topic/france/" class="link-secondary">France</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-04-11-meeting-the-challenge-of-australian-roads-where-new-cars-are-tortured/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Meeting the Challenge of Australian Roads — Where New Cars Are Tortured”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-04-11">11 Apr 1953</time>
+        </p>
+
+        <p>Reporting from Nuneaton, Dunstan visits the Motor Industry Research Association&#39;s proving ground where British car makers systematically torture new models over Belgian paving, corrugated tracks and dust tunnels to make their cars ready for Australian outback conditions.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-04-11-meeting-the-challenge-of-australian-roads-where-new-cars-are-tortured/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/motor-cars/" class="link-secondary">Motor Cars</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/technology/" class="link-secondary">Technology</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-05-04-he-scored-23-but-ian-craig-woke-up-crowd/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“He Scored 23, But Ian Craig Woke Up Crowd”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-05-04">04 May 1953</time>
+        </p>
+
+        <p>Reporting from Leicester, Dunstan watches seventeen-year-old Sydney batsman Ian Craig make his British debut — entertaining the crowd with forceful shots before being bowled for 23 against Leicestershire.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-05-04-he-scored-23-but-ian-craig-woke-up-crowd/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/ian-craig/" class="link-secondary">Ian Craig</a>,
+              
+              <a href="/topic/keith-miller/" class="link-secondary">Keith Miller</a>,
+              
+              <a href="/topic/neil-harvey/" class="link-secondary">Neil Harvey</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-05-11-archers-big-feast-on-surreys-timid-batting/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Archer&#39;s Big Feast on Surrey&#39;s Timid Batting”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-05-11">11 May 1953</time>
+        </p>
+
+        <p>Reporting from The Oval, Dunstan watches Queensland&#39;s Ron Archer bowl Surrey out for 58 as the Australians rout a third successive county — the timid English batsmen apparently unnerved by Ray Lindwall&#39;s pre-bowling ritual.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-05-11-archers-big-feast-on-surreys-timid-batting/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/ron-archer/" class="link-secondary">Ron Archer</a>,
+              
+              <a href="/topic/ray-lindwall/" class="link-secondary">Ray Lindwall</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-05-13-bananabender-shocked-the-oval/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“&#39;Banana-Bender&#39; Shocked The Oval”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-05-13">13 May 1953</time>
+        </p>
+
+        <p>A brief dispatch from The Oval as the Australians complete their rout of Surrey in less than two days, with a raucous Queensland barracker providing the day&#39;s most memorable commentary on Ron Archer&#39;s performance.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-05-13-bananabender-shocked-the-oval/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/ron-archer/" class="link-secondary">Ron Archer</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-05-16-the-aust-steamroller-cricketers-crunch-on/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Aust. Steamroller Cricketers Crunch On”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-05-16">16 May 1953</time>
+        </p>
+
+        <p>A brief dispatch from Cambridge as the Australian touring side defeats Cambridge University twice in a single day — the same relentless intensity applied to the student side as to the great counties.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-05-16-the-aust-steamroller-cricketers-crunch-on/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/ray-lindwall/" class="link-secondary">Ray Lindwall</a>,
+              
+              <a href="/topic/ron-archer/" class="link-secondary">Ron Archer</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-05-22-de-courcy-luck-was-appreciated/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“De Courcy Luck Was Appreciated”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-05-22">22 May 1953</time>
+        </p>
+
+        <p>Reporting from Oxford, Dunstan watches Jim de Courcy finally break his run of bad luck with a century, while Colin McDonald continues to struggle against English wickets on the Australian tour.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-05-22-de-courcy-luck-was-appreciated/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/jim-de-courcy/" class="link-secondary">Jim de Courcy</a>,
+              
+              <a href="/topic/colin-mcdonald/" class="link-secondary">Colin McDonald</a>,
+              
+              <a href="/topic/neil-harvey/" class="link-secondary">Neil Harvey</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-06-06-dancing-lindsay-still-captain/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“&#39;Dancing&#39; Lindsay Still Captain”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-06-06">06 Jun 1953</time>
+        </p>
+
+        <p>A dispatch from Hove as Lindsay Hassett silences doubts about his place in the Australian side by scoring 108 in 50 minutes, his feet dancing around the wicket in the form of his pre-war days, with Neil Harvey making 137 not out alongside him.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-06-06-dancing-lindsay-still-captain/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>,
+              
+              <a href="/topic/neil-harvey/" class="link-secondary">Neil Harvey</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-07-06-exile-could-walk-into-team/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“&#39;Exile&#39; Could Walk Into Team”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-07-06">06 Jul 1953</time>
+        </p>
+
+        <p>Reporting from Northampton, Dunstan watches former Australian Test spinner George Tribe take five Australian wickets for Northamptonshire — and reflects on the good life that keeps him in county cricket rather than returning home.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-07-06-exile-could-walk-into-team/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/neil-harvey/" class="link-secondary">Neil Harvey</a>,
+              
+              <a href="/topic/arthur-morris/" class="link-secondary">Arthur Morris</a>,
+              
+              <a href="/topic/george-tribe/" class="link-secondary">George Tribe</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-12-23-where-the-davis-cup-will-be-decided-the-biggest-bathtub-in-the-world/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Where the Davis Cup Will Be Decided — The Biggest Bath-Tub in the World”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-12-23">23 Dec 1953</time>
+        </p>
+
+        <p>Reporting from Melbourne, Dunstan visits the new Kooyong tennis stadium — the largest in the world with room for 17,500 — and assesses the meticulous preparations for the Davis Cup challenge including a charm school for 150 young usherettes.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-12-23-where-the-davis-cup-will-be-decided-the-biggest-bathtub-in-the-world/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/tennis/" class="link-secondary">Tennis</a>,
+              
+              <a href="/topic/davis-cup/" class="link-secondary">Davis Cup</a>,
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-01-06-the-australian-accent-letters-to-the-editor/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Australian Accent — Letters to the Editor”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-01-06">06 Jan 1954</time>
+        </p>
+
+        <p>Reader responses to Keith Dunstan&#39;s earlier article on the Australian accent, with correspondents debating whether the accent is comparable to cockney, defending country speech, and discussing unrelated topics including the McKay tartan, racehorse speeds, and Mt Coot-tha&#39;s history.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-01-06-the-australian-accent-letters-to-the-editor/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/language/" class="link-secondary">Language</a>,
+              
+              <a href="/topic/letters-to-the-editor/" class="link-secondary">Letters to the Editor</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/brisbane/" class="link-secondary">Brisbane</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-01-07-the-queen-here-in-nine-weeks-its-time-we-got-busy/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Queen Here in Nine Weeks — It&#39;s Time We Got Busy”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-01-07">07 Jan 1954</time>
+        </p>
+
+        <p>Dunstan drives the route of the Royal Procession through Brisbane and urges residents to decorate their houses and gardens before the Queen&#39;s arrival on 9 March — drawing comparisons with the enthusiastic Londoners who decorated every house for the Coronation.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-01-07-the-queen-here-in-nine-weeks-its-time-we-got-busy/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/queen-elizabeth-ii/" class="link-secondary">Queen Elizabeth II</a>,
+              
+              <a href="/topic/royal-visit/" class="link-secondary">Royal Visit</a>,
+              
+              <a href="/topic/brisbane/" class="link-secondary">Brisbane</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-01-08-melbourne-steps-out-a-theatre-that-will-warm-the-bottles/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Melbourne Steps Out — A Theatre That Will Warm the Bottles”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-01-08">08 Jan 1954</time>
+        </p>
+
+        <p>Dunstan reports on Australia&#39;s first American-style drive-in theatre opening at Burwood, Melbourne, and the country&#39;s first motel on the Hume Highway — examining how car culture is reshaping Australian leisure.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-01-08-melbourne-steps-out-a-theatre-that-will-warm-the-bottles/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/cinema/" class="link-secondary">Cinema</a>,
+              
+              <a href="/topic/motor-cars/" class="link-secondary">Motor Cars</a>,
+              
+              <a href="/topic/american-influence/" class="link-secondary">American Influence</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-01-14-an-englishman-looks-at-england-britains-only-chancean-export-trade-in/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“An Englishman Looks at England — &#39;Britain&#39;s Only Chance: an Export Trade in Humans&#39;”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-01-14">14 Jan 1954</time>
+        </p>
+
+        <p>Dunstan reviews physicist Fred Hoyle&#39;s alarming book &quot;A Decade of Decision,&quot; which argues that Britain can only escape economic collapse by exporting 30 million of its population to the dominions — with seven million destined for Australia.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-01-14-an-englishman-looks-at-england-britains-only-chancean-export-trade-in/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/economics/" class="link-secondary">Economics</a>,
+              
+              <a href="/topic/immigration/" class="link-secondary">Immigration</a>,
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-01-27-our-transport-muddle2-itll-cost-big-money-to-put-things-right/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Our Transport Muddle — It&#39;ll Cost Big Money to Put Things Right”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-01-27">27 Jan 1954</time>
+        </p>
+
+        <p>Dunstan surveys Australia&#39;s transport crisis — underfunded roads, restrictive interstate freight regulations, and the bitter battle between railways and road hauliers — concluding that until vast sums are spent, the muddle will only worsen.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-01-27-our-transport-muddle2-itll-cost-big-money-to-put-things-right/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/transport/" class="link-secondary">Transport</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/roads/" class="link-secondary">Roads</a>,
+              
+              <a href="/topic/railways/" class="link-secondary">Railways</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-03-10-it-was-a-relaxed-uninhibited-welcome-march-9-the-day-that-went-without/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“It Was a Relaxed, Uninhibited Welcome — March 9: The Day That Went Without a Hitch”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-03-10">10 Mar 1954</time>
+        </p>
+
+        <p>Dunstan reports on Brisbane&#39;s joyful reception of Queen Elizabeth II and the Duke of Edinburgh — 500,000 people lining the route, the Queen looking enchanting in pale blue, and the whole city joining in the National Anthem at the Exhibition Grounds.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-03-10-it-was-a-relaxed-uninhibited-welcome-march-9-the-day-that-went-without/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/queen-elizabeth-ii/" class="link-secondary">Queen Elizabeth II</a>,
+              
+              <a href="/topic/royal-visit/" class="link-secondary">Royal Visit</a>,
+              
+              <a href="/topic/brisbane/" class="link-secondary">Brisbane</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-05-12-during-the-last-test-series-bill-johnston-sent-a-note-to-the-bowler/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“During the Last Test Series, Bill Johnston Sent a Note to the Bowler”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-05-12">12 May 1954</time>
+        </p>
+
+        <p>Dunstan reviews Jack Fingleton&#39;s &quot;The Ashes Crown the Year&quot; — a book about the 1953 Australian tour of England — including the famous story of Bill Johnston&#39;s note preserving his miraculous batting average, and Fingleton&#39;s pessimistic assessment of Australian cricket&#39;s future.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-05-12-during-the-last-test-series-bill-johnston-sent-a-note-to-the-bowler/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/bill-johnston/" class="link-secondary">Bill Johnston</a>,
+              
+              <a href="/topic/jack-fingleton/" class="link-secondary">Jack Fingleton</a>,
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-05-22-some-men-have-a-passion-for-the-pure-sporting-car-they-dont-like-ducoe/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Some Men Have a Passion for the Pure Sporting Car — They Don&#39;t Like Ducoed Whales”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-05-22">22 May 1954</time>
+        </p>
+
+        <p>Dunstan visits the Queensland Motor Sporting Club at Strathpine and profiles the growing world of motor sport in Queensland — from hand-built specials and vintage car enthusiasts to the forthcoming Redex reliability trial circumnavigating Australia.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-05-22-some-men-have-a-passion-for-the-pure-sporting-car-they-dont-like-ducoe/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/motor-cars/" class="link-secondary">Motor Cars</a>,
+              
+              <a href="/topic/motor-sport/" class="link-secondary">Motor Sport</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/brisbane/" class="link-secondary">Brisbane</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-06-22-tea-experts-are-horrified-its-truepeople-dont-know-how-to-boil-water/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Tea Experts Are Horrified — It&#39;s True, People Don&#39;t Know How to Boil Water”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-06-22">22 Jun 1954</time>
+        </p>
+
+        <p>Wandering into London&#39;s Tea Bureau, Dunstan is taught the correct way to brew tea — and discovers that Queenslanders, who drink more tea than anyone else in Australia, are just as bad at making it as the British.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-06-22-tea-experts-are-horrified-its-truepeople-dont-know-how-to-boil-water/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/food-and-drink/" class="link-secondary">Food and Drink</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-07-03-wimbledon-theres-something-about-the-atmosphere/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Wimbledon — There&#39;s Something About the Atmosphere”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-07-03">03 Jul 1954</time>
+        </p>
+
+        <p>Dunstan surveys the history, atmosphere and social rituals of Wimbledon as the 1954 championship concludes — from Lew Hoad&#39;s shock loss to the Royal Box etiquette, the fleet of limousines, and the origins of the game in 1874 as &quot;Sphairistike.&quot;</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-07-03-wimbledon-theres-something-about-the-atmosphere/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/tennis/" class="link-secondary">Tennis</a>,
+              
+              <a href="/topic/wimbledon/" class="link-secondary">Wimbledon</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/lew-hoad/" class="link-secondary">Lew Hoad</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-08-11-his-war-dance-worried-the-englishmen/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“His &#39;War Dance&#39; Worried the Englishmen”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-08-11">11 Aug 1954</time>
+        </p>
+
+        <p>Dunstan reviews Ray Lindwall&#39;s book &quot;Flying Stumps&quot; ahead of the English cricket team&#39;s tour of Australia — examining Lindwall&#39;s pre-bowling ritual that unnerved English batsmen, his famous note from Bill Johnston, and his views on Fred Trueman and the upcoming Ashes series.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-08-11-his-war-dance-worried-the-englishmen/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/ray-lindwall/" class="link-secondary">Ray Lindwall</a>,
+              
+              <a href="/topic/fred-trueman/" class="link-secondary">Fred Trueman</a>,
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-08-26-were-the-old-comedy-films-really-funny-you-could-never-throw-pies-at-a/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Were the Old Comedy Films Really Funny? You Could Never Throw Pies at a &#39;Young&#39; Girl”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-08-26">26 Aug 1954</time>
+        </p>
+
+        <p>Reviewing John Montgomery&#39;s book &quot;Comedy Films,&quot; Dunstan revisits the golden age of silent comedy — the Keystone Cops, Buster Keaton, Fatty Arbuckle and Charlie Chaplin — and asks whether the films were genuinely funny or just remembered fondly.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-08-26-were-the-old-comedy-films-really-funny-you-could-never-throw-pies-at-a/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cinema/" class="link-secondary">Cinema</a>,
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>,
+              
+              <a href="/topic/history/" class="link-secondary">History</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-09-14-emotion-is-good-for/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“&#39;Emotion Is Good for You,&#39; Says Mr Emotion”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-09-14">14 Sep 1954</time>
+        </p>
+
+        <p>Ahead of Johnnie Ray&#39;s Australian tour, Dunstan recalls seeing &quot;Mr Emotion&quot; perform at the Paramount Theatre in New York in 1952 — the screaming fans, the tears, the floor-pounding finale — and reports the alarming rumour that he now wants to play things straight.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-09-14-emotion-is-good-for/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/music/" class="link-secondary">Music</a>,
+              
+              <a href="/topic/popular-culture/" class="link-secondary">Popular Culture</a>,
+              
+              <a href="/topic/johnnie-ray/" class="link-secondary">Johnnie Ray</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-09-22-they-prefer-old-bombs-to-blondes/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“They Prefer &#39;Old Bombs&#39; to Blondes”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-09-22">22 Sep 1954</time>
+        </p>
+
+        <p>Dunstan surveys the growing craze for vintage cars in Brisbane — from conservative Queenslanders who keep their old Fords running for 30 years to passionate enthusiasts who go into raptures over Bentleys — and profiles American chemist Dr Schlumbohm, who thinks modern car design is so wrong that we need to start all over again.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-09-22-they-prefer-old-bombs-to-blondes/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/motor-cars/" class="link-secondary">Motor Cars</a>,
+              
+              <a href="/topic/brisbane/" class="link-secondary">Brisbane</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>
+          </p>
+        
+      </div>
+    
       <div class="py-4 border-bottom">
         <a href="/articles/the-courier-mail/1982/1982-08-07-paradise-revisited/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Paradise revisited”</h3></a>
         <p class="text-muted small mb-2">Published

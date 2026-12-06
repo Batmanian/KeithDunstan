@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1951/1951-06-16-kaye-best-paid-buffoon.md

@@ -1,0 +1,1 @@
+../../../../vault/articles/the-courier-mail/1954/1954-07-03-wimbledon-theres-something-about-the-atmosphere.md

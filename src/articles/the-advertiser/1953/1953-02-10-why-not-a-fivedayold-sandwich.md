@@ -1,0 +1,1 @@
+../../../../vault/articles/the-advertiser/1953/1953-02-10-why-not-a-fivedayold-sandwich.md

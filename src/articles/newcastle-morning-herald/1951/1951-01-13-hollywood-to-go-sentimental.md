@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1951/1951-01-13-hollywood-to-go-sentimental.md

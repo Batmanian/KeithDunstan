@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1950/1950-04-22-movie-violence-draws-protests.md

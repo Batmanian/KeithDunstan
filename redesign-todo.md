@@ -443,6 +443,7 @@ This is intentionally the **second-last major redesign action**.
 ### Structural change
 
 - [ ] move Biography to **Keith → Biography**
+- [x] remove brief "Who was Keith Dunstan?" bio section from homepage
 - [ ] ensure the homepage no longer functions primarily as a biography
 - [ ] create redirects if the biography URL changes
 
@@ -506,6 +507,77 @@ For each selected topic:
 The digest should show how Keith returned to a subject over time and convert deep topical coverage into readable cultural history.
 
 It should not be only an automatically generated article list.
+
+---
+
+## 13. Transcribe remaining article scans
+
+The following publications have scan images in `src/trove-scans/` but no transcriptions. All are Keith Dunstan articles confirmed from the folder structure and dates.
+
+### The Advertiser (1950–1953) — 14 articles ✓ transcribed
+
+Early foreign-correspondence pieces filed from North America and the UK. All Keith's.
+
+- [x] `1950-09-30-canada-is-tourist-conscious`
+- [x] `1952-02-02-americans-dont-use-their-legs`
+- [x] `1952-03-29-parkomats-for-parking-problems`
+- [x] `1952-11-26-its-to-be-englands-best-christmas-since-1939-london-nov-25`
+- [x] `1953-01-27-new-abadans-on-british-oilfields-london-jan-26` *(OCR truncated — article text ends abruptly)*
+- [x] `1953-02-04-aftermath-in-three-flood-areas-london-feb-3`
+- [x] `1953-02-10-why-not-a-fivedayold-sandwich`
+- [x] `1953-02-16-first-australian-to-be-honored-in-st-pauls`
+- [x] `1953-02-28-hell-put-the-color-and-magic-into-the-coronation-route-a-minister-with`
+- [x] `1953-03-02-memorial-for-lost-airmen`
+- [x] `1953-03-19-boom-is-ending-on-the-clyde`
+- ~~`1953-03-21-points-from-letters-eve-bank`~~ — **not a Keith article**: a 'Points from Letters' readers' letters section; one letter mentions Keith's Glasgow article. Excluded from archive.
+- [x] `1953-03-24-where-the-lazy-man-is-best-soldier-cairngorm-mountains-inverness`
+- [x] `1953-04-04-the-bubble-gum-maestra-scores`
+- [x] `1953-11-14-dieting-craze-sweeping-two-countries`
+
+### The Courier-Mail (1951–1953) — ~36 images, multiple articles
+
+Foreign correspondence from the UK, Europe and Australia. All Keith's.
+
+- [ ] OCR and transcribe all articles in `src/trove-scans/the-courier-mail/`
+
+### The Herald (1953) — 33 articles ✓ transcribed
+
+UK foreign correspondence including sports reporting (Ashes 1953) and feature pieces. All Keith's.
+
+- [x] OCR and transcribe all articles in `src/trove-scans/the-herald/`
+
+### The Sun News Pictorial (1946–1953) — 19 articles ✓ transcribed
+
+Early career pieces from Melbourne and foreign correspondence. All Keith's.
+
+- [x] OCR and transcribe all articles in `src/trove-scans/the-sun-news-pictorial/`
+
+### Newcastle Morning Herald (1950–1953) — 88 articles ✓ transcribed
+
+Hollywood film column (1950–mid-1952) then UK foreign correspondence (mid-1952–1953). All Keith's.
+
+- [x] OCR and transcribe all articles in `src/trove-scans/newcastle-morning-herald-and-miners-advocate/`
+  - [x] 1950 — 26 articles (Hollywood film column, New York/Hollywood datelines)
+  - [x] 1951 — 32 articles (Hollywood film column)
+  - [x] 1952 — 26 articles (Hollywood column Jan–Aug, UK correspondence Sep–Dec)
+  - [x] 1953 — 4 articles (UK foreign correspondence, London dateline)
+
+### Home Beautiful (1949–1952) — 18 articles ✓ transcribed
+
+Feature articles on architecture and housing filed from North America. Already classified into `trove/output/home-beautiful/transcribed/` (18) and `rejected/` (18); vault fully populated in a prior session.
+
+- [x] Review folders to distinguish Keith's articles from non-article pages
+- [x] OCR and transcribe Keith's articles in `src/trove-scans/home-beautiful/`
+
+### Reader's Digest — 10 images (HEIC), 2 editions
+
+Physical book scans in `src/articles/readers-digest/scans/`. HEIC format — convert to JPEG before OCR.
+
+- [x] Identify which edition/article these are
+- [x] Convert HEIC to JPEG
+- [x] OCR and transcribe
+  - [x] Edition 1 (Dec 1974): `1974-12-01-how-to-enjoy-hot-christmases.md`
+  - [x] Edition 2 (Oct 1973): `1973/melbourne-v-sydney-the-love-hate-feud.md` (pages photographed sideways — rotated for OCR)
 
 ---
 

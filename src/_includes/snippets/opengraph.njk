@@ -54,3 +54,36 @@
 <meta property="article:tag" content="{{ tag }}">
 {%- endfor %}
 {%- endif %}
+{#- Schema.org JSON-LD — richer than OG for search engines and scholarly tools.
+    Article pages get NewsArticle; all other pages get WebSite only. #}
+{%- if ogType == "article" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": {{ (title or metadata.title) | dump | safe }},
+  "datePublished": "{{ page.date | htmlDateString }}",
+  "author": {
+    "@type": "Person",
+    "name": "{{ metadata.author }}"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Keith Dunstan Literary Estate",
+    "url": "{{ metadata.url }}"
+  },
+  "url": "{{ metadata.url }}{{ page.url }}"{% if summary or description %},
+  "description": {{ (summary or description) | dump | safe }}{% endif %}
+}
+</script>
+{%- else %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "{{ metadata.title }} Archive",
+  "url": "{{ metadata.url }}",
+  "description": {{ metadata.description | dump | safe }}
+}
+</script>
+{%- endif %}

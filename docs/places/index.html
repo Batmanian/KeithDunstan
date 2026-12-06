@@ -36,6 +36,15 @@
 <link rel="canonical" href="https://keithdunstan.org/places/">
 <meta name="geo.placename" content="Melbourne, Australia">
 <meta name="geo.region" content="AU-VIC">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Keith Dunstan Archive",
+  "url": "https://keithdunstan.org",
+  "description": "The collected literary works of Keith Dunstan OAM"
+}
+</script>
 
   <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
   <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
@@ -49,7 +58,6 @@
 <link rel="manifest" href="/img/site.webmanifest">
 <meta name="msapplication-TileColor" content="#da532c">
 <meta name="theme-color" content="#ffffff">
-<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
@@ -67,6 +75,8 @@
 
   <body>
 
+    <a href="#main-content" class="skip-link visually-hidden-focusable">Skip to main content</a>
+
     <nav class="navbar navbar-expand-lg navbar-light pt-0">
   <div class="container">
     <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
@@ -74,37 +84,20 @@
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item me-1 d-flex align-items-center">
-          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
-            <svg id="theme-toggle-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="4"></circle>
-              <line x1="12" y1="2" x2="12" y2="4"></line>
-              <line x1="12" y1="20" x2="12" y2="22"></line>
-              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
-              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
-              <line x1="2" y1="12" x2="4" y2="12"></line>
-              <line x1="20" y1="12" x2="22" y2="12"></line>
-              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
-              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
-            </svg>
-            <svg id="theme-toggle-moon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-            </svg>
-          </button>
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+
+        <!-- Read -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="readDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Read</a>
+          <ul class="dropdown-menu" aria-labelledby="readDropdown">
+            <li><a class="dropdown-item" href="/books/">Books</a></li>
+            <li><a class="dropdown-item" href="/articles/">Articles</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/timeline/">Timeline</a></li>
+          </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" aria-current="page" href="/">Home</a>
-        </li>
-    <li class="nav-item me-1">
-          <a class="nav-link" href="/articles">Articles</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/books">Books</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/timeline/">Timeline</a>
-        </li>
+
+        <!-- Explore -->
         <li class="nav-item dropdown me-1">
           <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
           <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
@@ -120,14 +113,48 @@
             <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
           </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/search.html">Search</a>
+
+        <!-- About -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">About</a>
+          <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+            <li><a class="dropdown-item" href="/keith/">Keith Dunstan</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/about/">About this archive</a></li>
+            <li><a class="dropdown-item" href="/editorial-principles/">Editorial principles</a></li>
+            <li><a class="dropdown-item" href="/licence/">Rights &amp; reuse</a></li>
+          </ul>
         </li>
 
+        <!-- Search icon -->
+        <li class="nav-item me-2">
+          <a class="nav-link" href="/search.html" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </a>
+        </li>
 
-       <!-- <li class="nav-item me-1">
-        <a class="nav-link" href="/blog">Sample Blog</a>
-        </li>-->
+        <!-- Dark mode toggle -->
+        <li class="nav-item d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
 
       </ul>
     </div>
@@ -144,7 +171,6 @@
     var themeColorMeta = document.querySelector('meta[name="theme-color"]');
 
     function applyIcons(theme) {
-      // Sun is shown in dark mode (click to go light); moon in light mode (click to go dark).
       sunIcon.style.display = theme === 'dark' ? '' : 'none';
       moonIcon.style.display = theme === 'dark' ? 'none' : '';
       if (themeColorMeta) {
@@ -164,9 +190,9 @@
 </script>
 
 
-    <main class="container py-vh-5">
+    <main id="main-content" class="container py-vh-5">
       <div class="row d-flex justify-content-center">
-        <div class="col-12 col-lg-10 col-xl-8 page-prose">
+        <div class="col-12 col-lg-10 col-xl-8">
           <header>
       <h1 class="h2 mb-2">Places</h1>
 </header>
@@ -174,6 +200,41 @@
 
 
 <p class="text-muted mb-4">224 places mentioned in Keith Dunstan's writing. Jump to a letter or scroll to browse.</p>
+<section class="mb-5 pb-4 border-bottom">
+  <h2 class="h5 mb-3">Most referenced</h2>
+  <div class="d-flex flex-wrap gap-2">
+      <a href="/topic/melbourne/" class="text-decoration-none">
+        <span class="fw-semibold">Melbourne</span><span class="text-muted small ms-1">(592)</span>
+      </a>
+      <a href="/topic/victoria/" class="text-decoration-none">
+        <span class="fw-semibold">Victoria</span><span class="text-muted small ms-1">(84)</span>
+      </a>
+      <a href="/topic/melbourne-cricket-ground/" class="text-decoration-none">
+        <span class="fw-semibold">Melbourne Cricket Ground</span><span class="text-muted small ms-1">(83)</span>
+      </a>
+      <a href="/topic/sydney/" class="text-decoration-none">
+        <span class="fw-semibold">Sydney</span><span class="text-muted small ms-1">(75)</span>
+      </a>
+      <a href="/topic/collins-street/" class="text-decoration-none">
+        <span class="fw-semibold">Collins Street</span><span class="text-muted small ms-1">(63)</span>
+      </a>
+      <a href="/topic/toorak/" class="text-decoration-none">
+        <span class="fw-semibold">Toorak</span><span class="text-muted small ms-1">(53)</span>
+      </a>
+      <a href="/topic/st-kilda/" class="text-decoration-none">
+        <span class="fw-semibold">St Kilda</span><span class="text-muted small ms-1">(50)</span>
+      </a>
+      <a href="/topic/london/" class="text-decoration-none">
+        <span class="fw-semibold">London</span><span class="text-muted small ms-1">(47)</span>
+      </a>
+      <a href="/topic/collingwood/" class="text-decoration-none">
+        <span class="fw-semibold">Collingwood</span><span class="text-muted small ms-1">(40)</span>
+      </a>
+      <a href="/topic/queensland/" class="text-decoration-none">
+        <span class="fw-semibold">Queensland</span><span class="text-muted small ms-1">(39)</span>
+      </a>
+  </div>
+</section>
 
 <nav class="mb-5" aria-label="Alphabetical index">
   <div class="d-flex flex-wrap gap-1">
@@ -362,7 +423,7 @@
     <dd class="text-muted mb-1 ms-0 small">Brighton is the bayside Melbourne suburb whose councillors were among the last to resist relaxed beach costume rules in the 1930s, one warning that some men in rolled-down tops looked &#39;like hairy monkeys&#39;.</dd>
 
   <dt class="mb-1 mt-4">
-    <a href="/topic/brisbane/" class="text-decoration-none fs-6 fw-semibold">Brisbane</a><span class="text-muted small ms-2">(26 articles)</span>
+    <a href="/topic/brisbane/" class="text-decoration-none fs-6 fw-semibold">Brisbane</a><span class="text-muted small ms-2">(31 articles)</span>
   </dt>
     <dd class="text-muted mb-1 ms-0 small">Brisbane is the Queensland capital where Keith Dunstan spent the mid-1950s as a columnist on the Courier-Mail after editor Colin Bednall recruited him from Melbourne, in what was then a slow-paced, sub-tropical city of half a million with a marked inferiority complex about the southern states.</dd>
 
@@ -399,7 +460,7 @@
     <dd class="text-muted mb-1 ms-0 small">Camberwell is the Melbourne middle-class suburb whose temperance character, shaped by the Coffee Palace promoter James Munro and his circle, was strong enough to deliver two of only three Victorian Local Option districts that voted for total prohibition in 1920 and stayed dry until after the Second World War.</dd>
 
   <dt class="mb-1 mt-4">
-    <a href="/topic/canberra/" class="text-decoration-none fs-6 fw-semibold">Canberra</a><span class="text-muted small ms-2">(23 articles)</span>
+    <a href="/topic/canberra/" class="text-decoration-none fs-6 fw-semibold">Canberra</a><span class="text-muted small ms-2">(24 articles)</span>
   </dt>
     <dd class="text-muted mb-1 ms-0 small">Canberra is Australia&#39;s purpose-built national capital, whose founding King O&#39;Malley championed with fruit-cake oratory and which Keith Dunstan visited on assignment during Royal Tours, complete with buildings painted only on the side the Queen would see.</dd>
 
@@ -644,7 +705,7 @@
     <dd class="text-muted mb-1 ms-0 small">The Hawthorn Bridge carries Bridge Road across the Yarra, the end of Melbourne&#39;s first cable tram line in 1885.</dd>
 
   <dt class="mb-1 mt-4">
-    <a href="/topic/hayman-island/" class="text-decoration-none fs-6 fw-semibold">Hayman Island</a><span class="text-muted small ms-2">(1 article)</span>
+    <a href="/topic/hayman-island/" class="text-decoration-none fs-6 fw-semibold">Hayman Island</a>
   </dt>
     <dd class="text-muted mb-1 ms-0 small">Hayman Island is a resort island on the Great Barrier Reef off the Queensland coast, whose sheltered waters and surrounding uninhabited islands Keith Dunstan held up as the setting for the ideal Australian Christmas, spent on a two-masted yacht, diving for oysters and barbecuing coral trout on a driftwood fire.</dd>
 
@@ -654,12 +715,12 @@
     <dd class="text-muted mb-1 ms-0 small">Heidelberg is the north-eastern Melbourne district on the Yarra, badly damaged in the flood of 1844 and later home to the Heidelberg School of painters.</dd>
 
   <dt class="mb-1 mt-4">
-    <a href="/topic/hobart/" class="text-decoration-none fs-6 fw-semibold">Hobart</a><span class="text-muted small ms-2">(7 articles)</span>
+    <a href="/topic/hobart/" class="text-decoration-none fs-6 fw-semibold">Hobart</a><span class="text-muted small ms-2">(8 articles)</span>
   </dt>
     <dd class="text-muted mb-1 ms-0 small">Hobart is Tasmania&#39;s capital, which Keith Dunstan ranked hour by sunless hour against Melbourne in a tongue-in-cheek contest to see which city could market itself as Australia&#39;s premier destination for pale skin.</dd>
 
   <dt class="mb-1 mt-4">
-    <a href="/topic/hong-kong/" class="text-decoration-none fs-6 fw-semibold">Hong Kong</a><span class="text-muted small ms-2">(3 articles)</span>
+    <a href="/topic/hong-kong/" class="text-decoration-none fs-6 fw-semibold">Hong Kong</a><span class="text-muted small ms-2">(4 articles)</span>
   </dt>
     <dd class="text-muted mb-1 ms-0 small">Hong Kong was the British colony on the South China coast occupied by Japan from Christmas Day 1941 until August 1945, which Keith Dunstan found in early 1946 to be one big black market, glittering at night and stripped bare by the looting of the occupation years.</dd>
 
@@ -681,7 +742,7 @@
     <dl>
 
   <dt class="mb-1 mt-4">
-    <a href="/topic/japan/" class="text-decoration-none fs-6 fw-semibold">Japan</a><span class="text-muted small ms-2">(5 articles)</span>
+    <a href="/topic/japan/" class="text-decoration-none fs-6 fw-semibold">Japan</a><span class="text-muted small ms-2">(6 articles)</span>
   </dt>
     <dd class="text-muted mb-1 ms-0 small">Japan was the rising Pacific power whose protests over the White Australia policy the British government was anxious to soothe in 1901.</dd>
 
@@ -780,7 +841,7 @@
     <dd class="text-muted mb-1 ms-0 small">Little Lonsdale Street is a narrow lane running through the Melbourne CBD parallel to Lonsdale Street, which Keith Dunstan invoked as a colour reference for tourists wanting to see the city&#39;s seedier side.</dd>
 
   <dt class="mb-1 mt-4">
-    <a href="/topic/london/" class="text-decoration-none fs-6 fw-semibold">London</a><span class="text-muted small ms-2">(10 articles)</span>
+    <a href="/topic/london/" class="text-decoration-none fs-6 fw-semibold">London</a><span class="text-muted small ms-2">(47 articles)</span>
   </dt>
     <dd class="text-muted mb-1 ms-0 small">London is the British capital.</dd>
 
@@ -827,7 +888,7 @@
     <dd class="text-muted mb-1 ms-0 small">Mawson Station is Australia&#39;s oldest Antarctic research base, established in 1954 on the Mac. Robertson Land coast, whose isolated garrison Keith Dunstan contacted one Christmas to find the officer-in-charge playing golf on an all-ice course, drinking six bottles of champagne between twenty-five men, and reporting the sun had not set since November.</dd>
 
   <dt class="mb-1 mt-4">
-    <a href="/topic/melbourne/" class="text-decoration-none fs-6 fw-semibold">Melbourne</a><span class="text-muted small ms-2">(586 articles)</span>
+    <a href="/topic/melbourne/" class="text-decoration-none fs-6 fw-semibold">Melbourne</a><span class="text-muted small ms-2">(592 articles)</span>
   </dt>
     <dd class="text-muted mb-1 ms-0 small">Melbourne is the Victorian capital and the city Keith Dunstan spent his career chronicling, from its football-mad suburbs and blue-blooded Toorak drawing rooms to its vanishing pubs and theatres, in a body of Bulletin, Sun and Herald writing that amounts to an intimate social history of the city across six decades.</dd>
 
@@ -872,7 +933,7 @@
     <dd class="text-muted mb-1 ms-0 small">Moorabbin was the booming, sandy bayside suburb, its aboriginal name meaning &#39;mother&#39;s milk&#39;, that St Kilda Football Club proposed moving to in 1965, a shift that threatened to strip the century-old St Kilda name from league football and provoked a VFA power struggle over the vacated ground.</dd>
 
   <dt class="mb-1 mt-4">
-    <a href="/topic/mornington-peninsula/" class="text-decoration-none fs-6 fw-semibold">Mornington Peninsula</a><span class="text-muted small ms-2">(9 articles)</span>
+    <a href="/topic/mornington-peninsula/" class="text-decoration-none fs-6 fw-semibold">Mornington Peninsula</a><span class="text-muted small ms-2">(10 articles)</span>
   </dt>
     <dd class="text-muted mb-1 ms-0 small">The Mornington Peninsula is the broad peninsula south-east of Melbourne enclosing Port Phillip Bay&#39;s eastern shore, whose beaches, fishing grounds and scallop beds feature in Keith Dunstan&#39;s writing from the 1960s seafood boom to his own later vineyard.</dd>
 
@@ -899,7 +960,7 @@
     <dl>
 
   <dt class="mb-1 mt-4">
-    <a href="/topic/new-south-wales/" class="text-decoration-none fs-6 fw-semibold">New South Wales</a><span class="text-muted small ms-2">(32 articles)</span>
+    <a href="/topic/new-south-wales/" class="text-decoration-none fs-6 fw-semibold">New South Wales</a><span class="text-muted small ms-2">(33 articles)</span>
   </dt>
     <dd class="text-muted mb-1 ms-0 small">New South Wales is Australia&#39;s oldest and most populous state, whose old rivalry with Victoria over everything from air routes to beer supply Keith Dunstan mined for comedy throughout his Bulletin column, most explicitly in his tongue-in-cheek 1962 peace plan for &#39;NSW-Vic co-existence&#39;.</dd>
 
@@ -995,7 +1056,7 @@
     <dl>
 
   <dt class="mb-1 mt-4">
-    <a href="/topic/queensland/" class="text-decoration-none fs-6 fw-semibold">Queensland</a><span class="text-muted small ms-2">(31 articles)</span>
+    <a href="/topic/queensland/" class="text-decoration-none fs-6 fw-semibold">Queensland</a><span class="text-muted small ms-2">(39 articles)</span>
   </dt></dl>
     <h2 id="letter-R" class="h4 mt-5 mb-3 border-bottom pb-2">R</h2>
     <dl>
@@ -1048,7 +1109,7 @@
     <dl>
 
   <dt class="mb-1 mt-4">
-    <a href="/topic/san-francisco/" class="text-decoration-none fs-6 fw-semibold">San Francisco</a><span class="text-muted small ms-2">(5 articles)</span>
+    <a href="/topic/san-francisco/" class="text-decoration-none fs-6 fw-semibold">San Francisco</a><span class="text-muted small ms-2">(6 articles)</span>
   </dt>
     <dd class="text-muted mb-1 ms-0 small">San Francisco is the American city where Andrew Smith Hallidie built the first cable tramway in 1873.</dd>
 
@@ -1219,7 +1280,7 @@
     <dd class="text-muted mb-1 ms-0 small">The Tasman Peninsula is in south-eastern Tasmania, home of the Port Arthur penal settlement, where Governor Arthur hoped to drive the island&#39;s Aboriginal people in 1830.</dd>
 
   <dt class="mb-1 mt-4">
-    <a href="/topic/tasmania/" class="text-decoration-none fs-6 fw-semibold">Tasmania</a><span class="text-muted small ms-2">(19 articles)</span>
+    <a href="/topic/tasmania/" class="text-decoration-none fs-6 fw-semibold">Tasmania</a><span class="text-muted small ms-2">(20 articles)</span>
   </dt>
     <dd class="text-muted mb-1 ms-0 small">Tasmania is Australia&#39;s island state, separated from Victoria by Bass Strait, whose established scallop industry in the D&#39;Entrecasteaux Channel found itself in direct rivalry with Port Phillip Bay&#39;s booming new Victorian scallop fleet in 1964.</dd>
 
@@ -1276,14 +1337,14 @@
     <dl>
 
   <dt class="mb-1 mt-4">
-    <a href="/topic/united-states/" class="text-decoration-none fs-6 fw-semibold">United States</a><span class="text-muted small ms-2">(2 articles)</span>
+    <a href="/topic/united-states/" class="text-decoration-none fs-6 fw-semibold">United States</a><span class="text-muted small ms-2">(4 articles)</span>
   </dt>
     <dd class="text-muted mb-1 ms-0 small">The United States supplied Keith Dunstan with two very different tours of duty, a newlywed posting as a correspondent in the early 1950s and, decades later, source material for his cycling memoirs, essays and cultural comparisons.</dd></dl>
     <h2 id="letter-V" class="h4 mt-5 mb-3 border-bottom pb-2">V</h2>
     <dl>
 
   <dt class="mb-1 mt-4">
-    <a href="/topic/victoria/" class="text-decoration-none fs-6 fw-semibold">Victoria</a><span class="text-muted small ms-2">(82 articles)</span>
+    <a href="/topic/victoria/" class="text-decoration-none fs-6 fw-semibold">Victoria</a><span class="text-muted small ms-2">(84 articles)</span>
   </dt>
     <dd class="text-muted mb-1 ms-0 small">Victoria is the Australian state whose capital, Melbourne, Keith Dunstan spent his career writing about, from its wartime-vintage six o&#39;clock liquor laws to its enduring rivalry with New South Wales over everything from beer supply to air routes.</dd></dl>
     <h2 id="letter-W" class="h4 mt-5 mb-3 border-bottom pb-2">W</h2>

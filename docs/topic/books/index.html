@@ -1,0 +1,542 @@
+<!doctype html>
+<html class="h-100" lang="en">
+
+  <head>
+      <script>
+    // Runs synchronously, before first paint, to avoid a flash of the wrong
+    // theme. Toggle click handling lives in snippets/navbar.njk.
+    (function () {
+      var stored = localStorage.getItem('theme');
+      var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-bs-theme', theme);
+    })();
+  </script>
+  <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Topic: Books</title>
+<meta name="title" content="Topic: Books">
+<meta name="author" content="Keith Dunstan">
+<meta name="description" content="The collected literary works of Keith Dunstan OAM">
+<meta name="generator" content="11straps">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://keithdunstan.org/topic/books/">
+<meta property="og:site_name" content="Keith Dunstan">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="Topic: Books">
+<meta property="og:description" content="The collected literary works of Keith Dunstan OAM">
+<meta property="og:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta property="og:image:alt" content="Topic: Books">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://keithdunstan.org/topic/books/">
+<meta name="twitter:title" content="Topic: Books">
+<meta name="twitter:description" content="The collected literary works of Keith Dunstan OAM">
+<meta name="twitter:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta name="twitter:image:alt" content="Topic: Books">
+<link rel="canonical" href="https://keithdunstan.org/topic/books/">
+<meta name="geo.placename" content="Melbourne, Australia">
+<meta name="geo.region" content="AU-VIC">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Keith Dunstan Archive",
+  "url": "https://keithdunstan.org",
+  "description": "The collected literary works of Keith Dunstan OAM"
+}
+</script>
+
+  <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
+  <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
+  <meta name="HandheldFriendly" content="true"/>
+
+
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+<link rel="manifest" href="/img/site.webmanifest">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-138874430-2');
+</script>
+  <!-- Global site tag (gtag.js) - Google Analytics end-->
+  <link rel="stylesheet" href="/css/theme.min.css">
+
+  </head>
+
+  <body>
+
+    <a href="#main-content" class="skip-link visually-hidden-focusable">Skip to main content</a>
+
+    <nav class="navbar navbar-expand-lg navbar-light pt-0">
+  <div class="container">
+    <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+
+        <!-- Read -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="readDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Read</a>
+          <ul class="dropdown-menu" aria-labelledby="readDropdown">
+            <li><a class="dropdown-item" href="/books/">Books</a></li>
+            <li><a class="dropdown-item" href="/articles/">Articles</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/timeline/">Timeline</a></li>
+          </ul>
+        </li>
+
+        <!-- Explore -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
+          <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
+            <li><a class="dropdown-item" href="/themes/">Themes</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/people/">People</a></li>
+            <li><a class="dropdown-item" href="/places/">Places</a></li>
+            <li><a class="dropdown-item" href="/organisations/">Organisations</a></li>
+            <li><a class="dropdown-item" href="/events/">Events</a></li>
+            <li><a class="dropdown-item" href="/publications/">Publications</a></li>
+            <li><a class="dropdown-item" href="/subjects/">Subjects</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
+          </ul>
+        </li>
+
+        <!-- About -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">About</a>
+          <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+            <li><a class="dropdown-item" href="/keith/">Keith Dunstan</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/about/">About this archive</a></li>
+            <li><a class="dropdown-item" href="/editorial-principles/">Editorial principles</a></li>
+            <li><a class="dropdown-item" href="/licence/">Rights &amp; reuse</a></li>
+          </ul>
+        </li>
+
+        <!-- Search icon -->
+        <li class="nav-item me-2">
+          <a class="nav-link" href="/search.html" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </a>
+        </li>
+
+        <!-- Dark mode toggle -->
+        <li class="nav-item d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var toggle = document.getElementById('theme-toggle');
+    var sunIcon = document.getElementById('theme-toggle-sun');
+    var moonIcon = document.getElementById('theme-toggle-moon');
+    if (!toggle || !sunIcon || !moonIcon) return;
+
+    var themeColorMeta = document.querySelector('meta[name="theme-color"]');
+
+    function applyIcons(theme) {
+      sunIcon.style.display = theme === 'dark' ? '' : 'none';
+      moonIcon.style.display = theme === 'dark' ? 'none' : '';
+      if (themeColorMeta) {
+        themeColorMeta.setAttribute('content', theme === 'dark' ? '#212529' : '#ffffff');
+      }
+    }
+
+    applyIcons(document.documentElement.getAttribute('data-bs-theme') || 'light');
+
+    toggle.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-bs-theme', next);
+      localStorage.setItem('theme', next);
+      applyIcons(next);
+    });
+  });
+</script>
+
+
+    <main id="main-content" class="container py-vh-5">
+      <div class="row d-flex justify-content-center">
+        <div class="col-12 col-lg-10 col-xl-8">
+          <header>
+      <h1 class="h2 mb-2">Topic: Books</h1>
+</header>
+
+
+  
+  
+  
+  <p class="text-muted mb-1">9 items include the topic of Books.</p>
+  <p class="fst-italic text-muted mb-5"></p>
+  <div class="row d-flex justify-content-center">
+  <div class="col-12">
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1952/1952-10-07-athletics-is-no-way-to-slim-reviewed-by-keith-dunstan-in-london/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Athletics Is No Way to Slim”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-10-07">07 Oct 1952</time>
+        </p>
+
+        <p>Keith Dunstan reviews Sir Adolphe Abrahams&#39; book Fitness for the Average Man, in which the British Olympic medical adviser of 40 years debunks popular myths about sport, diet, alcohol, smoking, and the effect of exercise on weight loss.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1952/1952-10-07-athletics-is-no-way-to-slim-reviewed-by-keith-dunstan-in-london/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>,
+              
+              <a href="/topic/athletics/" class="link-secondary">Athletics</a>,
+              
+              <a href="/topic/health/" class="link-secondary">Health</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1953/1953-06-27-no-palate-for-our-water/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“No Palate for Our Water”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-06-27">27 Jun 1953</time>
+        </p>
+
+        <p>From London, Keith Dunstan reports on a Sotheby&#39;s sale of rare Australian books collected by Britain&#39;s Minister for Works, drawing out the colourful impressions of Victorian-era visitors — including Anthony Trollope&#39;s sharp observations about Melbourne&#39;s self-promotion and his distaste for the Yarra&#39;s water.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1953/1953-06-27-no-palate-for-our-water/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
+              
+              <a href="/topic/history/" class="link-secondary">History</a>,
+              
+              <a href="/topic/anthony-trollope/" class="link-secondary">Anthony Trollope</a>,
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>,
+              
+              <a href="/topic/victoria/" class="link-secondary">Victoria</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-01-14-an-englishman-looks-at-england-britains-only-chancean-export-trade-in/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“An Englishman Looks at England — &#39;Britain&#39;s Only Chance: an Export Trade in Humans&#39;”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-01-14">14 Jan 1954</time>
+        </p>
+
+        <p>Dunstan reviews physicist Fred Hoyle&#39;s alarming book &quot;A Decade of Decision,&quot; which argues that Britain can only escape economic collapse by exporting 30 million of its population to the dominions — with seven million destined for Australia.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-01-14-an-englishman-looks-at-england-britains-only-chancean-export-trade-in/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/economics/" class="link-secondary">Economics</a>,
+              
+              <a href="/topic/immigration/" class="link-secondary">Immigration</a>,
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-05-12-during-the-last-test-series-bill-johnston-sent-a-note-to-the-bowler/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“During the Last Test Series, Bill Johnston Sent a Note to the Bowler”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-05-12">12 May 1954</time>
+        </p>
+
+        <p>Dunstan reviews Jack Fingleton&#39;s &quot;The Ashes Crown the Year&quot; — a book about the 1953 Australian tour of England — including the famous story of Bill Johnston&#39;s note preserving his miraculous batting average, and Fingleton&#39;s pessimistic assessment of Australian cricket&#39;s future.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-05-12-during-the-last-test-series-bill-johnston-sent-a-note-to-the-bowler/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/bill-johnston/" class="link-secondary">Bill Johnston</a>,
+              
+              <a href="/topic/jack-fingleton/" class="link-secondary">Jack Fingleton</a>,
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-08-11-his-war-dance-worried-the-englishmen/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“His &#39;War Dance&#39; Worried the Englishmen”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-08-11">11 Aug 1954</time>
+        </p>
+
+        <p>Dunstan reviews Ray Lindwall&#39;s book &quot;Flying Stumps&quot; ahead of the English cricket team&#39;s tour of Australia — examining Lindwall&#39;s pre-bowling ritual that unnerved English batsmen, his famous note from Bill Johnston, and his views on Fred Trueman and the upcoming Ashes series.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-08-11-his-war-dance-worried-the-englishmen/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/ray-lindwall/" class="link-secondary">Ray Lindwall</a>,
+              
+              <a href="/topic/fred-trueman/" class="link-secondary">Fred Trueman</a>,
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-08-26-were-the-old-comedy-films-really-funny-you-could-never-throw-pies-at-a/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Were the Old Comedy Films Really Funny? You Could Never Throw Pies at a &#39;Young&#39; Girl”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-08-26">26 Aug 1954</time>
+        </p>
+
+        <p>Reviewing John Montgomery&#39;s book &quot;Comedy Films,&quot; Dunstan revisits the golden age of silent comedy — the Keystone Cops, Buster Keaton, Fatty Arbuckle and Charlie Chaplin — and asks whether the films were genuinely funny or just remembered fondly.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-08-26-were-the-old-comedy-films-really-funny-you-could-never-throw-pies-at-a/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cinema/" class="link-secondary">Cinema</a>,
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>,
+              
+              <a href="/topic/history/" class="link-secondary">History</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/bulletin/1977/1977-01-29-books-on-the-money-but-very-seldom-in-it/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“On the money, but very seldom in it”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1977-01-29">29 Jan 1977</time>
+        </p>
+
+        <p>A review of Ward McNally&#39;s biography of Charles Kingsford-Smith, finding it a warmly admiring portrait but too eager to defend its subject, the aviator who was given stingy treatment by both governments and the public despite his heroic achievements, and whose career was largely a series of frustrations.</p>
+
+        <a href="/articles/bulletin/1977/1977-01-29-books-on-the-money-but-very-seldom-in-it/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/charles-kingsford-smith/" class="link-secondary">Charles Kingsford Smith</a>,
+              
+              <a href="/topic/ward-mcnally/" class="link-secondary">Ward McNally</a>,
+              
+              <a href="/topic/aviation/" class="link-secondary">Aviation</a>,
+              
+              <a href="/topic/biography/" class="link-secondary">biography</a>,
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/bulletin/1984/1984-11-13-cricket-as-the-game-is-written/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Cricket as the game is written”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1984-11-13">13 Nov 1984</time>
+        </p>
+
+        <p>A review of Bat and Pad, compiled by Pat Mullins and Philip Derriman (Oxford University Press, $25), a collection of writings on Australian cricket from 1804 to 1984 with a foreword by Bob Hawke. Neville Cardus described Bradman reeling off runs while &quot;Woodfull was as much taken for granted as Kreisler&#39;s accompanist,&quot; and a 1838 Sydney match produced the complaint about &quot;low slang and insulting remarks.&quot; A Bob Menzies courtroom anecdote on the cricketophile judge is the book&#39;s high point.</p>
+
+        <a href="/articles/bulletin/1984/1984-11-13-cricket-as-the-game-is-written/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>,
+              
+              <a href="/topic/book-review/" class="link-secondary">book review</a>,
+              
+              <a href="/topic/australian-culture/" class="link-secondary">Australian culture</a>,
+              
+              <a href="/topic/history/" class="link-secondary">History</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/bulletin/1984/1984-11-20-batmans-melbourne-the-full-bottle-on-australian-wine/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The full bottle on Australian wine”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1984-11-20">20 Nov 1984</time>
+        </p>
+
+        <p>Len Evans launched the third edition of his Complete Book of Australian Wine (Lansdowne, $39.95, 791 pages) at the Windsor Hotel, delivering a winemaker&#39;s tasting note on himself (&quot;Vintage 1930 ... excessively full in body ... inclined on opening to salacity&quot;) before warning that only 3–5 percent of Australian wine is quality and that the federal government&#39;s &quot;silvertails&quot; tax policy, 10 cents on a cask, $1.50 on a bottle, was pushing small Victorian makers to the verge of bankruptcy.</p>
+
+        <a href="/articles/bulletin/1984/1984-11-20-batmans-melbourne-the-full-bottle-on-australian-wine/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
+              
+              <a href="/topic/wine/" class="link-secondary">Wine</a>,
+              
+              <a href="/topic/len-evans/" class="link-secondary">Len Evans</a>,
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>,
+              
+              <a href="/topic/australian-wine-industry/" class="link-secondary">Australian wine industry</a>
+          </p>
+        
+      </div>
+    
+  </div>
+</div>
+
+
+  <br>
+  <p>See <a href="/topics/">all topics</a> or browse by <a href="/people/">People</a>, <a href="/places/">Places</a>, <a href="/organisations/">Organisations</a>, <a href="/events/">Events</a>, <a href="/publications/">Publications</a> and <a href="/subjects/">Subjects</a>.</p>
+
+
+
+
+        </div>
+      </div>
+    </main>
+
+    <footer class="container">
+      <div class="row border-top py-5">
+  <div class="col-12">
+    <p class="text-center text-muted">
+      <img src="/img/keith.png" alt="Image of Keith Dunstan" width="60" height="60" class="mt-1 me-3 rounded-circle mb-3">
+      <br><strong class="d-block mb-1">Published by the Keith Dunstan Literary Estate</strong>
+      <small>Keith Dunstan Archive &mdash; a digital edition of the collected journalism and books of Keith Dunstan OAM</small>
+      <br><br>
+      <small>
+        <a href="/about/" class="link-secondary">About this archive</a>
+        &ensp;&middot;&ensp;
+        <a href="/licence/" class="link-secondary">Rights &amp; reuse</a>
+      </small>
+      <br><br>
+      <small>&copy; Literary Estate of Keith Dunstan. Works by Keith Dunstan are published under a <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license" class="link-secondary">Creative Commons Attribution&ndash;NonCommercial&ndash;NoDerivatives 4.0 International Licence</a>.</small>
+    </p>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const yearElement = document.getElementById('copyright-year');
+    if (yearElement) {
+      const currentYear = new Date().getFullYear();
+      yearElement.textContent = '1962-' + currentYear;
+    }
+  });
+</script>
+<script>
+  // Site-wide link behaviour: external links open in a new tab, internal
+  // links stay in the current tab. Runs on every rendered anchor rather than
+  // requiring target="_blank" to be hand-added to templates and the ~170
+  // markdown content files (including the Trove source link appended to
+  // every transcribed article), so new content gets correct behaviour
+  // automatically.
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href]').forEach(function (link) {
+      const href = link.getAttribute('href');
+      if (!href || href.charAt(0) === '#' || /^(mailto|tel|javascript):/i.test(href)) {
+        return;
+      }
+      let url;
+      try {
+        url = new URL(href, window.location.href);
+      } catch (e) {
+        return;
+      }
+      if (url.hostname && url.hostname !== window.location.hostname) {
+        link.setAttribute('target', '_blank');
+        const rel = new Set((link.getAttribute('rel') || '').split(/\s+/).filter(Boolean));
+        rel.add('noopener');
+        link.setAttribute('rel', Array.from(rel).join(' '));
+      } else {
+        link.removeAttribute('target');
+      }
+    });
+  });
+</script>
+<script src="/js/bootstrap.bundle.min.js"></script>
+
+    </footer>
+
+  </body>
+
+</html>

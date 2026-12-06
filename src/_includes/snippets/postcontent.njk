@@ -7,6 +7,12 @@
       <meta data-pagefind-meta="date" content="{{ page.date | htmlDateString }}">
       <meta data-pagefind-meta="publication[content]" content="{{ publication }}">
 
+      <!-- Pagefind filters — hidden from visual display -->
+      {%- set yearStr = page.date | htmlDateString %}
+      {%- set decade = yearStr[0] + yearStr[1] + yearStr[2] + "0s" %}
+      <span data-pagefind-filter="publication" hidden aria-hidden="true">{{ publication }}</span>
+      <span data-pagefind-filter="decade" hidden aria-hidden="true">{{ decade }}</span>
+
       <header class="mb-5">
 
         <!-- Publication + column context (archival edition header) -->

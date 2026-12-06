@@ -1,0 +1,1 @@
+../../../../vault/articles/the-advertiser/1952/1952-03-29-parkomats-for-parking-problems.md

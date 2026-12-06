@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1950/1950-07-22-gloria-swanson-bees-knees.md

@@ -81,6 +81,11 @@ blockquote {
     justify-content: center;
 }
 
+@media (prefers-reduced-motion: reduce) {
+    .topic-jump-link { transition: none; }
+    .topic-jump-highlight { transition: none; }
+}
+
 @include media-breakpoint-down(lg) {
     .navbar-collapse {
         background-color: var(--bs-tertiary-bg);

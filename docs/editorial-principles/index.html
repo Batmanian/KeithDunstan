@@ -1,0 +1,326 @@
+<!doctype html>
+<html class="h-100" lang="en">
+
+  <head>
+      <script>
+    // Runs synchronously, before first paint, to avoid a flash of the wrong
+    // theme. Toggle click handling lives in snippets/navbar.njk.
+    (function () {
+      var stored = localStorage.getItem('theme');
+      var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-bs-theme', theme);
+    })();
+  </script>
+  <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editorial principles</title>
+<meta name="title" content="Editorial principles">
+<meta name="author" content="Keith Dunstan">
+<meta name="description" content="How the Keith Dunstan Archive selects, transcribes, edits, dates and indexes material — and what to do if you find an error.">
+<meta name="generator" content="11straps">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://keithdunstan.org/editorial-principles/">
+<meta property="og:site_name" content="Keith Dunstan">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="Editorial principles">
+<meta property="og:description" content="How the Keith Dunstan Archive selects, transcribes, edits, dates and indexes material — and what to do if you find an error.">
+<meta property="og:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta property="og:image:alt" content="Editorial principles">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://keithdunstan.org/editorial-principles/">
+<meta name="twitter:title" content="Editorial principles">
+<meta name="twitter:description" content="How the Keith Dunstan Archive selects, transcribes, edits, dates and indexes material — and what to do if you find an error.">
+<meta name="twitter:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta name="twitter:image:alt" content="Editorial principles">
+<link rel="canonical" href="https://keithdunstan.org/editorial-principles/">
+<meta name="geo.placename" content="Melbourne, Australia">
+<meta name="geo.region" content="AU-VIC">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Keith Dunstan Archive",
+  "url": "https://keithdunstan.org",
+  "description": "The collected literary works of Keith Dunstan OAM"
+}
+</script>
+
+  <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
+  <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
+  <meta name="HandheldFriendly" content="true"/>
+
+
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+<link rel="manifest" href="/img/site.webmanifest">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-138874430-2');
+</script>
+  <!-- Global site tag (gtag.js) - Google Analytics end-->
+  <link rel="stylesheet" href="/css/theme.min.css">
+
+  </head>
+
+  <body>
+
+    <a href="#main-content" class="skip-link visually-hidden-focusable">Skip to main content</a>
+
+    <nav class="navbar navbar-expand-lg navbar-light pt-0">
+  <div class="container">
+    <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+
+        <!-- Read -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="readDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Read</a>
+          <ul class="dropdown-menu" aria-labelledby="readDropdown">
+            <li><a class="dropdown-item" href="/books/">Books</a></li>
+            <li><a class="dropdown-item" href="/articles/">Articles</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/timeline/">Timeline</a></li>
+          </ul>
+        </li>
+
+        <!-- Explore -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
+          <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
+            <li><a class="dropdown-item" href="/themes/">Themes</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/people/">People</a></li>
+            <li><a class="dropdown-item" href="/places/">Places</a></li>
+            <li><a class="dropdown-item" href="/organisations/">Organisations</a></li>
+            <li><a class="dropdown-item" href="/events/">Events</a></li>
+            <li><a class="dropdown-item" href="/publications/">Publications</a></li>
+            <li><a class="dropdown-item" href="/subjects/">Subjects</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
+          </ul>
+        </li>
+
+        <!-- About -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">About</a>
+          <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+            <li><a class="dropdown-item" href="/keith/">Keith Dunstan</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/about/">About this archive</a></li>
+            <li><a class="dropdown-item" href="/editorial-principles/">Editorial principles</a></li>
+            <li><a class="dropdown-item" href="/licence/">Rights &amp; reuse</a></li>
+          </ul>
+        </li>
+
+        <!-- Search icon -->
+        <li class="nav-item me-2">
+          <a class="nav-link" href="/search.html" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </a>
+        </li>
+
+        <!-- Dark mode toggle -->
+        <li class="nav-item d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var toggle = document.getElementById('theme-toggle');
+    var sunIcon = document.getElementById('theme-toggle-sun');
+    var moonIcon = document.getElementById('theme-toggle-moon');
+    if (!toggle || !sunIcon || !moonIcon) return;
+
+    var themeColorMeta = document.querySelector('meta[name="theme-color"]');
+
+    function applyIcons(theme) {
+      sunIcon.style.display = theme === 'dark' ? '' : 'none';
+      moonIcon.style.display = theme === 'dark' ? 'none' : '';
+      if (themeColorMeta) {
+        themeColorMeta.setAttribute('content', theme === 'dark' ? '#212529' : '#ffffff');
+      }
+    }
+
+    applyIcons(document.documentElement.getAttribute('data-bs-theme') || 'light');
+
+    toggle.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-bs-theme', next);
+      localStorage.setItem('theme', next);
+      applyIcons(next);
+    });
+  });
+</script>
+
+
+    <main id="main-content" class="container py-vh-5">
+      <div class="row d-flex justify-content-center">
+        <div class="col-12 col-lg-10 col-xl-8 page-prose">
+          <header>
+      <h1 class="display-4">Editorial principles</h1>
+</header>
+<p class="lead">The Keith Dunstan Archive aims to present Keith Dunstan's writing as a reliable, durable primary source. These principles govern how we select, transcribe, describe, date and index material.</p>
+<hr>
+<h2>Scope and selection</h2>
+<p>The archive focuses on Keith Dunstan's journalism and books. It does not aim to be exhaustive: the full corpus spans roughly six million words, most of it in daily newspaper columns that have never been digitised. We publish what we can verify and transcribe to an acceptable standard.</p>
+<p>Priority is given to:</p>
+<ul>
+  <li>long-form pieces that read well independently of their original print context</li>
+  <li>articles that illuminate Melbourne, Australian social life, or subjects that remain relevant</li>
+  <li>pieces from publications with limited digital availability elsewhere</li>
+  <li>complete books or book chapters, where rights permit</li>
+</ul>
+<p>We do not publish extracts, summaries or paraphrases in place of the original text. If the original is too fragmentary or damaged to transcribe reliably, we publish a stub — a minimal record noting its existence — rather than an approximation of what it said.</p>
+<hr>
+<h2>Transcription</h2>
+<p>Transcriptions are produced from physical copies (newspaper clippings, bound volumes) or from digitised microfilm, chiefly via the <a href="https://trove.nla.gov.au">National Library of Australia's Trove</a> service. Some are made from OCR output corrected by a human reader; others are typed from scratch where OCR quality is insufficient.</p>
+<p>We follow these rules:</p>
+<ul>
+  <li><strong>Original text is preserved.</strong> We do not modernise spelling, update references or rewrite sentences that read as dated. The text is as it appeared in print.</li>
+  <li><strong>OCR errors are corrected silently.</strong> Where a scan produces a garbled word that is clearly a transcription error rather than a word the author wrote, we correct it without annotation. Corrections of this kind are routine and are not individually logged.</li>
+  <li><strong>Uncertain readings are marked.</strong> Where we cannot read a word or passage with confidence, we indicate uncertainty with <code>[unclear]</code> or <code>[?]</code> in the text.</li>
+  <li><strong>Missing text is noted.</strong> Where a scan is incomplete or a column inch has been lost, we note the gap with <code>[text missing]</code>.</li>
+  <li><strong>Print-specific artefacts are removed.</strong> Column rules, running headers, advertising text, continuation notices ("Continued on page 7") and similar print artefacts are removed without annotation.</li>
+</ul>
+<hr>
+<h2>Spelling and punctuation</h2>
+<p>Keith Dunstan wrote in Australian English, and his spelling follows Australian conventions of the era — including some practices that differ from current Australian style. We preserve his spelling throughout. We do not apply a house style that would override what he wrote.</p>
+<p>Punctuation is preserved as it appeared in print, including any inconsistencies between pieces or between years. Where typesetting clearly introduced an error (a doubled full stop, a missing close-quote) we correct it silently.</p>
+<hr>
+<h2>Editorial additions</h2>
+<p>Some pages carry material that did not appear in the original publication. All editorial additions are explicitly identified:</p>
+<ul>
+  <li><strong>Summaries.</strong> Short editorial introductions on article pages summarise the piece for readers browsing the archive. These are written by the archive and are presented as a lead block beneath the title, not as part of the article text.</li>
+  <li><strong>Contextual notes.</strong> Where an article requires background that most readers would no longer know (a person, event or institution that was common knowledge in its day), we may add a brief contextual note. These are always identified as editorial additions.</li>
+  <li><strong>Subject index.</strong> The tagging and entity index is an editorial layer imposed on the original text. Keith Dunstan did not tag his own work. The index reflects our judgement about the people, places, organisations and subjects covered in each piece.</li>
+</ul>
+<p>We do not alter headlines. If the headline as published is changed for any reason (for example, to disambiguate two pieces with identical titles), we note the original in the article metadata.</p>
+<hr>
+<h2>Dating conventions</h2>
+<p>Dates follow the date of first publication in the original outlet. For daily newspapers, that is the date printed on the page. For weekly and monthly publications, it is the cover date. Where only the month and year are known, we assign the first of the month. Where only the year is known, we assign 1 January and note the uncertainty.</p>
+<p>Uncertain dates are indicated in the article front matter with an <code>uncertain_date: true</code> flag, which is reflected in the presentation of the date on the article page.</p>
+<p>We use ISO 8601 dates (YYYY-MM-DD) in structured data.</p>
+<hr>
+<h2>Tagging and indexing</h2>
+<p>Each article is tagged with the people, places, organisations, events, publications and subjects it covers in meaningful depth. We index what an article is substantially about, not every word it contains. A piece about Melbourne's wine culture will be tagged with Melbourne, wine and winemaking; it will not be tagged with every person who appears in a single sentence.</p>
+<p>Entity classifications (people, places, organisations, events, publications, subjects) are assigned manually. The initial batch was classified by a heuristic rule system and then corrected by hand; errors may still exist and are actively being corrected. If you find a misclassified entity, please <a href="mailto:jack@dunsta.net?subject=Entity%20classification%20error%20on%20keithdunstan.org">let us know</a>.</p>
+<p>Topic descriptions are written by the archive. They summarise the entity as it appears across Keith's work, not as an objective encyclopaedia entry. They may therefore reflect Keith's perspective and Melbourne-centric frame of reference.</p>
+<hr>
+<h2>Corrections</h2>
+<p>Corrections are welcomed. If you find a transcription error, a misidentified date, a misclassified topic, a broken link or a factual error in an editorial addition, please email <a href="mailto:jack@dunsta.net?subject=Correction%20for%20keithdunstan.org">jack@dunsta.net</a> with the page URL and the specific error.</p>
+<p>We distinguish between:</p>
+<ul>
+  <li><strong>Transcription errors</strong> — words we have misread from the scan. These are corrected silently and promptly.</li>
+  <li><strong>OCR artefacts</strong> — garbled text from automated recognition. Corrected silently.</li>
+  <li><strong>Editorial errors</strong> — wrong dates, wrong entity classifications, inaccurate summaries. Corrected with a note where the error was visible to readers.</li>
+  <li><strong>Authorial errors</strong> — factual errors in the original published text. These are not corrected. We may add a brief editorial note if the error is likely to mislead.</li>
+</ul>
+<p>The archive does not maintain a public corrections log, but significant corrections are noted in the git commit history of the repository.</p>
+
+
+        </div>
+      </div>
+    </main>
+
+    <footer class="container">
+      <div class="row border-top py-5">
+  <div class="col-12">
+    <p class="text-center text-muted">
+      <img src="/img/keith.png" alt="Image of Keith Dunstan" width="60" height="60" class="mt-1 me-3 rounded-circle mb-3">
+      <br><strong class="d-block mb-1">Published by the Keith Dunstan Literary Estate</strong>
+      <small>Keith Dunstan Archive &mdash; a digital edition of the collected journalism and books of Keith Dunstan OAM</small>
+      <br><br>
+      <small>
+        <a href="/about/" class="link-secondary">About this archive</a>
+        &ensp;&middot;&ensp;
+        <a href="/licence/" class="link-secondary">Rights &amp; reuse</a>
+      </small>
+      <br><br>
+      <small>&copy; Literary Estate of Keith Dunstan. Works by Keith Dunstan are published under a <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license" class="link-secondary">Creative Commons Attribution&ndash;NonCommercial&ndash;NoDerivatives 4.0 International Licence</a>.</small>
+    </p>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const yearElement = document.getElementById('copyright-year');
+    if (yearElement) {
+      const currentYear = new Date().getFullYear();
+      yearElement.textContent = '1962-' + currentYear;
+    }
+  });
+</script>
+<script>
+  // Site-wide link behaviour: external links open in a new tab, internal
+  // links stay in the current tab. Runs on every rendered anchor rather than
+  // requiring target="_blank" to be hand-added to templates and the ~170
+  // markdown content files (including the Trove source link appended to
+  // every transcribed article), so new content gets correct behaviour
+  // automatically.
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href]').forEach(function (link) {
+      const href = link.getAttribute('href');
+      if (!href || href.charAt(0) === '#' || /^(mailto|tel|javascript):/i.test(href)) {
+        return;
+      }
+      let url;
+      try {
+        url = new URL(href, window.location.href);
+      } catch (e) {
+        return;
+      }
+      if (url.hostname && url.hostname !== window.location.hostname) {
+        link.setAttribute('target', '_blank');
+        const rel = new Set((link.getAttribute('rel') || '').split(/\s+/).filter(Boolean));
+        rel.add('noopener');
+        link.setAttribute('rel', Array.from(rel).join(' '));
+      } else {
+        link.removeAttribute('target');
+      }
+    });
+  });
+</script>
+<script src="/js/bootstrap.bundle.min.js"></script>
+
+    </footer>
+
+  </body>
+
+</html>

@@ -36,6 +36,15 @@
 <link rel="canonical" href="https://keithdunstan.org/topic/theherald/">
 <meta name="geo.placename" content="Melbourne, Australia">
 <meta name="geo.region" content="AU-VIC">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Keith Dunstan Archive",
+  "url": "https://keithdunstan.org",
+  "description": "The collected literary works of Keith Dunstan OAM"
+}
+</script>
 
   <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
   <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
@@ -49,7 +58,6 @@
 <link rel="manifest" href="/img/site.webmanifest">
 <meta name="msapplication-TileColor" content="#da532c">
 <meta name="theme-color" content="#ffffff">
-<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
@@ -67,6 +75,8 @@
 
   <body>
 
+    <a href="#main-content" class="skip-link visually-hidden-focusable">Skip to main content</a>
+
     <nav class="navbar navbar-expand-lg navbar-light pt-0">
   <div class="container">
     <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
@@ -74,37 +84,20 @@
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item me-1 d-flex align-items-center">
-          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
-            <svg id="theme-toggle-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="4"></circle>
-              <line x1="12" y1="2" x2="12" y2="4"></line>
-              <line x1="12" y1="20" x2="12" y2="22"></line>
-              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
-              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
-              <line x1="2" y1="12" x2="4" y2="12"></line>
-              <line x1="20" y1="12" x2="22" y2="12"></line>
-              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
-              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
-            </svg>
-            <svg id="theme-toggle-moon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-            </svg>
-          </button>
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+
+        <!-- Read -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="readDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Read</a>
+          <ul class="dropdown-menu" aria-labelledby="readDropdown">
+            <li><a class="dropdown-item" href="/books/">Books</a></li>
+            <li><a class="dropdown-item" href="/articles/">Articles</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/timeline/">Timeline</a></li>
+          </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" aria-current="page" href="/">Home</a>
-        </li>
-    <li class="nav-item me-1">
-          <a class="nav-link" href="/articles">Articles</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/books">Books</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/timeline/">Timeline</a>
-        </li>
+
+        <!-- Explore -->
         <li class="nav-item dropdown me-1">
           <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
           <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
@@ -120,14 +113,48 @@
             <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
           </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/search.html">Search</a>
+
+        <!-- About -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">About</a>
+          <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+            <li><a class="dropdown-item" href="/keith/">Keith Dunstan</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/about/">About this archive</a></li>
+            <li><a class="dropdown-item" href="/editorial-principles/">Editorial principles</a></li>
+            <li><a class="dropdown-item" href="/licence/">Rights &amp; reuse</a></li>
+          </ul>
         </li>
 
+        <!-- Search icon -->
+        <li class="nav-item me-2">
+          <a class="nav-link" href="/search.html" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </a>
+        </li>
 
-       <!-- <li class="nav-item me-1">
-        <a class="nav-link" href="/blog">Sample Blog</a>
-        </li>-->
+        <!-- Dark mode toggle -->
+        <li class="nav-item d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
 
       </ul>
     </div>
@@ -144,7 +171,6 @@
     var themeColorMeta = document.querySelector('meta[name="theme-color"]');
 
     function applyIcons(theme) {
-      // Sun is shown in dark mode (click to go light); moon in light mode (click to go dark).
       sunIcon.style.display = theme === 'dark' ? '' : 'none';
       moonIcon.style.display = theme === 'dark' ? 'none' : '';
       if (themeColorMeta) {
@@ -164,9 +190,9 @@
 </script>
 
 
-    <main class="container py-vh-5">
+    <main id="main-content" class="container py-vh-5">
       <div class="row d-flex justify-content-center">
-        <div class="col-12 col-lg-10 col-xl-8 page-prose">
+        <div class="col-12 col-lg-10 col-xl-8">
           <header>
       <h1 class="h2 mb-2">Topic: theherald</h1>
 </header>
@@ -175,7 +201,7 @@
   
   
   
-  <p class="text-muted mb-1">5 items include the topic of theherald.</p>
+  <p class="text-muted mb-1">38 items include the topic of theherald.</p>
   <p class="fst-italic text-muted mb-5"></p>
   <div class="row d-flex justify-content-center">
   <div class="col-12">
@@ -327,6 +353,1054 @@
               <a href="/topic/russell-street-police-headquarters/" class="link-secondary">Russell Street Police Headquarters</a>,
               
               <a href="/topic/victoria-police/" class="link-secondary">Victoria Police</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-02-03-tragedies-in-wake-of-essex-floods/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Tragedies in Wake of Essex Floods”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-02-03">03 Feb 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Benfleet, Essex, as residents of the flooded Canvey Island flee with their possessions, and rescue workers search house to house for survivors.</p>
+
+        <a href="/articles/the-herald/1953/1953-02-03-tragedies-in-wake-of-essex-floods/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/essex/" class="link-secondary">Essex</a>,
+              
+              <a href="/topic/floods/" class="link-secondary">Floods</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/disaster/" class="link-secondary">Disaster</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-02-03-your-lunch-may-be-fresh-for-days/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Your Lunch May Be Fresh for Days”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-02-03">03 Feb 1953</time>
+        </p>
+
+        <p>Keith Dunstan visits the National Packaging Exhibition in London, where a five-day-old sandwich still tastes fresh — a demonstration of the new science of airtight, moisture-proof plastic packaging.</p>
+
+        <a href="/articles/the-herald/1953/1953-02-03-your-lunch-may-be-fresh-for-days/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/science/" class="link-secondary">Science</a>,
+              
+              <a href="/topic/technology/" class="link-secondary">Technology</a>,
+              
+              <a href="/topic/food/" class="link-secondary">Food</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-02-21-he-despises-the-little-house/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“He Despises the Little House”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-02-21">21 Feb 1953</time>
+        </p>
+
+        <p>Keith Dunstan profiles Le Corbusier, the French architect and champion of the &quot;vertical city,&quot; who has just been awarded the Royal Institute of British Architects&#39; gold medal for 1953.</p>
+
+        <a href="/articles/the-herald/1953/1953-02-21-he-despises-the-little-house/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/architecture/" class="link-secondary">Architecture</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/france/" class="link-secondary">France</a>,
+              
+              <a href="/topic/le-corbusier/" class="link-secondary">Le Corbusier</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-02-21-lords-they-can-scarcely-wait-to-get-at-us-england-eager-for-ashes/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Lord&#39;s — They Can Scarcely Wait to Get at Us: England Eager for Ashes”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-02-21">21 Feb 1953</time>
+        </p>
+
+        <p>Keith Dunstan makes his first pilgrimage to Lord&#39;s Cricket Ground in London, finding England hungry for Ashes glory after 18 years without a thumping triumph over Australia.</p>
+
+        <a href="/articles/the-herald/1953/1953-02-21-lords-they-can-scarcely-wait-to-get-at-us-england-eager-for-ashes/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/lord&#39;s/" class="link-secondary">Lord&#39;s</a>,
+              
+              <a href="/topic/w.-g.-grace/" class="link-secondary">W. G. Grace</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-02-28-this-poet-is-finding-that-obscurity-sells-by-the-thousand/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“This Poet Is Finding That Obscurity Sells by the Thousand”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-02-28">28 Feb 1953</time>
+        </p>
+
+        <p>Keith Dunstan profiles Dylan Thomas, the Welsh poet who is defying the age by selling thousands of copies of his collected poems, earning praise as perhaps the greatest poet of his time.</p>
+
+        <a href="/articles/the-herald/1953/1953-02-28-this-poet-is-finding-that-obscurity-sells-by-the-thousand/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/poetry/" class="link-secondary">Poetry</a>,
+              
+              <a href="/topic/literature/" class="link-secondary">Literature</a>,
+              
+              <a href="/topic/dylan-thomas/" class="link-secondary">Dylan Thomas</a>,
+              
+              <a href="/topic/wales/" class="link-secondary">Wales</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-03-14-marines-have-taken-to-skis/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Marines Have Taken to Skis”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-03-14">14 Mar 1953</time>
+        </p>
+
+        <p>Keith Dunstan joins Royal Marine Commandos on winter training exercises in the Cairngorm Mountains of Scotland, where they learn to survive and fight in sub-zero Arctic conditions.</p>
+
+        <a href="/articles/the-herald/1953/1953-03-14-marines-have-taken-to-skis/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/military/" class="link-secondary">Military</a>,
+              
+              <a href="/topic/scotland/" class="link-secondary">Scotland</a>,
+              
+              <a href="/topic/winter/" class="link-secondary">Winter</a>,
+              
+              <a href="/topic/royal-marines/" class="link-secondary">Royal Marines</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-03-21-ships-that-belong-to-glasgow/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Ships That Belong to Glasgow”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-03-21">21 Mar 1953</time>
+        </p>
+
+        <p>Keith Dunstan visits the shipyards of Glasgow&#39;s River Clyde, where record tonnage orders mask an uneasy undercurrent of foreign competition and memories of depression-era unemployment.</p>
+
+        <a href="/articles/the-herald/1953/1953-03-21-ships-that-belong-to-glasgow/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/scotland/" class="link-secondary">Scotland</a>,
+              
+              <a href="/topic/glasgow/" class="link-secondary">Glasgow</a>,
+              
+              <a href="/topic/shipbuilding/" class="link-secondary">Shipbuilding</a>,
+              
+              <a href="/topic/industry/" class="link-secondary">Industry</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-03-25-glasgow-defended/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Glasgow Defended”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-03-25">25 Mar 1953</time>
+        </p>
+
+        <p>A reader from Heathmont, Victoria, writes to The Herald to push back against Keith Dunstan&#39;s characterisation of Glasgow as a place where only ships and dirt matter.</p>
+
+        <a href="/articles/the-herald/1953/1953-03-25-glasgow-defended/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/scotland/" class="link-secondary">Scotland</a>,
+              
+              <a href="/topic/glasgow/" class="link-secondary">Glasgow</a>,
+              
+              <a href="/topic/letters/" class="link-secondary">Letters</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-03-28-butlers-prefer-aristocrats/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Butlers Prefer Aristocrats”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-03-28">28 Mar 1953</time>
+        </p>
+
+        <p>Keith Dunstan meets John, the man who runs a team of on-hire butlers, footmen and chauffeurs for London&#39;s aristocracy — and learns that the English butler is a dying race who much prefers a duke to a merchant.</p>
+
+        <a href="/articles/the-herald/1953/1953-03-28-butlers-prefer-aristocrats/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/society/" class="link-secondary">Society</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/coronation/" class="link-secondary">Coronation</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-04-04-keith-dunstan-from-a-lifeboat-sees-terror-sands-of-goodwins/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Keith Dunstan, from a Lifeboat, Sees Terror Sands of Goodwins”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-04-04">04 Apr 1953</time>
+        </p>
+
+        <p>Keith Dunstan goes out on the Walmer lifeboat with coxswain Fred Upton to see the treacherous Goodwin Sands off the Kentish coast — where dozens of wrecked ships still protrude from the water.</p>
+
+        <a href="/articles/the-herald/1953/1953-04-04-keith-dunstan-from-a-lifeboat-sees-terror-sands-of-goodwins/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/kent/" class="link-secondary">Kent</a>,
+              
+              <a href="/topic/sea/" class="link-secondary">Sea</a>,
+              
+              <a href="/topic/lifeboats/" class="link-secondary">Lifeboats</a>,
+              
+              <a href="/topic/goodwin-sands/" class="link-secondary">Goodwin Sands</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-04-09-tv-in-camp-for-these-diggers/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“TV in Camp for These Diggers”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-04-09">09 Apr 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Pirbright Camp in Surrey, where the Australian Army Coronation contingent will be quartered — a tightly run Guards training ground being prepared with showers, television and invitations to Test matches for the visiting troops.</p>
+
+        <a href="/articles/the-herald/1953/1953-04-09-tv-in-camp-for-these-diggers/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/coronation/" class="link-secondary">Coronation</a>,
+              
+              <a href="/topic/australian-army/" class="link-secondary">Australian Army</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-04-25-londoners-love-our-flowers/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Londoners Love Our Flowers”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-04-25">25 Apr 1953</time>
+        </p>
+
+        <p>Keith Dunstan visits the new Australian house at Kew Gardens in London, where over 500 varieties of Australian plants are thriving in deliberately arid, stony soil — and where detectives once used Australian plant specimens to solve a theft.</p>
+
+        <a href="/articles/the-herald/1953/1953-04-25-londoners-love-our-flowers/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/botany/" class="link-secondary">Botany</a>,
+              
+              <a href="/topic/kew-gardens/" class="link-secondary">Kew Gardens</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-04-27-bighitter-tells-the-story-to-the-duke-6ftlong-miller-was-6-ft-short-of/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Big-Hitter Tells the Story to the Duke: 6-ft.-Long Miller Was 6 ft. Short of £600 Sixer”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-04-27">27 Apr 1953</time>
+        </p>
+
+        <p>Keith Dunstan sits on Tagg&#39;s Island in the Thames watching the opening social match of the Australian tour, where Keith Miller nearly wins a £600 prize for hitting a six across the river — and later tells the story to the Duke of Edinburgh.</p>
+
+        <a href="/articles/the-herald/1953/1953-04-27-bighitter-tells-the-story-to-the-duke-6ftlong-miller-was-6-ft-short-of/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/keith-miller/" class="link-secondary">Keith Miller</a>,
+              
+              <a href="/topic/ray-lindwall/" class="link-secondary">Ray Lindwall</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>,
+              
+              <a href="/topic/don-tallon/" class="link-secondary">Don Tallon</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-04-30-locals-exult-over-battered-australia/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Locals Exult over Battered Australia”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-04-30">30 Apr 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Worcester, where the county&#39;s first ever century against Australia — by Don Kenyon — sends the locals into celebrations in every pub, while the Australians battle a pitch Bill O&#39;Reilly says he hasn&#39;t seen the like of since 1938.</p>
+
+        <a href="/articles/the-herald/1953/1953-04-30-locals-exult-over-battered-australia/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/ray-lindwall/" class="link-secondary">Ray Lindwall</a>,
+              
+              <a href="/topic/keith-miller/" class="link-secondary">Keith Miller</a>,
+              
+              <a href="/topic/richie-benaud/" class="link-secondary">Richie Benaud</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-05-01-jet-man-got-our-test-aces/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Jet Man Got Our Test Aces”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-05-01">01 May 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Worcester where mild-looking Johnny Whitehead, who works on jet engines, dismisses Arthur Morris, Colin McDonald and Lindsay Hassett to earn calls from the crowd for a Test place.</p>
+
+        <a href="/articles/the-herald/1953/1953-05-01-jet-man-got-our-test-aces/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/keith-miller/" class="link-secondary">Keith Miller</a>,
+              
+              <a href="/topic/arthur-morris/" class="link-secondary">Arthur Morris</a>,
+              
+              <a href="/topic/colin-mcdonald/" class="link-secondary">Colin McDonald</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>,
+              
+              <a href="/topic/graeme-hole/" class="link-secondary">Graeme Hole</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-05-14-exams-my-foot-the-crickets-on/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Exams, My Foot! The Cricket&#39;s On”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-05-14">14 May 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Cambridge&#39;s Fenner&#39;s ground, where students abandon their finals preparation to watch Australia in action — and where Alan Davidson steals the show with a brilliant 71.</p>
+
+        <a href="/articles/the-herald/1953/1953-05-14-exams-my-foot-the-crickets-on/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/alan-davidson/" class="link-secondary">Alan Davidson</a>,
+              
+              <a href="/topic/ron-archer/" class="link-secondary">Ron Archer</a>,
+              
+              <a href="/topic/cambridge/" class="link-secondary">Cambridge</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-05-20-he-passed-the-test/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“He Passed the Test”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-05-20">20 May 1953</time>
+        </p>
+
+        <p>Keith Dunstan cables a vivid description of Denis Compton&#39;s fighting 45 against Australia at Lord&#39;s — his comeback innings after scoring only two in the first innings.</p>
+
+        <a href="/articles/the-herald/1953/1953-05-20-he-passed-the-test/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/denis-compton/" class="link-secondary">Denis Compton</a>,
+              
+              <a href="/topic/don-tallon/" class="link-secondary">Don Tallon</a>,
+              
+              <a href="/topic/arthur-morris/" class="link-secondary">Arthur Morris</a>,
+              
+              <a href="/topic/keith-miller/" class="link-secondary">Keith Miller</a>,
+              
+              <a href="/topic/lord&#39;s/" class="link-secondary">Lord&#39;s</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-05-25-theyre-so-civilised/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“They&#39;re So Civilised!”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-05-25">25 May 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Stoke-on-Trent, where Prime Minister Menzies arrives by Rolls-Royce to watch Lindsay Hassett and Neil Harvey bat against the Minor Counties — a brief escape from affairs of state.</p>
+
+        <a href="/articles/the-herald/1953/1953-05-25-theyre-so-civilised/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>,
+              
+              <a href="/topic/neil-harvey/" class="link-secondary">Neil Harvey</a>,
+              
+              <a href="/topic/robert-menzies/" class="link-secondary">Robert Menzies</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-06-09-craig-wont-be-on-the-field/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Craig Won&#39;t Be on the Field”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-06-09">09 Jun 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports that 18-year-old Ian Craig, nerves shattered by the weight of expectation, is almost certain to miss the First Test after a string of low scores — while England captain Len Hutton may also be doubtful after a painful blow to the arm.</p>
+
+        <a href="/articles/the-herald/1953/1953-06-09-craig-wont-be-on-the-field/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/ian-craig/" class="link-secondary">Ian Craig</a>,
+              
+              <a href="/topic/len-hutton/" class="link-secondary">Len Hutton</a>,
+              
+              <a href="/topic/keith-miller/" class="link-secondary">Keith Miller</a>,
+              
+              <a href="/topic/richie-benaud/" class="link-secondary">Richie Benaud</a>,
+              
+              <a href="/topic/ray-lindwall/" class="link-secondary">Ray Lindwall</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-06-13-he-finds-recording-absolute-hell/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“He Finds Recording &#39;Absolute Hell&#39;”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-06-13">13 Jun 1953</time>
+        </p>
+
+        <p>Keith Dunstan profiles Melbourne pianist Noel Mewton-Wood, now 30 and one of the world&#39;s top-ranking pianists, whose career began at 17 when Sir Thomas Beecham heard him play for two hours and immediately invited him to perform with the London Philharmonic.</p>
+
+        <a href="/articles/the-herald/1953/1953-06-13-he-finds-recording-absolute-hell/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/music/" class="link-secondary">Music</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/noel-mewton-wood/" class="link-secondary">Noel Mewton-Wood</a>,
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-06-13-lind-wall-shatters-englands-hopes/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Lindwall Shatters England&#39;s Hopes”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-06-13">13 Jun 1953</time>
+        </p>
+
+        <p>Dispatches from multiple correspondents — Arlott, Bradman, O&#39;Reilly and Dunstan — capture the drama of the First Test at Trent Bridge, where England collapse after briefly looking like winners, with Ray Lindwall and Alec Bedser both bowling magnificently.</p>
+
+        <a href="/articles/the-herald/1953/1953-06-13-lind-wall-shatters-englands-hopes/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/ray-lindwall/" class="link-secondary">Ray Lindwall</a>,
+              
+              <a href="/topic/alec-bedser/" class="link-secondary">Alec Bedser</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>,
+              
+              <a href="/topic/len-hutton/" class="link-secondary">Len Hutton</a>,
+              
+              <a href="/topic/denis-compton/" class="link-secondary">Denis Compton</a>,
+              
+              <a href="/topic/tom-graveney/" class="link-secondary">Tom Graveney</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-06-17-wicket-cover-rule-spoiled-test/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Wicket Cover Rule Spoiled Test”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-06-17">17 Jun 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Trent Bridge after rain ruins the First Test, explaining why playing to a finish is impractical and why England&#39;s cricket diehards resist calls to cover the entire wicket between play.</p>
+
+        <a href="/articles/the-herald/1953/1953-06-17-wicket-cover-rule-spoiled-test/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-06-25-second-test-chances-5050bradnab-back-page-langley-and-ring-picked/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Second Test: Chances 50-50 — Langley and Ring Picked”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-06-25">25 Jun 1953</time>
+        </p>
+
+        <p>The Australian team for the Second Test at Lord&#39;s is announced, with Gil Langley replacing Don Tallon as wicket-keeper and Doug Ring coming in for Jack Hill — while Keith Dunstan cables a defence of Hassett&#39;s relaxed approach to managing the touring side.</p>
+
+        <a href="/articles/the-herald/1953/1953-06-25-second-test-chances-5050bradnab-back-page-langley-and-ring-picked/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>,
+              
+              <a href="/topic/arthur-morris/" class="link-secondary">Arthur Morris</a>,
+              
+              <a href="/topic/keith-miller/" class="link-secondary">Keith Miller</a>,
+              
+              <a href="/topic/neil-harvey/" class="link-secondary">Neil Harvey</a>,
+              
+              <a href="/topic/graeme-hole/" class="link-secondary">Graeme Hole</a>,
+              
+              <a href="/topic/gil-langley/" class="link-secondary">Gil Langley</a>,
+              
+              <a href="/topic/doug-ring/" class="link-secondary">Doug Ring</a>,
+              
+              <a href="/topic/don-tallon/" class="link-secondary">Don Tallon</a>,
+              
+              <a href="/topic/jack-hill/" class="link-secondary">Jack Hill</a>,
+              
+              <a href="/topic/ray-lindwall/" class="link-secondary">Ray Lindwall</a>,
+              
+              <a href="/topic/alan-davidson/" class="link-secondary">Alan Davidson</a>,
+              
+              <a href="/topic/bill-johnston/" class="link-secondary">Bill Johnston</a>,
+              
+              <a href="/topic/lord&#39;s/" class="link-secondary">Lord&#39;s</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-07-04-nerve-war-has-got-ian-craig-down/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Nerve War Has Got Ian Craig Down”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-07-04">04 Jul 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Bristol on the case of 18-year-old Ian Craig, whose innings against Gloucestershire again ends cheaply — and asks whether the crushing weight of advance publicity is permanently damaging the young batsman&#39;s confidence.</p>
+
+        <a href="/articles/the-herald/1953/1953-07-04-nerve-war-has-got-ian-craig-down/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/ian-craig/" class="link-secondary">Ian Craig</a>,
+              
+              <a href="/topic/richie-benaud/" class="link-secondary">Richie Benaud</a>,
+              
+              <a href="/topic/arthur-morris/" class="link-secondary">Arthur Morris</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-07-07-archer-looks-set-for-test/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Archer Looks Set for Test”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-07-07">07 Jul 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Northampton, where 19-year-old Ron Archer takes seven wickets in the first innings and smashes a vital 58 with the bat — cementing his place for the Third Test as Bill Johnston&#39;s injury puts him out of contention.</p>
+
+        <a href="/articles/the-herald/1953/1953-07-07-archer-looks-set-for-test/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/ron-archer/" class="link-secondary">Ron Archer</a>,
+              
+              <a href="/topic/bill-johnston/" class="link-secondary">Bill Johnston</a>,
+              
+              <a href="/topic/fred-trueman/" class="link-secondary">Fred Trueman</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-07-10-what-a-game-this-cricket/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“What a Game, This Cricket!”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-07-10">10 Jul 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Manchester&#39;s Old Trafford on a rain-plagued Third Test day, where the misfortunes pile up — a ball runs back to hit Arthur Morris&#39;s wicket, Jim Laker pulls a muscle before bowling a ball, and Godfrey Evans drops an easy catch off Neil Harvey — yet Harvey and Graeme Hole&#39;s unbeaten 103-run partnership keeps Australia alive.</p>
+
+        <a href="/articles/the-herald/1953/1953-07-10-what-a-game-this-cricket/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/arthur-morris/" class="link-secondary">Arthur Morris</a>,
+              
+              <a href="/topic/keith-miller/" class="link-secondary">Keith Miller</a>,
+              
+              <a href="/topic/neil-harvey/" class="link-secondary">Neil Harvey</a>,
+              
+              <a href="/topic/graeme-hole/" class="link-secondary">Graeme Hole</a>,
+              
+              <a href="/topic/godfrey-evans/" class="link-secondary">Godfrey Evans</a>,
+              
+              <a href="/topic/jim-laker/" class="link-secondary">Jim Laker</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>,
+              
+              <a href="/topic/alec-bedser/" class="link-secondary">Alec Bedser</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-07-11-harveys-missed-no-chances-test-fine-now-but-rain-likely/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Harvey&#39;s Missed No Chances: Test Fine Now but Rain Likely”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-07-11">11 Jul 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from rain-drenched Old Trafford — the most wretched place on earth in a downpour — where play is repeatedly suspended as Australia&#39;s Third Test match threatens to add to a long list of Manchester draws; Neil Harvey reaches 105 not out overnight.</p>
+
+        <a href="/articles/the-herald/1953/1953-07-11-harveys-missed-no-chances-test-fine-now-but-rain-likely/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/neil-harvey/" class="link-secondary">Neil Harvey</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-07-25-in-england-hes-alec-the-great/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“In England He&#39;s Alec the Great”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-07-25">25 Jul 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Leeds as Alec Bedser&#39;s 6/95 breaks Clarrie Grimmett&#39;s record of 216 Test wickets to become the greatest wicket-taker in Test cricket history — though the Yorkshire crowd, only interested in their own men, barely notices.</p>
+
+        <a href="/articles/the-herald/1953/1953-07-25-in-england-hes-alec-the-great/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/alec-bedser/" class="link-secondary">Alec Bedser</a>,
+              
+              <a href="/topic/ron-archer/" class="link-secondary">Ron Archer</a>,
+              
+              <a href="/topic/gil-langley/" class="link-secondary">Gil Langley</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-07-28-england-seem-too-slow-to-win/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“England Seem Too Slow to Win”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-07-28">28 Jul 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Leeds on another rain-interrupted day at the Fourth Test, where England&#39;s painfully slow scoring rate — 28 runs an hour — has severely damaged their hopes of winning, with Edrich taking 243 minutes for 64 and Compton 235 minutes for 60.</p>
+
+        <a href="/articles/the-herald/1953/1953-07-28-england-seem-too-slow-to-win/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/bill-edrich/" class="link-secondary">Bill Edrich</a>,
+              
+              <a href="/topic/denis-compton/" class="link-secondary">Denis Compton</a>,
+              
+              <a href="/topic/willie-watson/" class="link-secondary">Willie Watson</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-08-08-chesters-illness-was-timely/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Chester&#39;s Illness Was Timely”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-08-08">08 Aug 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from London that Australian skipper Lindsay Hassett has formally protested against umpire Frank Chester&#39;s decisions — and that Chester&#39;s illness, which will keep him out of the Fifth Test, provides a timely way out of an awkward dispute.</p>
+
+        <a href="/articles/the-herald/1953/1953-08-08-chesters-illness-was-timely/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-08-19-whole-country-is-test-happy-but-theres-one-still-small-voice/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Whole Country Is Test Happy — But There&#39;s One Still, Small Voice”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-08-19">19 Aug 1953</time>
+        </p>
+
+        <p>Dispatches from London as all England seethes with excitement after Australia&#39;s collapse for 162 at The Oval — the country has forgotten the Cold War, Korea and Churchill&#39;s return to Cabinet, and the entire nation is on the eve of reclaiming the Ashes.</p>
+
+        <a href="/articles/the-herald/1953/1953-08-19-whole-country-is-test-happy-but-theres-one-still-small-voice/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/ray-lindwall/" class="link-secondary">Ray Lindwall</a>,
+              
+              <a href="/topic/keith-miller/" class="link-secondary">Keith Miller</a>,
+              
+              <a href="/topic/bill-johnston/" class="link-secondary">Bill Johnston</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>,
+              
+              <a href="/topic/graeme-hole/" class="link-secondary">Graeme Hole</a>,
+              
+              <a href="/topic/neil-harvey/" class="link-secondary">Neil Harvey</a>,
+              
+              <a href="/topic/arthur-morris/" class="link-secondary">Arthur Morris</a>,
+              
+              <a href="/topic/jim-laker/" class="link-secondary">Jim Laker</a>,
+              
+              <a href="/topic/tony-lock/" class="link-secondary">Tony Lock</a>,
+              
+              <a href="/topic/doug-ring/" class="link-secondary">Doug Ring</a>,
+              
+              <a href="/topic/richie-benaud/" class="link-secondary">Richie Benaud</a>,
+              
+              <a href="/topic/jack-hill/" class="link-secondary">Jack Hill</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-08-20-the-bitter-end-just-a-little/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Bitter End — Just a Little”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-08-20">20 Aug 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from The Oval as England wins the Fifth Test and reclaims the Ashes — with Denis Compton hitting the winning stroke and 30,000 spectators storming the field, while Australians clap without feeling much like clapping.</p>
+
+        <a href="/articles/the-herald/1953/1953-08-20-the-bitter-end-just-a-little/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/denis-compton/" class="link-secondary">Denis Compton</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>,
+              
+              <a href="/topic/arthur-morris/" class="link-secondary">Arthur Morris</a>,
+              
+              <a href="/topic/bill-edrich/" class="link-secondary">Bill Edrich</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-11-18-want-to-took-like-a-telegraph-pole/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Want to Look Like a Telegraph Pole?”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-11-18">18 Nov 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports on London&#39;s dieting obsession — just as rationing ends and food becomes plentiful, Englishwomen are going crazy for slimming charts, methyl-cellulose pills, and starch-reduced bread to achieve the new fashionable look of &quot;parallel lines.&quot;</p>
+
+        <a href="/articles/the-herald/1953/1953-11-18-want-to-took-like-a-telegraph-pole/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/fashion/" class="link-secondary">Fashion</a>,
+              
+              <a href="/topic/food/" class="link-secondary">Food</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>
           </p>
         
       </div>

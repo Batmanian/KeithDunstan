@@ -1,0 +1,1 @@
+../../../../vault/articles/the-sun-news-pictorial/1950/1950-12-01-ngle-spartans-and-the-man-named-kennedy.md

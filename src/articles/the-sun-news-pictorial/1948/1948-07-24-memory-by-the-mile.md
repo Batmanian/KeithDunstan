@@ -1,0 +1,1 @@
+../../../../vault/articles/the-sun-news-pictorial/1948/1948-07-24-memory-by-the-mile.md

@@ -1,0 +1,1 @@
+../../../../vault/articles/the-courier-mail/1953/1953-05-04-he-scored-23-but-ian-craig-woke-up-crowd.md

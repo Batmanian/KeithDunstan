@@ -1,28 +1,24 @@
 ---
 layout: layouts/default.njk
 title: The Courier-Mail
-summary: Keith Dunstan contributed columns to The Courier-Mail, Brisbane's daily newspaper, including travel and social observation pieces from across Australia.
 ---
-<div class="row">
-    <div class="col-12 col-md-3">
-        <img src="{{ '/img/no-cover.svg' | url }}" class="img-fluid" alt="Cover not yet available">
+
+<p class="text-muted mb-5">Keith Dunstan contributed occasional pieces to Brisbane's daily newspaper, writing as an affectionate Melburnian observer of Queensland's Gold Coast, its heat and its distinctive version of the good life.</p>
+
+{% include 'snippets/thecouriermail.njk' %}
+
+<ol class="list-unstyled">
+  {%- for article in collections.thecouriermail %}
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">{{ article.date | readableDate }}</span>
+    <div>
+      <a href="{{ article.url | url }}" class="fw-semibold text-decoration-none">{{ article.data.title }}</a>
+      {%- if article.data.summary %}
+      <p class="text-muted small mb-0 mt-1">{{ article.data.summary }}</p>
+      {%- endif %}
     </div>
-    <div class="col-12 col-md-9">
-        <p class="lead">Keith Dunstan contributed columns to <a href="https://en.wikipedia.org/wiki/The_Courier-Mail">The Courier-Mail</a>, Brisbane's daily newspaper.</p>
-        <p>The articles held here are transcribed from physical clippings.</p>
-    </div>
-</div>
-<div class="row mt-3">
-<div class="col-12 col-lg-8 offset-lg-2">
-<h4>Articles</h4>
-
-    {% include 'snippets/thecouriermail.njk' %}
-
-    <ul>
-    {%- for article in collections.thecouriermail %}
-      <li><a href="{{ article.url | url }}">{{ article.data.title }}</a> <span class="text-muted small">({{ article.date | readableDate }})</span></li>
-    {%- endfor %}
-    </ul>
-
-</div>
-</div>
+  </li>
+  {%- else %}
+  <li class="py-3 text-muted">No articles available yet.</li>
+  {%- endfor %}
+</ol>

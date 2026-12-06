@@ -1,0 +1,1 @@
+../../../../vault/articles/the-sun-news-pictorial/1950/1950-01-06-learning-the-hard-way-can-expensive-in-new-york.md

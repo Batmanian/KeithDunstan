@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1950/1950-10-07-new-film-likely-winner.md

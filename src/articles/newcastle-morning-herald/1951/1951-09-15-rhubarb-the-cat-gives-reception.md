@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1951/1951-09-15-rhubarb-the-cat-gives-reception.md

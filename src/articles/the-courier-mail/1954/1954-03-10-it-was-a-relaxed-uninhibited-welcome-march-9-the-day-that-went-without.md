@@ -1,0 +1,1 @@
+../../../../vault/articles/the-courier-mail/1954/1954-03-10-it-was-a-relaxed-uninhibited-welcome-march-9-the-day-that-went-without.md

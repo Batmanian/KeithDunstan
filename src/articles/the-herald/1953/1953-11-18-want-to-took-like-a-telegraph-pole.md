@@ -1,0 +1,1 @@
+../../../../vault/articles/the-herald/1953/1953-11-18-want-to-took-like-a-telegraph-pole.md

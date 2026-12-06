@@ -1,0 +1,890 @@
+<!doctype html>
+<html class="h-100" lang="en">
+
+  <head>
+      <script>
+    // Runs synchronously, before first paint, to avoid a flash of the wrong
+    // theme. Toggle click handling lives in snippets/navbar.njk.
+    (function () {
+      var stored = localStorage.getItem('theme');
+      var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-bs-theme', theme);
+    })();
+  </script>
+  <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newcastle Morning Herald and Miners&#39; Advocate</title>
+<meta name="title" content="Newcastle Morning Herald and Miners&#39; Advocate">
+<meta name="author" content="Keith Dunstan">
+<meta name="description" content="The collected literary works of Keith Dunstan OAM">
+<meta name="generator" content="11straps">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://keithdunstan.org/newcastle-morning-herald/">
+<meta property="og:site_name" content="Keith Dunstan">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="Newcastle Morning Herald and Miners&#39; Advocate">
+<meta property="og:description" content="The collected literary works of Keith Dunstan OAM">
+<meta property="og:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta property="og:image:alt" content="Newcastle Morning Herald and Miners&#39; Advocate">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://keithdunstan.org/newcastle-morning-herald/">
+<meta name="twitter:title" content="Newcastle Morning Herald and Miners&#39; Advocate">
+<meta name="twitter:description" content="The collected literary works of Keith Dunstan OAM">
+<meta name="twitter:image" content="https://keithdunstan.org/img/keith-square.png">
+<meta name="twitter:image:alt" content="Newcastle Morning Herald and Miners&#39; Advocate">
+<link rel="canonical" href="https://keithdunstan.org/newcastle-morning-herald/">
+<meta name="geo.placename" content="Melbourne, Australia">
+<meta name="geo.region" content="AU-VIC">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Keith Dunstan Archive",
+  "url": "https://keithdunstan.org",
+  "description": "The collected literary works of Keith Dunstan OAM"
+}
+</script>
+
+  <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
+  <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
+  <meta name="HandheldFriendly" content="true"/>
+
+
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+<link rel="manifest" href="/img/site.webmanifest">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-138874430-2');
+</script>
+  <!-- Global site tag (gtag.js) - Google Analytics end-->
+  <link rel="stylesheet" href="/css/theme.min.css">
+
+  </head>
+
+  <body>
+
+    <a href="#main-content" class="skip-link visually-hidden-focusable">Skip to main content</a>
+
+    <nav class="navbar navbar-expand-lg navbar-light pt-0">
+  <div class="container">
+    <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+
+        <!-- Read -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="readDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Read</a>
+          <ul class="dropdown-menu" aria-labelledby="readDropdown">
+            <li><a class="dropdown-item" href="/books/">Books</a></li>
+            <li><a class="dropdown-item" href="/articles/">Articles</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/timeline/">Timeline</a></li>
+          </ul>
+        </li>
+
+        <!-- Explore -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
+          <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
+            <li><a class="dropdown-item" href="/themes/">Themes</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/people/">People</a></li>
+            <li><a class="dropdown-item" href="/places/">Places</a></li>
+            <li><a class="dropdown-item" href="/organisations/">Organisations</a></li>
+            <li><a class="dropdown-item" href="/events/">Events</a></li>
+            <li><a class="dropdown-item" href="/publications/">Publications</a></li>
+            <li><a class="dropdown-item" href="/subjects/">Subjects</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
+          </ul>
+        </li>
+
+        <!-- About -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">About</a>
+          <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+            <li><a class="dropdown-item" href="/keith/">Keith Dunstan</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/about/">About this archive</a></li>
+            <li><a class="dropdown-item" href="/editorial-principles/">Editorial principles</a></li>
+            <li><a class="dropdown-item" href="/licence/">Rights &amp; reuse</a></li>
+          </ul>
+        </li>
+
+        <!-- Search icon -->
+        <li class="nav-item me-2">
+          <a class="nav-link" href="/search.html" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </a>
+        </li>
+
+        <!-- Dark mode toggle -->
+        <li class="nav-item d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var toggle = document.getElementById('theme-toggle');
+    var sunIcon = document.getElementById('theme-toggle-sun');
+    var moonIcon = document.getElementById('theme-toggle-moon');
+    if (!toggle || !sunIcon || !moonIcon) return;
+
+    var themeColorMeta = document.querySelector('meta[name="theme-color"]');
+
+    function applyIcons(theme) {
+      sunIcon.style.display = theme === 'dark' ? '' : 'none';
+      moonIcon.style.display = theme === 'dark' ? 'none' : '';
+      if (themeColorMeta) {
+        themeColorMeta.setAttribute('content', theme === 'dark' ? '#212529' : '#ffffff');
+      }
+    }
+
+    applyIcons(document.documentElement.getAttribute('data-bs-theme') || 'light');
+
+    toggle.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-bs-theme', next);
+      localStorage.setItem('theme', next);
+      applyIcons(next);
+    });
+  });
+</script>
+
+
+    <main id="main-content" class="container py-vh-5">
+      <div class="row d-flex justify-content-center">
+        <div class="col-12 col-lg-10 col-xl-8">
+          <header>
+      <h1 class="display-4">Newcastle Morning Herald and Miners&#39; Advocate</h1>
+</header>
+
+<p class="text-muted mb-5">Keith Dunstan wrote a weekly Hollywood film column for the Newcastle Morning Herald from New York and later Hollywood, 1950 to mid-1952; from August 1952, with his move to London, the column became UK foreign correspondence — covering art, industry, sport and the approach of the Coronation.</p>
+
+<ol class="list-unstyled">
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">04 Feb 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-02-04-film-cheques-too-small/" class="fw-semibold text-decoration-none">Film Cheques &#39;Too Small&#39;</a>
+      <p class="text-muted small mb-0 mt-1">Hollywood producers are questioning the value of the British market after sterling earnings remain capped at 17 million dollars, while a new horse opera starring Robert Taylor and Richard Todd&#39;s &quot;The Hasty Heart&quot; generate buzz in New York.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">18 Feb 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-02-18-hamlet-coins-dollars/" class="fw-semibold text-decoration-none">&#39;Hamlet&#39; Coins Dollars</a>
+      <p class="text-muted small mb-0 mt-1">Laurence Olivier&#39;s film of &quot;Hamlet&quot; has earned four million dollars in America and is still going strong after 18 months, while new faces like Nancy Olsen and young John Barrymore Jr. are rising through Hollywood&#39;s ranks.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">25 Feb 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-02-25-hollywood-finishes-with-child-stars/" class="fw-semibold text-decoration-none">Hollywood Finishes With Child Stars</a>
+      <p class="text-muted small mb-0 mt-1">Hollywood has abandoned the child star — once a great box-office draw — as rising costs, labour laws and changing tastes make them impractical, while Elizabeth Taylor emerges as the most beautiful woman ever photographed by Metro&#39;s staff.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">04 Mar 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-03-04-hughes-has-two-controversial-films/" class="fw-semibold text-decoration-none">Hughes Has Two Controversial Films</a>
+      <p class="text-muted small mb-0 mt-1">Howard Hughes is behind America&#39;s two most talked-about films of 1950 — &quot;Stromboli&quot; with Ingrid Bergman and &quot;The Outlaw&quot; with Jane Russell, the latter finally passing censors after nine years — while Darryl Zanuck plans a film about Rommel.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">01 Apr 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-04-01-film-industry-is-uneasy/" class="fw-semibold text-decoration-none">Film Industry Is Uneasy</a>
+      <p class="text-muted small mb-0 mt-1">Hollywood begins 1950 with declining box office revenue, lay-offs at Paramount and Warner Brothers, and growing fear of television, even as the Motion Picture Association takes a generous step by offering to train foreign film industries in selling to the American market.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">15 Apr 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-04-15-senators-attacks-anger-filmdom/" class="fw-semibold text-decoration-none">Senator&#39;s Attacks Anger Filmdom</a>
+      <p class="text-muted small mb-0 mt-1">Hollywood is furious at Senator Edwin Johnson&#39;s sustained attacks on film stars and the industry from Washington, while Italy objects to censorship of &quot;The Bicycle Thief&quot; and the Charleston craze sweeps Hollywood nightclubs.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">22 Apr 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-04-22-movie-violence-draws-protests/" class="fw-semibold text-decoration-none">Movie Violence Draws Protests</a>
+      <p class="text-muted small mb-0 mt-1">Hollywood&#39;s growing appetite for graphic on-screen violence has provoked protests from church, school and civic leaders, with producers defending it as a response to public demand, while Stan Laurel and Oliver Hardy announce a comeback film in Paris.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">06 May 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-05-06-hollywood-approach-to-public/" class="fw-semibold text-decoration-none">Hollywood Approach To Public</a>
+      <p class="text-muted small mb-0 mt-1">Hollywood launches a public relations drive to repair its image after Washington&#39;s attacks, with stars touring the country and studios moving to suppress scandals before they start, while nostalgia for the 1920s produces a hit newsreel feature.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">13 May 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-05-13-big-names-mean-less-in-films/" class="fw-semibold text-decoration-none">Big Names Mean Less In Films</a>
+      <p class="text-muted small mb-0 mt-1">Hollywood is waking to the fact that good stories and production technique sell tickets better than famous star names, as demonstrated by the low-budget &quot;The Next Voice You Hear&quot; and Ida Lupino&#39;s work, while the great names of the golden age remain unmatched.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">20 May 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-05-20-new-stars-moving-in-on-hollywood/" class="fw-semibold text-decoration-none">New Stars Moving In On Hollywood</a>
+      <p class="text-muted small mb-0 mt-1">Hollywood scrambles to find the next generation of stars to replace ageing heavyweights like Gable, Dietrich and Davis, with Elizabeth Taylor, Kirk Douglas, Montgomery Clift, Richard Todd and others jostling for position, while Broadway&#39;s Embassy theatre reinvents itself with an Academy Award film series.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">27 May 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-05-27-originality-rare-in-hollywood/" class="fw-semibold text-decoration-none">Originality Rare In Hollywood</a>
+      <p class="text-muted small mb-0 mt-1">Hollywood studios kill every original idea by rushing out six imitations within weeks — from bullfighting films to disease dramas — while Metro finally begins the long-planned &quot;Quo Vadis&quot; in Rome and Ronald Colman takes a rare satirical turn in &quot;Champagne for Caesar.&quot;</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">03 Jun 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-06-03-washedup-stars-swallow-pride/" class="fw-semibold text-decoration-none">Washed-up Stars Swallow Pride</a>
+      <p class="text-muted small mb-0 mt-1">An independent producer plans to put unemployed former Hollywood stars to work demonstrating filmmaking to paying visitors on a silent studio set, while the Jackie Robinson Story premieres — a straight, honest account of the first Black player in Major League Baseball.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">17 Jun 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-06-17-annies-gun-was-loaded/" class="fw-semibold text-decoration-none">Annie&#39;s Gun Was Loaded</a>
+      <p class="text-muted small mb-0 mt-1">Betty Hutton&#39;s performance in &quot;Annie Get Your Gun&quot; explodes onto Broadway in a glittering premiere, while Hollywood&#39;s new wave of science fiction rocket-ship films sets off a craze for space suits in New York toy shops.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">08 Jul 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-07-08-valentino-story-film-begun/" class="fw-semibold text-decoration-none">Valentino Story Film Begun</a>
+      <p class="text-muted small mb-0 mt-1">After a 12-year delay, Hollywood finally begins filming the life of Rudolph Valentino — whose legend endures in everything from relic-sellers to devoted female pilgrims — while Warner Brothers struggles to unload expensive long-term star contracts and Judy Garland wins widespread sympathy after a suicide attempt.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">15 Jul 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-07-15-british-films-at-peak-in-us/" class="fw-semibold text-decoration-none">British Films At Peak In U.S.</a>
+      <p class="text-muted small mb-0 mt-1">British films — including &quot;Tight Little Island,&quot; &quot;Kind Hearts and Coronets&quot; and &quot;The Winslow Boy&quot; — are packing American theatres while most houses sit half-empty, though their reach outside big cities remains limited by the fact that the average American filmgoer is only 19 years old.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">22 Jul 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-07-22-gloria-swanson-bees-knees/" class="fw-semibold text-decoration-none">Gloria Swanson &#39;Bee&#39;s Knees&#39;</a>
+      <p class="text-muted small mb-0 mt-1">Gloria Swanson&#39;s comeback in &quot;Sunset Boulevard&quot; is wowing Hollywood and tipped to win an Academy Award, the film a frank and courageous self-examination of Hollywood&#39;s silent-era excesses, while the Korean War sends studios into a panic and Shirley Temple&#39;s future looks uncertain.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">29 Jul 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-07-29-western-films-save-hollywood/" class="fw-semibold text-decoration-none">Western Films Save Hollywood</a>
+      <p class="text-muted small mb-0 mt-1">The western film is the backbone of a struggling Hollywood, with studios depending on a flood of cowboy pictures to get out of the red, while Jimmy Durante cleans up around £A225,000 a year and the latest Tarzan heads to Kenya for location filming.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">05 Aug 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-08-05-disney-makes-1950-his-film-year/" class="fw-semibold text-decoration-none">Disney Makes 1950 His Film Year</a>
+      <p class="text-muted small mb-0 mt-1">Walt Disney is finally making real money again with &quot;Cinderella&quot; and &quot;Treasure Island,&quot; his first live-action feature, confirming 1950 as &quot;Disney year&quot; after years of struggling since the success of &quot;Snow White&quot; — and there is more to come with &quot;Alice in Wonderland&quot; and &quot;Peter Pan.&quot;</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">23 Sep 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-09-23-heartthrobs-for-australia/" class="fw-semibold text-decoration-none">Heart-throbs For Australia</a>
+      <p class="text-muted small mb-0 mt-1">Maureen O&#39;Hara and Peter Lawford are heading to Australia to film &quot;The Kangaroo&quot; for 20th Century Fox, while Elia Kazan battles censorship problems bringing &quot;A Streetcar Named Desire&quot; to the screen, and Errol Flynn prepares to wed Pat Wymore in Nice.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">30 Sep 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-09-30-hollywoods-great-white-hope/" class="fw-semibold text-decoration-none">Hollywood&#39;s Great White Hope</a>
+      <p class="text-muted small mb-0 mt-1">Independent producer Stanley Kramer — still under 40 and working with tiny budgets — is the most talked-about man in Hollywood, having turned &quot;The Champion,&quot; &quot;Home of the Brave&quot; and &quot;The Men&quot; into critical and commercial hits while defying the star system and conventional subject matter.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">07 Oct 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-10-07-new-film-likely-winner/" class="fw-semibold text-decoration-none">New Film Likely Winner</a>
+      <p class="text-muted small mb-0 mt-1">Warner Brothers&#39; film of Tennessee Williams&#39; &quot;The Glass Menagerie&quot; arrives in New York to tremendous acclaim, with Gertrude Lawrence making her Hollywood debut in a drab apartment setting a world away from the usual star-driven formula — Academy Awards predicted for all four leads.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">14 Oct 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-10-14-travel-bored-fitzpatrick/" class="fw-semibold text-decoration-none">Travel Bored Fitzpatrick</a>
+      <p class="text-muted small mb-0 mt-1">After 1,500,000 miles of travel and 20 times around the world, travelogue-maker James A. Fitzpatrick has stopped making travel films because the earth bores him — now turning to personality shorts — while Australian comedian Will Mahoney wins a plum role as Sir Harry Lauder and Laurence Olivier grows an RAF moustache.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">18 Nov 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-11-18-filmlands-way-to-kill/" class="fw-semibold text-decoration-none">Filmland&#39;s Way To &#39;Kill&#39;</a>
+      <p class="text-muted small mb-0 mt-1">Hollywood will show characters killed by guns and lions but never by cancer or tuberculosis — the hero simply fades from a nameless Hollywood disease — a convention on full display in the sequel &quot;The Miniver Story,&quot; while religious films quietly overtake Hollywood in sheer reach with 50,000 American churches now screening them.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">16 Dec 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-12-16-action-films-to-restore-income/" class="fw-semibold text-decoration-none">Action Films To Restore Income</a>
+      <p class="text-muted small mb-0 mt-1">Hollywood&#39;s decision six months ago to revive box office fortunes with action-packed films is now bearing fruit on New York screens, with westerns, war films and adventure pictures flooding in — none better than &quot;King Solomon&#39;s Mines,&quot; filmed on location across Africa — while ballet emerges as an unexpected boom genre.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">23 Dec 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-12-23-oscar-time-in-hollywood/" class="fw-semibold text-decoration-none">Oscar Time In Hollywood</a>
+      <p class="text-muted small mb-0 mt-1">The annual race to claim Academy Awards heats up as the major studios release their best films in December, with &quot;All About Eve,&quot; &quot;Sunset Boulevard,&quot; &quot;The Glass Menagerie,&quot; &quot;Born Yesterday,&quot; &quot;Asphalt Jungle&quot; and &quot;Cyrano de Bergerac&quot; all in contention, while J. Arthur Rank&#39;s &quot;Oliver Twist&quot; remains under a ban over Alec Guinness&#39;s portrayal of Fagin.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">30 Dec 1950</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1950/1950-12-30-new-greatest-show-yet/" class="fw-semibold text-decoration-none">New &#39;Greatest Show Yet&#39;</a>
+      <p class="text-muted small mb-0 mt-1">Cecil B. DeMille — Hollywood&#39;s most extravagant showman, now 69 — has begun work on &quot;The Greatest Show on Earth,&quot; built entirely around circus life, while French actress Danielle Darrieux returns to Hollywood for a second attempt at American stardom after a disastrous first visit in 1938.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">06 Jan 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-01-06-mickey-rooney-in-new-role/" class="fw-semibold text-decoration-none">Mickey Rooney In New Role</a>
+      <p class="text-muted small mb-0 mt-1">Mickey Rooney marks his 25th anniversary in films and 350th picture by turning to directing, while Keith Dunstan surveys the year&#39;s most popular stars and the vanity of Hollywood leading men.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">13 Jan 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-01-13-hollywood-to-go-sentimental/" class="fw-semibold text-decoration-none">Hollywood To Go Sentimental</a>
+      <p class="text-muted small mb-0 mt-1">Hollywood bets on nostalgia to lure audiences back as attendance figures continue to slide, while a New York censor bans Roberto Rossellini&#39;s &quot;The Miracle&quot; as blasphemous.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">20 Jan 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-01-20-welles-macbeth-may-flop/" class="fw-semibold text-decoration-none">Welles&#39; &quot;Macbeth&quot; May Flop</a>
+      <p class="text-muted small mb-0 mt-1">Orson Welles brings a savage, shadowy screen Macbeth to New York after costly re-dubbing, while Stewart Granger and Jean Simmons settle into their new Hollywood home and Billy Wilder lures Maurice Chevalier back to films.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">10 Feb 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-02-10-oscar-may-go-to-bette-davis/" class="fw-semibold text-decoration-none">Oscar May Go To Bette Davis</a>
+      <p class="text-muted small mb-0 mt-1">Bette Davis, Hollywood&#39;s highest-paid actress in 1950, is tipped for the Academy Award for &quot;All About Eve,&quot; while the cursed &quot;Joan of Arc&quot; claims another victim and teenager Anna Maria Alberghetti prepares to sing opposite Bing Crosby.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">17 Feb 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-02-17-sentimental-us-booms-crosby/" class="fw-semibold text-decoration-none">Sentimental U.S. Booms Crosby</a>
+      <p class="text-muted small mb-0 mt-1">Bing Crosby&#39;s 20th anniversary as a top crooner has sent sentimental America into another Crosby craze, as Dunstan tallies the singer&#39;s vast business empire — and notes that Hollywood is planning a convict-era Australian film to be shot in Africa.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">24 Feb 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-02-24-all-hollywood-not-crazy/" class="fw-semibold text-decoration-none">All Hollywood Not Crazy</a>
+      <p class="text-muted small mb-0 mt-1">Hollywood&#39;s wild reputation owes more to its press agents than to reality, as Dunstan explains the machinery of studio publicity stunts — from fake law suits to a Texas uproar over &quot;Duel in the Sun&quot; — and notes the new cycle of atom bomb films.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">17 Mar 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-03-17-anniversary-for-bing-boom/" class="fw-semibold text-decoration-none">Anniversary For Bing Boom</a>
+      <p class="text-muted small mb-0 mt-1">Bing Crosby&#39;s 20th anniversary as a top crooner has triggered another national craze, as Dunstan tallies the singer&#39;s vast business holdings and notes plans for a Technicolor Australian convict-era film to be shot in Africa.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">31 Mar 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-03-31-south-pacific-to-go-on-forever/" class="fw-semibold text-decoration-none">&quot;South Pacific&quot; To Go On &quot;Forever&quot;</a>
+      <p class="text-muted small mb-0 mt-1">Rodgers and Hammerstein&#39;s &quot;South Pacific&quot; has become a New York institution with seats still impossible to get after two years, while Hollywood stars increasingly abandon lucrative film contracts to try their luck on the legitimate stage — including Olivia de Havilland&#39;s costly gamble on Juliet.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">14 Apr 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-04-14-broadway-falls-to-josephine-baker/" class="fw-semibold text-decoration-none">Broadway Falls To Josephine Baker</a>
+      <p class="text-muted small mb-0 mt-1">Josephine Baker storms Broadway for the first time in 15 years, winning audiences with 43 Parisian gowns and her legendary stage presence, while Harpo Marx bids for a straight acting role and Paramount chooses an ill-tempered alley cat for its film &quot;Rhubarb.&quot;</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">21 Apr 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-04-21-all-lovely-blondes-not-dumb/" class="fw-semibold text-decoration-none">All Lovely Blondes Not Dumb</a>
+      <p class="text-muted small mb-0 mt-1">Judy Holliday, the Academy Award-winning &quot;dumb blonde&quot; of &quot;Born Yesterday,&quot; turns out to have an IQ of 172 and a passion for Stendhal and Proust, while Thor Heyerdahl&#39;s documentary of the Kon-Tiki voyage makes an extraordinary premiere in New York.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">28 Apr 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-04-28-film-enchanted-the-censors/" class="fw-semibold text-decoration-none">Film Enchanted The Censors</a>
+      <p class="text-muted small mb-0 mt-1">The Powell and Pressburger film &quot;Tales of Hoffmann&quot; opens to enormous acclaim at New York&#39;s Metropolitan Opera House — so enchanting that the British censor forgot to censor it — while Sam Goldwyn warns that Hollywood&#39;s own extravagant advertising is destroying its credibility.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">05 May 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-05-05-heads-may-roll-in-hollywood/" class="fw-semibold text-decoration-none">Heads May Roll In Hollywood</a>
+      <p class="text-muted small mb-0 mt-1">The House Un-American Activities Committee reopens its Hollywood investigation in a mood of quiet dread, with Sterling Hayden and Larry Parks confessing past Communist Party membership — and a wide list of suspects including Albert Einstein, Dorothy Parker and Academy Award winners.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">12 May 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-05-12-bullfighting-new-film-craze/" class="fw-semibold text-decoration-none">Bullfighting New Film Craze</a>
+      <p class="text-muted small mb-0 mt-1">Hollywood enters a bullfighting cycle with three films releasing simultaneously, led by Robert Rossen&#39;s acclaimed &quot;The Brave Bulls&quot; starring Mel Ferrer, while &quot;Father&#39;s Little Dividend&quot; with Spencer Tracy proves sequels can equal the original.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">19 May 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-05-19-valentino-film-not-swooner/" class="fw-semibold text-decoration-none">Valentino Film Not &quot;Swooner&quot;</a>
+      <p class="text-muted small mb-0 mt-1">Anthony Dexter stars as Rudolph Valentino in a film panned by the critics but selling tickets anyway, while Margaret Truman makes her professional acting debut opposite Jimmy Stewart for 2000 dollars and Glenn Ford practises golf for a Ben Hogan biopic.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">26 May 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-05-26-film-bonanza-for-lanza/" class="fw-semibold text-decoration-none">Film Bonanza For Lanza</a>
+      <p class="text-muted small mb-0 mt-1">Mario Lanza is the most sensational musical discovery since Crosby, packing theatres across America with operatic arias while his Caruso film breaks records before even opening — and Kate Smith celebrates 20 years on radio as America&#39;s best-loved female voice.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">16 Jun 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-06-16-kaye-best-paid-buffoon/" class="fw-semibold text-decoration-none">Kaye &quot;Best Paid Buffoon&quot;</a>
+      <p class="text-muted small mb-0 mt-1">Danny Kaye — Brooklyn-born buffoon, mimic and skat vocalist — earns more than any other comedian in the world, conquers London with a Palladium contract worth £108,000, and rescues 20th Century Fox with &quot;On the Riviera,&quot; while Hedy Lamarr complains that her beauty is a burden.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">30 Jun 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-06-30-his-convict-suit-was-tailormade/" class="fw-semibold text-decoration-none">His Convict Suit Was Tailor-Made</a>
+      <p class="text-muted small mb-0 mt-1">Rex Harrison, who burned his bridges with Hollywood and its powerful gossip columnists with a withering series of attacks, is welcomed back when Stanley Kramer signs him and Lilli Palmer for &quot;The Four Poster&quot; — because, as Kramer puts it, he is simply a great box-office draw.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">07 Jul 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-07-07-rita-advised-to-study-the-koran/" class="fw-semibold text-decoration-none">Rita Advised To Study The Koran</a>
+      <p class="text-muted small mb-0 mt-1">Rita Hayworth holes up at Lake Tahoe for a Nevada divorce from Aly Khan, reading self-help books in jeans and a turtle-neck sweater, while the chief Moslem in the U.S. insists she must study the Koran if she is to raise their daughter in the faith.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">14 Jul 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-07-14-television-deals-blow-to-films/" class="fw-semibold text-decoration-none">Television Deals Blow To Films</a>
+      <p class="text-muted small mb-0 mt-1">Colour television arrives in New York, exposing dyed hair and artificial make-up with brutal honesty and threatening Hollywood&#39;s last advantage over the home screen — while attendance figures in America fall 35 per cent and Australia is revealed to have more cinema seats per person than any other nation.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">21 Jul 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-07-21-walt-disney-brings-alice-to-screen/" class="fw-semibold text-decoration-none">Walt Disney Brings &quot;Alice&quot; To Screen</a>
+      <p class="text-muted small mb-0 mt-1">Walt Disney&#39;s three-million-dollar, five-year animated &quot;Alice in Wonderland&quot; goes into worldwide distribution, only to find itself in a New York street fight with an English rival version by Leo Bunin — while Gloria Swanson prepares her Hollywood comeback and Warner Brothers plans an Australian convict story starring Alan Ladd.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">11 Aug 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-08-11-master-of-mystery-plans-new-film/" class="fw-semibold text-decoration-none">Master Of Mystery Plans New Film</a>
+      <p class="text-muted small mb-0 mt-1">Alfred Hitchcock — 300 pounds, face like the setting sun — arrives in New York to promote &quot;Strangers on a Train,&quot; terrifying lift passengers with Joseph Cotten as a warm-up, and explains how he builds suspense from his earliest British classics through to his trademark cameo appearances.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">18 Aug 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-08-18-gay-musicals-give-hollywood-heart/" class="fw-semibold text-decoration-none">Gay Musicals Give Hollywood Heart</a>
+      <p class="text-muted small mb-0 mt-1">Three lavish musicals — &quot;The Great Caruso,&quot; &quot;Show Boat&quot; and &quot;On the Riviera&quot; — have reversed Hollywood&#39;s gloom and lifted box-office receipts by 15 per cent, sending the studios back into colossal-budget mode with Quo Vadis, David and Bathsheba and Cecil B. DeMille&#39;s circus epic.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">25 Aug 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-08-25-barrymore-family-tradition-broken/" class="fw-semibold text-decoration-none">Barrymore Family Tradition Broken</a>
+      <p class="text-muted small mb-0 mt-1">Young John Barrymore Jr. walks out on &quot;The Hasty Heart&quot; in Chicago, breaking 300 years of Barrymore theatrical tradition, while Aunt Ethel, at 72, is commanding New York audiences as the greatest American actress in half a century.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">08 Sep 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-09-08-martin-lewis-top-comedians-in-us/" class="fw-semibold text-decoration-none">Martin, Lewis Top Comedians In U.S.</a>
+      <p class="text-muted small mb-0 mt-1">Dean Martin and Jerry Lewis are breaking every attendance record in America, performing from fire escapes and car rooftops just to clear teenagers from theatres where they are refusing to leave — while Mario Lanza grows too fat for his next film and Jean Simmons wins her fight to play Queen Elizabeth.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">15 Sep 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-09-15-rhubarb-the-cat-gives-reception/" class="fw-semibold text-decoration-none">Rhubarb The Cat Gives Reception</a>
+      <p class="text-muted small mb-0 mt-1">Hollywood&#39;s new animal stars — a talking mule named Francis, a cat named Rhubarb and an as-yet-unnamed dog — are more valuable than most human starlets, as Dunstan attends a Brooklyn hotel reception where distinguished New York cats meet Rhubarb, the ill-tempered alley cat now insured for 100,000 dollars.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">29 Sep 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-09-29-awardchasing-season-opens/" class="fw-semibold text-decoration-none">Award-Chasing Season Opens</a>
+      <p class="text-muted small mb-0 mt-1">Montgomery Clift and Elizabeth Taylor are tipped to win Oscars for &quot;A Place in the Sun,&quot; Vivien Leigh is coming with &quot;A Streetcar Named Desire,&quot; but the film receiving the most acclaim is an Indian production made by a former California drive-in flower shop owner — Jean Renoir&#39;s &quot;The River.&quot;</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">06 Oct 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-10-06-hollywood-under-fire-again/" class="fw-semibold text-decoration-none">Hollywood Under Fire Again</a>
+      <p class="text-muted small mb-0 mt-1">Hollywood faces a torrent of bad headlines — Sinatra&#39;s Mexican jaunt, Tom Neal&#39;s fight over Barbara Payton, Errol Flynn&#39;s tax debts, Lana Turner&#39;s divorce — but box-office queues are longer than at any time since 1944, suggesting the scandals only increase public curiosity.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">13 Oct 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-10-13-famous-opera-film-for-australia/" class="fw-semibold text-decoration-none">Famous Opera Film For Australia</a>
+      <p class="text-muted small mb-0 mt-1">Gian Carlo Menotti&#39;s filmed opera &quot;The Medium&quot; opens in New York and will soon reach Australia, introducing 15-year-old soprano Anna Maria Alberghetti — a Carnegie Hall sensation who prompted an audience member to shout &quot;Un angelo del paradiso!&quot; — in her first film role.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">20 Oct 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-10-20-streetcar-film-something-new/" class="fw-semibold text-decoration-none">&quot;Streetcar&quot; Film Something New</a>
+      <p class="text-muted small mb-0 mt-1">The film version of Tennessee Williams&#39; &quot;A Streetcar Named Desire&quot; draws unanimous critical praise in New York for its refusal to compromise with the original stage play, with Vivien Leigh&#39;s Blanche du Bois described as her finest work — a genuine advance for Hollywood toward more mature storytelling.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">15 Dec 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-12-15-mary-pickford-to-come-back/" class="fw-semibold text-decoration-none">Mary Pickford To Come Back</a>
+      <p class="text-muted small mb-0 mt-1">Mary Pickford, 58, is persuaded by Stanley Kramer to return to the screen for the first time in 19 years, as Hollywood and the older generation fondly recall her reign as &quot;America&#39;s Sweetheart&quot; alongside Douglas Fairbanks Sr. — the uncrowned royal couple of &quot;Pickfair.&quot;</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">22 Dec 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-12-22-hollywood-falls-for-horatio/" class="fw-semibold text-decoration-none">Hollywood Falls For Horatio</a>
+      <p class="text-muted small mb-0 mt-1">The screen version of &quot;Captain Horatio Hornblower&quot; with Gregory Peck is a huge success, as Dunstan explains why C.S. Forester&#39;s indomitable naval hero has become a public myth as vivid as Sherlock Holmes — and why Peck, despite acting no better than several rivals, looks infinitely trustworthy to American women.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">29 Dec 1951</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1951/1951-12-29-karloff-monster-must-remain/" class="fw-semibold text-decoration-none">Karloff Monster Must Remain</a>
+      <p class="text-muted small mb-0 mt-1">Boris Karloff celebrates 20 years as Hollywood&#39;s monster-in-chief with a new horror film alongside Charles Laughton, though the gentle, cricket-loving, 65-year-old Englishman has never wanted anything more than to leave his monsters behind — an ambition that audiences steadfastly refuse to allow.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">05 Jan 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-01-05-wild-westerns-never-fail/" class="fw-semibold text-decoration-none">Wild Westerns Never Fail</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan surveys the unstoppable boom in Western films, television, novels, and merchandise in America, tracing the cowboy&#39;s grip on the mid-century imagination.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">12 Jan 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-01-12-miller-tragedy-for-australia/" class="fw-semibold text-decoration-none">Miller Tragedy for Australia</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan introduces Australian readers to Arthur Miller and his play &quot;Death of a Salesman,&quot; reflecting on why Australian theatre chains refused to stage it and praising Stanley Kramer&#39;s film adaptation.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">19 Jan 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-01-19-hollywood-beams-about-its-future/" class="fw-semibold text-decoration-none">Hollywood Beams About Its Future</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan surveys Hollywood&#39;s confident mood at the start of 1952, reviewing the top money-makers and new stars of 1951 and assessing the challenge of television.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">26 Jan 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-01-26-gershwin-music-booming/" class="fw-semibold text-decoration-none">Gershwin Music Booming</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan celebrates the enduring popularity of George Gershwin&#39;s music fourteen years after his death, anchored to the success of &quot;An American in Paris&quot; and Gene Kelly&#39;s virtuoso dancing.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">02 Feb 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-02-02-greatest-show-is-exactly-that/" class="fw-semibold text-decoration-none">&quot;Greatest Show&quot; Is Exactly That</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan reviews Cecil B. DeMille&#39;s &quot;The Greatest Show on Earth,&quot; detailing the behind-the-scenes showmanship, the circus performers&#39; genuine stunts, and the spectacular train-crash climax.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">09 Feb 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-02-09-second-popular-vote-to-wayne/" class="fw-semibold text-decoration-none">Second Popular Vote to Wayne</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan examines John Wayne&#39;s puzzling but undeniable popularity — voted America&#39;s favourite film star for the second consecutive year — tracing his long apprenticeship in cowboy serials and his impact on the Western genre.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">16 Feb 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-02-16-son-agrees-to-rogers-film/" class="fw-semibold text-decoration-none">Son Agrees to Rogers Film</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan profiles the cult of Will Rogers, the beloved American humorist and philosopher, and reports that his son has finally agreed to play his father in a Warner Bros. film biography.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">01 Mar 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-03-01-stars-118000-for-one-film/" class="fw-semibold text-decoration-none">Star&#39;s £118,000 for One Film</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan profiles Errol Flynn&#39;s remarkable new Warner Bros. contract — just one film a year for £118,000 — and surveys the Tasmanian-born star&#39;s colourful life of lawsuits, yacht costs, and writing ambitions.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">15 Mar 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-03-15-bogart-in-wild-african-film/" class="fw-semibold text-decoration-none">Bogart in Wild African Film</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan reviews &quot;The African Queen,&quot; praising Humphrey Bogart and Katharine Hepburn&#39;s on-location performances in the Belgian Congo and reporting the behind-the-scenes hardships of the shoot.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">22 Mar 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-03-22-australia-new-film-theme/" class="fw-semibold text-decoration-none">Australia New Film Theme</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan reports on Hollywood&#39;s sudden fascination with Australia as a film setting, with multiple productions in development — including the life of Annette Kellerman with Esther Williams — and assesses what American audiences will make of their new subject.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">29 Mar 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-03-29-boy-millionaire-great-showman/" class="fw-semibold text-decoration-none">&quot;Boy Millionaire&quot; Great Showman</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan profiles Howard Hughes — aviator, film producer and Hollywood&#39;s last great showman — and his relentless pursuit of publicity for his new film &quot;The Las Vegas Story,&quot; plus the ongoing mystery of his enormous flying-boat.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">12 Apr 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-04-12-old-world-rival-for-hollywood/" class="fw-semibold text-decoration-none">Old World Rival for Hollywood</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan reports on New York&#39;s craze for actors reading aloud — from Emlyn Williams as Dickens to Charles Laughton with the Bible — suggesting audiences are growing weary of Hollywood spectacle and craving something simpler.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">19 Apr 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-04-19-andersen-film-angers-danes/" class="fw-semibold text-decoration-none">Andersen Film Angers Danes</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan reports on Danish fury at Sam Goldwyn&#39;s lavish Hollywood production of &quot;Hans Christian Andersen&quot; with Danny Kaye, and profiles the veteran producer&#39;s confident response to criticism.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">03 May 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-05-03-new-star-once-cheesecake/" class="fw-semibold text-decoration-none">New Star Once &quot;Cheesecake&quot;</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan introduces Marilyn Monroe as Hollywood&#39;s most talked-about new discovery, noting that an accidental nude-photograph scandal has done nothing to hurt her rising career and massive fan mail.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">10 May 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-05-10-betty-huttons-new-explosion/" class="fw-semibold text-decoration-none">Betty Hutton&#39;s New Explosion</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan witnesses Betty Hutton&#39;s explosive one-woman show at the Palace Theatre in New York, which broke Judy Garland&#39;s box-office record, and profiles the star&#39;s chaotic and driven personality.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">17 May 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-05-17-new-starand-hes-british/" class="fw-semibold text-decoration-none">New Star — And He&#39;s British</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan profiles Alec Guinness as the rare British star with a genuine American following, examining his chameleonic acting style and the growing popularity of British films in the United States.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">24 May 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-05-24-hollywood-finds-tears-trumps/" class="fw-semibold text-decoration-none">Hollywood Finds Tears Trumps</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan examines Hollywood&#39;s surprising shift away from mandatory happy endings, finding that &quot;downbeat&quot; tragedies have become both critically acclaimed and financially successful, influenced by European art cinema and audience maturity.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">07 Jun 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-06-07-kangaroo-film-horse-opera/" class="fw-semibold text-decoration-none">&quot;Kangaroo&quot; Film &quot;Horse Opera&quot;</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan reports on the American reception of Hollywood&#39;s first Australian-made film &quot;Kangaroo,&quot; criticised as a Western in disguise, and the accompanying promotional circus including a runaway kangaroo on Long Island.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">21 Jun 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-06-21-dietrich-backat-a-lazy-50/" class="fw-semibold text-decoration-none">Dietrich Back — At a Lazy 50</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan profiles Marlene Dietrich&#39;s Hollywood comeback in &quot;Rancho Notorious&quot; and examines the contrast between her off-screen domestic life — washing nappies for grandchildren — and the smouldering on-screen persona she has sustained for 22 years.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">19 Jul 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-07-19-scots-sad-sack-for-androcles/" class="fw-semibold text-decoration-none">Scot&#39;s &quot;Sad Sack&quot; for &quot;Androcles&quot;</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan profiles producer Gabriel Pascal&#39;s search for the perfect actor to play Androcles in the Shaw adaptation, and reports on the planned Gandhi film with Aldous Huxley writing the screenplay.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">02 Aug 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-08-02-musical-without-plot-words/" class="fw-semibold text-decoration-none">Musical Without Plot, Words</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan reports on Gene Kelly&#39;s bold experiment in London — a wordless all-ballet film — and surveys the spread of ballet sequences into mainstream Hollywood musicals, closing with two comic vignettes about Robert Newton and Johnnie Ray.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">30 Aug 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-08-30-two-angles-on-uk-efficiency-makes-britain-happier-than-it-knows/" class="fw-semibold text-decoration-none">Efficiency Makes Britain Happier Than It Knows</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan arrives in London from New York and argues that Britain&#39;s shops, cars, transport and food are far better than Americans warned him to expect — and that the British fail to appreciate the qualities of their own country.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">08 Nov 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-11-08-500-a-night-at-factory-fair/" class="fw-semibold text-decoration-none">£500 a Night &quot;At Factory Fair&quot;</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan profiles Sir Bernard and Lady Docker — Britain&#39;s most publicised, most extravagant couple — whose gold-plated Daimler and Casino winnings make them stand out spectacularly in austerity-era England.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">12 Nov 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-11-12-flying-princess-has-nowhere-to-go/" class="fw-semibold text-decoration-none">Flying Princess Has Nowhere to Go</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan reports on the fate of the Saunders-Roe Princess flying-boat — the largest in the world — which has been abandoned by British Overseas Airways and faces an uncertain future in mothballs, despite its remarkable engineering.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">25 Nov 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-11-25-women-just-hate-to-be-30/" class="fw-semibold text-decoration-none">Women Just Hate to Be 30!</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan reports on the British census results, noting women falsifying their ages, the mysterious surplus of 130,000 &quot;wives,&quot; a population of non-workers living on investments, and the revelation that only 45 per cent of British homes have a fixed bath.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">11 Dec 1952</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1952/1952-12-11-rockets-ready-for-battle/" class="fw-semibold text-decoration-none">Rockets Ready for Battle</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan surveys Britain&#39;s guided missile development, arguing that rockets superseding fighter aircraft will define any future battle of Britain, and traces progress from German V2s to American multi-stage rockets.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">07 Feb 1953</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1953/1953-02-07-billys-niche-in-st-pauls/" class="fw-semibold text-decoration-none">&quot;Billy&#39;s&quot; Niche in St. Paul&#39;s</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan visits St. Paul&#39;s Cathedral crypt to view the spot reserved for W. M. Hughes&#39;s memorial plaque, and muses on London&#39;s greatest monuments — from Nelson&#39;s casket to Wellington&#39;s vast triumphal car.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">14 Mar 1953</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1953/1953-03-14-monster-liners-in-bathtub/" class="fw-semibold text-decoration-none">Monster Liners in &quot;Bathtub&quot;</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan reports on the Queen Elizabeth&#39;s refit in dry dock at Southampton ahead of Coronation year — a mammoth overhaul involving 2000 workers, six tons of hull paint, and new machinery to convert sea water to fresh — and considers the competitive threat of the SS United States.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">03 Apr 1953</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1953/1953-04-03-genius-thinks-in-his-bath/" class="fw-semibold text-decoration-none">Genius Thinks in His Bath</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan profiles Peter Ustinov — playwright, actor, mimic, painter, broadcaster, novelist — who at 32 is the most brilliantly multi-talented figure on the London stage, his play &quot;The Love of Four Colonels&quot; a worldwide hit.</p>
+    </div>
+  </li>
+  <li class="py-3 border-bottom d-flex gap-3 align-items-baseline">
+    <span class="text-muted small flex-shrink-0" style="min-width:7rem">06 Apr 1953</span>
+    <div>
+      <a href="/articles/newcastle-morning-herald/1953/1953-04-06-kentish-coast-terror-sands/" class="fw-semibold text-decoration-none">Kentish Coast Terror Sands</a>
+      <p class="text-muted small mb-0 mt-1">Dunstan rides out with the Walmer lifeboat crew off the Kentish coast to the Goodwin Sands — the notorious shifting sandbars that have swallowed countless ships — and profiles coxswain Fred Upton, whose silver medal exploits include a four-hour night rescue of a French freighter.</p>
+    </div>
+  </li>
+</ol>
+
+
+        </div>
+      </div>
+    </main>
+
+    <footer class="container">
+      <div class="row border-top py-5">
+  <div class="col-12">
+    <p class="text-center text-muted">
+      <img src="/img/keith.png" alt="Image of Keith Dunstan" width="60" height="60" class="mt-1 me-3 rounded-circle mb-3">
+      <br><strong class="d-block mb-1">Published by the Keith Dunstan Literary Estate</strong>
+      <small>Keith Dunstan Archive &mdash; a digital edition of the collected journalism and books of Keith Dunstan OAM</small>
+      <br><br>
+      <small>
+        <a href="/about/" class="link-secondary">About this archive</a>
+        &ensp;&middot;&ensp;
+        <a href="/licence/" class="link-secondary">Rights &amp; reuse</a>
+      </small>
+      <br><br>
+      <small>&copy; Literary Estate of Keith Dunstan. Works by Keith Dunstan are published under a <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license" class="link-secondary">Creative Commons Attribution&ndash;NonCommercial&ndash;NoDerivatives 4.0 International Licence</a>.</small>
+    </p>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const yearElement = document.getElementById('copyright-year');
+    if (yearElement) {
+      const currentYear = new Date().getFullYear();
+      yearElement.textContent = '1962-' + currentYear;
+    }
+  });
+</script>
+<script>
+  // Site-wide link behaviour: external links open in a new tab, internal
+  // links stay in the current tab. Runs on every rendered anchor rather than
+  // requiring target="_blank" to be hand-added to templates and the ~170
+  // markdown content files (including the Trove source link appended to
+  // every transcribed article), so new content gets correct behaviour
+  // automatically.
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href]').forEach(function (link) {
+      const href = link.getAttribute('href');
+      if (!href || href.charAt(0) === '#' || /^(mailto|tel|javascript):/i.test(href)) {
+        return;
+      }
+      let url;
+      try {
+        url = new URL(href, window.location.href);
+      } catch (e) {
+        return;
+      }
+      if (url.hostname && url.hostname !== window.location.hostname) {
+        link.setAttribute('target', '_blank');
+        const rel = new Set((link.getAttribute('rel') || '').split(/\s+/).filter(Boolean));
+        rel.add('noopener');
+        link.setAttribute('rel', Array.from(rel).join(' '));
+      } else {
+        link.removeAttribute('target');
+      }
+    });
+  });
+</script>
+<script src="/js/bootstrap.bundle.min.js"></script>
+
+    </footer>
+
+  </body>
+
+</html>

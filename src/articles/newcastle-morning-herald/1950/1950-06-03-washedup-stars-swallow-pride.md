@@ -1,0 +1,1 @@
+../../../../vault/articles/newcastle-morning-herald/1950/1950-06-03-washedup-stars-swallow-pride.md

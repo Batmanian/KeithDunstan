@@ -36,6 +36,15 @@
 <link rel="canonical" href="https://keithdunstan.org/topic/australia/">
 <meta name="geo.placename" content="Melbourne, Australia">
 <meta name="geo.region" content="AU-VIC">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Keith Dunstan Archive",
+  "url": "https://keithdunstan.org",
+  "description": "The collected literary works of Keith Dunstan OAM"
+}
+</script>
 
   <link rel="alternate" type="application/rss+xml" title="Keith Dunstan — new pages" href="/feed.xml">
   <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon.png">
@@ -49,7 +58,6 @@
 <link rel="manifest" href="/img/site.webmanifest">
 <meta name="msapplication-TileColor" content="#da532c">
 <meta name="theme-color" content="#ffffff">
-<link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet">
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-138874430-2"></script>
@@ -67,6 +75,8 @@
 
   <body>
 
+    <a href="#main-content" class="skip-link visually-hidden-focusable">Skip to main content</a>
+
     <nav class="navbar navbar-expand-lg navbar-light pt-0">
   <div class="container">
     <a class="navbar-brand mb-0 py-4 px-3 pt-5 text-center text-white bg-success" href="/">Keith Dunstan<br> <small class="text-muted">Literary Archive</small></a>
@@ -74,37 +84,20 @@
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item me-1 d-flex align-items-center">
-          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
-            <svg id="theme-toggle-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="4"></circle>
-              <line x1="12" y1="2" x2="12" y2="4"></line>
-              <line x1="12" y1="20" x2="12" y2="22"></line>
-              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
-              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
-              <line x1="2" y1="12" x2="4" y2="12"></line>
-              <line x1="20" y1="12" x2="22" y2="12"></line>
-              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
-              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
-            </svg>
-            <svg id="theme-toggle-moon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-            </svg>
-          </button>
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+
+        <!-- Read -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="readDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Read</a>
+          <ul class="dropdown-menu" aria-labelledby="readDropdown">
+            <li><a class="dropdown-item" href="/books/">Books</a></li>
+            <li><a class="dropdown-item" href="/articles/">Articles</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/timeline/">Timeline</a></li>
+          </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" aria-current="page" href="/">Home</a>
-        </li>
-    <li class="nav-item me-1">
-          <a class="nav-link" href="/articles">Articles</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/books">Books</a>
-        </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/timeline/">Timeline</a>
-        </li>
+
+        <!-- Explore -->
         <li class="nav-item dropdown me-1">
           <a class="nav-link dropdown-toggle" href="#" id="exploreDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Explore</a>
           <ul class="dropdown-menu" aria-labelledby="exploreDropdown">
@@ -120,14 +113,48 @@
             <li><a class="dropdown-item" href="/topics/">All Topics</a></li>
           </ul>
         </li>
-        <li class="nav-item me-1">
-          <a class="nav-link" href="/search.html">Search</a>
+
+        <!-- About -->
+        <li class="nav-item dropdown me-1">
+          <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">About</a>
+          <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+            <li><a class="dropdown-item" href="/keith/">Keith Dunstan</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="/about/">About this archive</a></li>
+            <li><a class="dropdown-item" href="/editorial-principles/">Editorial principles</a></li>
+            <li><a class="dropdown-item" href="/licence/">Rights &amp; reuse</a></li>
+          </ul>
         </li>
 
+        <!-- Search icon -->
+        <li class="nav-item me-2">
+          <a class="nav-link" href="/search.html" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </a>
+        </li>
 
-       <!-- <li class="nav-item me-1">
-        <a class="nav-link" href="/blog">Sample Blog</a>
-        </li>-->
+        <!-- Dark mode toggle -->
+        <li class="nav-item d-flex align-items-center">
+          <button id="theme-toggle" type="button" class="nav-link btn btn-link p-0 border-0 lh-1" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <svg id="theme-toggle-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg id="theme-toggle-moon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </li>
 
       </ul>
     </div>
@@ -144,7 +171,6 @@
     var themeColorMeta = document.querySelector('meta[name="theme-color"]');
 
     function applyIcons(theme) {
-      // Sun is shown in dark mode (click to go light); moon in light mode (click to go dark).
       sunIcon.style.display = theme === 'dark' ? '' : 'none';
       moonIcon.style.display = theme === 'dark' ? 'none' : '';
       if (themeColorMeta) {
@@ -164,9 +190,9 @@
 </script>
 
 
-    <main class="container py-vh-5">
+    <main id="main-content" class="container py-vh-5">
       <div class="row d-flex justify-content-center">
-        <div class="col-12 col-lg-10 col-xl-8 page-prose">
+        <div class="col-12 col-lg-10 col-xl-8">
           <header>
       <h1 class="h2 mb-2">Topic: Australia</h1>
 </header>
@@ -175,10 +201,2034 @@
   
   
   
-  <p class="text-muted mb-1">1 item includes the topic of Australia.</p>
+  <p class="text-muted mb-1">63 items include the topic of Australia.</p>
   <p class="fst-italic text-muted mb-5"></p>
   <div class="row d-flex justify-content-center">
   <div class="col-12">
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1950/1950-09-23-heartthrobs-for-australia/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Heart-throbs For Australia”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1950-09-23">23 Sep 1950</time>
+        </p>
+
+        <p>Maureen O&#39;Hara and Peter Lawford are heading to Australia to film &quot;The Kangaroo&quot; for 20th Century Fox, while Elia Kazan battles censorship problems bringing &quot;A Streetcar Named Desire&quot; to the screen, and Errol Flynn prepares to wed Pat Wymore in Nice.</p>
+
+        <a href="/articles/newcastle-morning-herald/1950/1950-09-23-heartthrobs-for-australia/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/maureen-o&#39;hara/" class="link-secondary">Maureen O&#39;Hara</a>,
+              
+              <a href="/topic/peter-lawford/" class="link-secondary">Peter Lawford</a>,
+              
+              <a href="/topic/a-streetcar-named-desire/" class="link-secondary">A Streetcar Named Desire</a>,
+              
+              <a href="/topic/vivien-leigh/" class="link-secondary">Vivien Leigh</a>,
+              
+              <a href="/topic/laurence-olivier/" class="link-secondary">Laurence Olivier</a>,
+              
+              <a href="/topic/errol-flynn/" class="link-secondary">Errol Flynn</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-advertiser/1950/1950-09-30-canada-is-tourist-conscious/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Canada is tourist-conscious”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1950-09-30">30 Sep 1950</time>
+        </p>
+
+        <p>Writing from Montreal, Keith Dunstan surveys Canada&#39;s booming tourist industry and its vast natural resources, arguing Australia could learn from Canada&#39;s systematic approach to attracting foreign visitors.</p>
+
+        <a href="/articles/the-advertiser/1950/1950-09-30-canada-is-tourist-conscious/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/alberta/" class="link-secondary">Alberta</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/canadian-pacific-railways/" class="link-secondary">Canadian Pacific Railways</a>,
+              
+              <a href="/topic/chateau-frontenac/" class="link-secondary">Chateau Frontenac</a>,
+              
+              <a href="/topic/canada/" class="link-secondary">Canada</a>,
+              
+              <a href="/topic/korean-war/" class="link-secondary">Korean War</a>,
+              
+              <a href="/topic/lake-louise/" class="link-secondary">Lake Louise</a>,
+              
+              <a href="/topic/mesabi-range/" class="link-secondary">Mesabi Range</a>,
+              
+              <a href="/topic/montreal/" class="link-secondary">Montreal</a>,
+              
+              <a href="/topic/quebec/" class="link-secondary">Quebec</a>,
+              
+              <a href="/topic/rocky-mountains/" class="link-secondary">Rocky Mountains</a>,
+              
+              <a href="/topic/royal-york-hotel/" class="link-secondary">Royal York Hotel</a>,
+              
+              <a href="/topic/toronto/" class="link-secondary">Toronto</a>,
+              
+              <a href="/topic/tourism/" class="link-secondary">Tourism</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1950/1950-10-14-travel-bored-fitzpatrick/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Travel Bored Fitzpatrick”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1950-10-14">14 Oct 1950</time>
+        </p>
+
+        <p>After 1,500,000 miles of travel and 20 times around the world, travelogue-maker James A. Fitzpatrick has stopped making travel films because the earth bores him — now turning to personality shorts — while Australian comedian Will Mahoney wins a plum role as Sir Harry Lauder and Laurence Olivier grows an RAF moustache.</p>
+
+        <a href="/articles/newcastle-morning-herald/1950/1950-10-14-travel-bored-fitzpatrick/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/james-fitzpatrick/" class="link-secondary">James Fitzpatrick</a>,
+              
+              <a href="/topic/laurence-olivier/" class="link-secondary">Laurence Olivier</a>,
+              
+              <a href="/topic/bing-crosby/" class="link-secondary">Bing Crosby</a>,
+              
+              <a href="/topic/will-mahoney/" class="link-secondary">Will Mahoney</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1950/1950-12-01-ngle-spartans-and-the-man-named-kennedy/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Jungle Spartans and the Man Named Kennedy”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1950-12-01">01 Dec 1950</time>
+        </p>
+
+        <p>Keith Dunstan reviews Samuel Eliot Morison&#39;s official US naval history of the Pacific war, drawing out passages that praise Australian soldiers at Milne Bay, the heroism of coastwatcher Donald Kennedy, and the enlightened pre-war administration of New Guinea.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1950/1950-12-01-ngle-spartans-and-the-man-named-kennedy/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/world-war-ii/" class="link-secondary">World War II</a>,
+              
+              <a href="/topic/pacific-war/" class="link-secondary">Pacific War</a>,
+              
+              <a href="/topic/new-guinea/" class="link-secondary">New Guinea</a>,
+              
+              <a href="/topic/military-history/" class="link-secondary">Military History</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1951/1951-02-17-sentimental-us-booms-crosby/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Sentimental U.S. Booms Crosby”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1951-02-17">17 Feb 1951</time>
+        </p>
+
+        <p>Bing Crosby&#39;s 20th anniversary as a top crooner has sent sentimental America into another Crosby craze, as Dunstan tallies the singer&#39;s vast business empire — and notes that Hollywood is planning a convict-era Australian film to be shot in Africa.</p>
+
+        <a href="/articles/newcastle-morning-herald/1951/1951-02-17-sentimental-us-booms-crosby/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/bing-crosby/" class="link-secondary">Bing Crosby</a>,
+              
+              <a href="/topic/gregory-peck/" class="link-secondary">Gregory Peck</a>,
+              
+              <a href="/topic/elizabeth-taylor/" class="link-secondary">Elizabeth Taylor</a>,
+              
+              <a href="/topic/jean-simmons/" class="link-secondary">Jean Simmons</a>,
+              
+              <a href="/topic/stewart-granger/" class="link-secondary">Stewart Granger</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1951/1951-03-17-anniversary-for-bing-boom/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Anniversary For Bing Boom”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1951-03-17">17 Mar 1951</time>
+        </p>
+
+        <p>Bing Crosby&#39;s 20th anniversary as a top crooner has triggered another national craze, as Dunstan tallies the singer&#39;s vast business holdings and notes plans for a Technicolor Australian convict-era film to be shot in Africa.</p>
+
+        <a href="/articles/newcastle-morning-herald/1951/1951-03-17-anniversary-for-bing-boom/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/bing-crosby/" class="link-secondary">Bing Crosby</a>,
+              
+              <a href="/topic/clark-gable/" class="link-secondary">Clark Gable</a>,
+              
+              <a href="/topic/elizabeth-taylor/" class="link-secondary">Elizabeth Taylor</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1951/1951-07-14-television-deals-blow-to-films/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Television Deals Blow To Films”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1951-07-14">14 Jul 1951</time>
+        </p>
+
+        <p>Colour television arrives in New York, exposing dyed hair and artificial make-up with brutal honesty and threatening Hollywood&#39;s last advantage over the home screen — while attendance figures in America fall 35 per cent and Australia is revealed to have more cinema seats per person than any other nation.</p>
+
+        <a href="/articles/newcastle-morning-herald/1951/1951-07-14-television-deals-blow-to-films/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/television/" class="link-secondary">Television</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/elizabeth-taylor/" class="link-secondary">Elizabeth Taylor</a>,
+              
+              <a href="/topic/betty-grable/" class="link-secondary">Betty Grable</a>,
+              
+              <a href="/topic/lana-turner/" class="link-secondary">Lana Turner</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1951/1951-07-21-walt-disney-brings-alice-to-screen/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Walt Disney Brings &quot;Alice&quot; To Screen”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1951-07-21">21 Jul 1951</time>
+        </p>
+
+        <p>Walt Disney&#39;s three-million-dollar, five-year animated &quot;Alice in Wonderland&quot; goes into worldwide distribution, only to find itself in a New York street fight with an English rival version by Leo Bunin — while Gloria Swanson prepares her Hollywood comeback and Warner Brothers plans an Australian convict story starring Alan Ladd.</p>
+
+        <a href="/articles/newcastle-morning-herald/1951/1951-07-21-walt-disney-brings-alice-to-screen/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/walt-disney/" class="link-secondary">Walt Disney</a>,
+              
+              <a href="/topic/alice-in-wonderland/" class="link-secondary">Alice in Wonderland</a>,
+              
+              <a href="/topic/kathy-beaumont/" class="link-secondary">Kathy Beaumont</a>,
+              
+              <a href="/topic/ed-wynn/" class="link-secondary">Ed Wynn</a>,
+              
+              <a href="/topic/gloria-swanson/" class="link-secondary">Gloria Swanson</a>,
+              
+              <a href="/topic/alan-ladd/" class="link-secondary">Alan Ladd</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1951/1951-10-13-famous-opera-film-for-australia/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Famous Opera Film For Australia”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1951-10-13">13 Oct 1951</time>
+        </p>
+
+        <p>Gian Carlo Menotti&#39;s filmed opera &quot;The Medium&quot; opens in New York and will soon reach Australia, introducing 15-year-old soprano Anna Maria Alberghetti — a Carnegie Hall sensation who prompted an audience member to shout &quot;Un angelo del paradiso!&quot; — in her first film role.</p>
+
+        <a href="/articles/newcastle-morning-herald/1951/1951-10-13-famous-opera-film-for-australia/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/gian-carlo-menotti/" class="link-secondary">Gian Carlo Menotti</a>,
+              
+              <a href="/topic/anna-maria-alberghetti/" class="link-secondary">Anna Maria Alberghetti</a>,
+              
+              <a href="/topic/the-medium/" class="link-secondary">The Medium</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/arturo-toscanini/" class="link-secondary">Arturo Toscanini</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1952/1952-03-01-stars-118000-for-one-film/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Star&#39;s £118,000 for One Film”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-03-01">01 Mar 1952</time>
+        </p>
+
+        <p>Dunstan profiles Errol Flynn&#39;s remarkable new Warner Bros. contract — just one film a year for £118,000 — and surveys the Tasmanian-born star&#39;s colourful life of lawsuits, yacht costs, and writing ambitions.</p>
+
+        <a href="/articles/newcastle-morning-herald/1952/1952-03-01-stars-118000-for-one-film/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/errol-flynn/" class="link-secondary">Errol Flynn</a>,
+              
+              <a href="/topic/tasmania/" class="link-secondary">Tasmania</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/maureen-o&#39;hara/" class="link-secondary">Maureen O&#39;Hara</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1952/1952-03-22-australia-new-film-theme/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Australia New Film Theme”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-03-22">22 Mar 1952</time>
+        </p>
+
+        <p>Dunstan reports on Hollywood&#39;s sudden fascination with Australia as a film setting, with multiple productions in development — including the life of Annette Kellerman with Esther Williams — and assesses what American audiences will make of their new subject.</p>
+
+        <a href="/articles/newcastle-morning-herald/1952/1952-03-22-australia-new-film-theme/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/annette-kellerman/" class="link-secondary">Annette Kellerman</a>,
+              
+              <a href="/topic/esther-williams/" class="link-secondary">Esther Williams</a>,
+              
+              <a href="/topic/james-mason/" class="link-secondary">James Mason</a>,
+              
+              <a href="/topic/alan-ladd/" class="link-secondary">Alan Ladd</a>,
+              
+              <a href="/topic/greer-garson/" class="link-secondary">Greer Garson</a>,
+              
+              <a href="/topic/marjorie-lawrence/" class="link-secondary">Marjorie Lawrence</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1952/1952-06-07-kangaroo-film-horse-opera/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“&quot;Kangaroo&quot; Film &quot;Horse Opera&quot;”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-06-07">07 Jun 1952</time>
+        </p>
+
+        <p>Dunstan reports on the American reception of Hollywood&#39;s first Australian-made film &quot;Kangaroo,&quot; criticised as a Western in disguise, and the accompanying promotional circus including a runaway kangaroo on Long Island.</p>
+
+        <a href="/articles/newcastle-morning-herald/1952/1952-06-07-kangaroo-film-horse-opera/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/hollywood/" class="link-secondary">Hollywood</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>,
+              
+              <a href="/topic/films/" class="link-secondary">Films</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/kangaroo-(film)/" class="link-secondary">Kangaroo (film)</a>,
+              
+              <a href="/topic/peter-lawford/" class="link-secondary">Peter Lawford</a>,
+              
+              <a href="/topic/chips-rafferty/" class="link-secondary">Chips Rafferty</a>,
+              
+              <a href="/topic/smoky-dawson/" class="link-secondary">Smoky Dawson</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1952/1952-06-28-a-weeper-and-his-widgies/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“A Weeper and His Widgies”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-06-28">28 Jun 1952</time>
+        </p>
+
+        <p>Keith Dunstan reports from New York on the extraordinary phenomenon of Johnnie Ray — the weeping, hearing-aided singer who has broken box office records across America — accompanied by an account of Sydney&#39;s bodgie and widgie subculture.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1952/1952-06-28-a-weeper-and-his-widgies/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/johnnie-ray/" class="link-secondary">Johnnie Ray</a>,
+              
+              <a href="/topic/music/" class="link-secondary">Music</a>,
+              
+              <a href="/topic/new-york/" class="link-secondary">New York</a>,
+              
+              <a href="/topic/youth-culture/" class="link-secondary">Youth Culture</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1952/1952-10-25-they-want-to-save-the-cutty-sark/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“They Want to Save the Cutty Sark”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-10-25">25 Oct 1952</time>
+        </p>
+
+        <p>Reporting from London, Dunstan visits the decaying Cutty Sark at Gravesend and profiles the campaign to restore the great clipper ship — famous on the Australian wool run — to a permanent dry dock at Greenwich.</p>
+
+        <a href="/articles/the-courier-mail/1952/1952-10-25-they-want-to-save-the-cutty-sark/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/maritime-history/" class="link-secondary">Maritime History</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/heritage/" class="link-secondary">Heritage</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1952/1952-11-03-it-is-a-race-against-starvation-starvation/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“It Is a Race Against Starvation”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1952-11-03">03 Nov 1952</time>
+        </p>
+
+        <p>Reporting from London, Dunstan covers a United Nations conference on arid zone research, examining how scientists from nine nations are working to halt the global spread of deserts and find ways to make them productive.</p>
+
+        <a href="/articles/the-courier-mail/1952/1952-11-03-it-is-a-race-against-starvation-starvation/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/science/" class="link-secondary">Science</a>,
+              
+              <a href="/topic/food-security/" class="link-secondary">Food Security</a>,
+              
+              <a href="/topic/environment/" class="link-secondary">Environment</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/newcastle-morning-herald/1953/1953-02-07-billys-niche-in-st-pauls/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“&quot;Billy&#39;s&quot; Niche in St. Paul&#39;s”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-02-07">07 Feb 1953</time>
+        </p>
+
+        <p>Dunstan visits St. Paul&#39;s Cathedral crypt to view the spot reserved for W. M. Hughes&#39;s memorial plaque, and muses on London&#39;s greatest monuments — from Nelson&#39;s casket to Wellington&#39;s vast triumphal car.</p>
+
+        <a href="/articles/newcastle-morning-herald/1953/1953-02-07-billys-niche-in-st-pauls/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/w.-m.-hughes/" class="link-secondary">W. M. Hughes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/st-paul&#39;s-cathedral/" class="link-secondary">St Paul&#39;s Cathedral</a>,
+              
+              <a href="/topic/lord-nelson/" class="link-secondary">Lord Nelson</a>,
+              
+              <a href="/topic/duke-of-wellington/" class="link-secondary">Duke of Wellington</a>,
+              
+              <a href="/topic/christopher-wren/" class="link-secondary">Christopher Wren</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-advertiser/1953/1953-02-16-first-australian-to-be-honored-in-st-pauls/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“First Australian to be honored in St. Paul&#39;s”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-02-16">16 Feb 1953</time>
+        </p>
+
+        <p>From London, Keith Dunstan explores St. Paul&#39;s Cathedral crypt with a verger, where a memorial plaque for WM Hughes will make the former Australian Prime Minister the first Australian honoured at the cathedral, alongside Nelson, Wellington and Florence Nightingale.</p>
+
+        <a href="/articles/the-advertiser/1953/1953-02-16-first-australian-to-be-honored-in-st-pauls/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/christopher-wren/" class="link-secondary">Christopher Wren</a>,
+              
+              <a href="/topic/duke-of-wellington/" class="link-secondary">Duke of Wellington</a>,
+              
+              <a href="/topic/florence-nightingale/" class="link-secondary">Florence Nightingale</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/nelson/" class="link-secondary">Nelson</a>,
+              
+              <a href="/topic/prime-ministers-of-australia/" class="link-secondary">Prime Ministers of Australia</a>,
+              
+              <a href="/topic/st-paul&#39;s-cathedral/" class="link-secondary">St Paul&#39;s Cathedral</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/william-morris-hughes/" class="link-secondary">William Morris Hughes</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-02-21-lords-they-can-scarcely-wait-to-get-at-us-england-eager-for-ashes/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Lord&#39;s — They Can Scarcely Wait to Get at Us: England Eager for Ashes”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-02-21">21 Feb 1953</time>
+        </p>
+
+        <p>Keith Dunstan makes his first pilgrimage to Lord&#39;s Cricket Ground in London, finding England hungry for Ashes glory after 18 years without a thumping triumph over Australia.</p>
+
+        <a href="/articles/the-herald/1953/1953-02-21-lords-they-can-scarcely-wait-to-get-at-us-england-eager-for-ashes/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/lord&#39;s/" class="link-secondary">Lord&#39;s</a>,
+              
+              <a href="/topic/w.-g.-grace/" class="link-secondary">W. G. Grace</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-04-11-meeting-the-challenge-of-australian-roads-where-new-cars-are-tortured/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Meeting the Challenge of Australian Roads — Where New Cars Are Tortured”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-04-11">11 Apr 1953</time>
+        </p>
+
+        <p>Reporting from Nuneaton, Dunstan visits the Motor Industry Research Association&#39;s proving ground where British car makers systematically torture new models over Belgian paving, corrugated tracks and dust tunnels to make their cars ready for Australian outback conditions.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-04-11-meeting-the-challenge-of-australian-roads-where-new-cars-are-tortured/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/motor-cars/" class="link-secondary">Motor Cars</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/technology/" class="link-secondary">Technology</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-04-25-londoners-love-our-flowers/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Londoners Love Our Flowers”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-04-25">25 Apr 1953</time>
+        </p>
+
+        <p>Keith Dunstan visits the new Australian house at Kew Gardens in London, where over 500 varieties of Australian plants are thriving in deliberately arid, stony soil — and where detectives once used Australian plant specimens to solve a theft.</p>
+
+        <a href="/articles/the-herald/1953/1953-04-25-londoners-love-our-flowers/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/botany/" class="link-secondary">Botany</a>,
+              
+              <a href="/topic/kew-gardens/" class="link-secondary">Kew Gardens</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-04-27-bighitter-tells-the-story-to-the-duke-6ftlong-miller-was-6-ft-short-of/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Big-Hitter Tells the Story to the Duke: 6-ft.-Long Miller Was 6 ft. Short of £600 Sixer”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-04-27">27 Apr 1953</time>
+        </p>
+
+        <p>Keith Dunstan sits on Tagg&#39;s Island in the Thames watching the opening social match of the Australian tour, where Keith Miller nearly wins a £600 prize for hitting a six across the river — and later tells the story to the Duke of Edinburgh.</p>
+
+        <a href="/articles/the-herald/1953/1953-04-27-bighitter-tells-the-story-to-the-duke-6ftlong-miller-was-6-ft-short-of/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/keith-miller/" class="link-secondary">Keith Miller</a>,
+              
+              <a href="/topic/ray-lindwall/" class="link-secondary">Ray Lindwall</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>,
+              
+              <a href="/topic/don-tallon/" class="link-secondary">Don Tallon</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-04-30-locals-exult-over-battered-australia/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Locals Exult over Battered Australia”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-04-30">30 Apr 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Worcester, where the county&#39;s first ever century against Australia — by Don Kenyon — sends the locals into celebrations in every pub, while the Australians battle a pitch Bill O&#39;Reilly says he hasn&#39;t seen the like of since 1938.</p>
+
+        <a href="/articles/the-herald/1953/1953-04-30-locals-exult-over-battered-australia/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/ray-lindwall/" class="link-secondary">Ray Lindwall</a>,
+              
+              <a href="/topic/keith-miller/" class="link-secondary">Keith Miller</a>,
+              
+              <a href="/topic/richie-benaud/" class="link-secondary">Richie Benaud</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-05-01-jet-man-got-our-test-aces/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Jet Man Got Our Test Aces”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-05-01">01 May 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Worcester where mild-looking Johnny Whitehead, who works on jet engines, dismisses Arthur Morris, Colin McDonald and Lindsay Hassett to earn calls from the crowd for a Test place.</p>
+
+        <a href="/articles/the-herald/1953/1953-05-01-jet-man-got-our-test-aces/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/keith-miller/" class="link-secondary">Keith Miller</a>,
+              
+              <a href="/topic/arthur-morris/" class="link-secondary">Arthur Morris</a>,
+              
+              <a href="/topic/colin-mcdonald/" class="link-secondary">Colin McDonald</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>,
+              
+              <a href="/topic/graeme-hole/" class="link-secondary">Graeme Hole</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-05-04-he-scored-23-but-ian-craig-woke-up-crowd/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“He Scored 23, But Ian Craig Woke Up Crowd”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-05-04">04 May 1953</time>
+        </p>
+
+        <p>Reporting from Leicester, Dunstan watches seventeen-year-old Sydney batsman Ian Craig make his British debut — entertaining the crowd with forceful shots before being bowled for 23 against Leicestershire.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-05-04-he-scored-23-but-ian-craig-woke-up-crowd/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/ian-craig/" class="link-secondary">Ian Craig</a>,
+              
+              <a href="/topic/keith-miller/" class="link-secondary">Keith Miller</a>,
+              
+              <a href="/topic/neil-harvey/" class="link-secondary">Neil Harvey</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-05-11-archers-big-feast-on-surreys-timid-batting/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Archer&#39;s Big Feast on Surrey&#39;s Timid Batting”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-05-11">11 May 1953</time>
+        </p>
+
+        <p>Reporting from The Oval, Dunstan watches Queensland&#39;s Ron Archer bowl Surrey out for 58 as the Australians rout a third successive county — the timid English batsmen apparently unnerved by Ray Lindwall&#39;s pre-bowling ritual.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-05-11-archers-big-feast-on-surreys-timid-batting/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/ron-archer/" class="link-secondary">Ron Archer</a>,
+              
+              <a href="/topic/ray-lindwall/" class="link-secondary">Ray Lindwall</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-05-13-bananabender-shocked-the-oval/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“&#39;Banana-Bender&#39; Shocked The Oval”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-05-13">13 May 1953</time>
+        </p>
+
+        <p>A brief dispatch from The Oval as the Australians complete their rout of Surrey in less than two days, with a raucous Queensland barracker providing the day&#39;s most memorable commentary on Ron Archer&#39;s performance.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-05-13-bananabender-shocked-the-oval/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/ron-archer/" class="link-secondary">Ron Archer</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-05-14-exams-my-foot-the-crickets-on/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Exams, My Foot! The Cricket&#39;s On”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-05-14">14 May 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Cambridge&#39;s Fenner&#39;s ground, where students abandon their finals preparation to watch Australia in action — and where Alan Davidson steals the show with a brilliant 71.</p>
+
+        <a href="/articles/the-herald/1953/1953-05-14-exams-my-foot-the-crickets-on/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/alan-davidson/" class="link-secondary">Alan Davidson</a>,
+              
+              <a href="/topic/ron-archer/" class="link-secondary">Ron Archer</a>,
+              
+              <a href="/topic/cambridge/" class="link-secondary">Cambridge</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-05-16-the-aust-steamroller-cricketers-crunch-on/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Aust. Steamroller Cricketers Crunch On”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-05-16">16 May 1953</time>
+        </p>
+
+        <p>A brief dispatch from Cambridge as the Australian touring side defeats Cambridge University twice in a single day — the same relentless intensity applied to the student side as to the great counties.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-05-16-the-aust-steamroller-cricketers-crunch-on/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/ray-lindwall/" class="link-secondary">Ray Lindwall</a>,
+              
+              <a href="/topic/ron-archer/" class="link-secondary">Ron Archer</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-05-20-he-passed-the-test/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“He Passed the Test”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-05-20">20 May 1953</time>
+        </p>
+
+        <p>Keith Dunstan cables a vivid description of Denis Compton&#39;s fighting 45 against Australia at Lord&#39;s — his comeback innings after scoring only two in the first innings.</p>
+
+        <a href="/articles/the-herald/1953/1953-05-20-he-passed-the-test/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/denis-compton/" class="link-secondary">Denis Compton</a>,
+              
+              <a href="/topic/don-tallon/" class="link-secondary">Don Tallon</a>,
+              
+              <a href="/topic/arthur-morris/" class="link-secondary">Arthur Morris</a>,
+              
+              <a href="/topic/keith-miller/" class="link-secondary">Keith Miller</a>,
+              
+              <a href="/topic/lord&#39;s/" class="link-secondary">Lord&#39;s</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-05-22-de-courcy-luck-was-appreciated/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“De Courcy Luck Was Appreciated”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-05-22">22 May 1953</time>
+        </p>
+
+        <p>Reporting from Oxford, Dunstan watches Jim de Courcy finally break his run of bad luck with a century, while Colin McDonald continues to struggle against English wickets on the Australian tour.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-05-22-de-courcy-luck-was-appreciated/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/jim-de-courcy/" class="link-secondary">Jim de Courcy</a>,
+              
+              <a href="/topic/colin-mcdonald/" class="link-secondary">Colin McDonald</a>,
+              
+              <a href="/topic/neil-harvey/" class="link-secondary">Neil Harvey</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-05-25-theyre-so-civilised/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“They&#39;re So Civilised!”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-05-25">25 May 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Stoke-on-Trent, where Prime Minister Menzies arrives by Rolls-Royce to watch Lindsay Hassett and Neil Harvey bat against the Minor Counties — a brief escape from affairs of state.</p>
+
+        <a href="/articles/the-herald/1953/1953-05-25-theyre-so-civilised/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>,
+              
+              <a href="/topic/neil-harvey/" class="link-secondary">Neil Harvey</a>,
+              
+              <a href="/topic/robert-menzies/" class="link-secondary">Robert Menzies</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-06-06-dancing-lindsay-still-captain/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“&#39;Dancing&#39; Lindsay Still Captain”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-06-06">06 Jun 1953</time>
+        </p>
+
+        <p>A dispatch from Hove as Lindsay Hassett silences doubts about his place in the Australian side by scoring 108 in 50 minutes, his feet dancing around the wicket in the form of his pre-war days, with Neil Harvey making 137 not out alongside him.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-06-06-dancing-lindsay-still-captain/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>,
+              
+              <a href="/topic/neil-harvey/" class="link-secondary">Neil Harvey</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-06-09-craig-wont-be-on-the-field/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Craig Won&#39;t Be on the Field”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-06-09">09 Jun 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports that 18-year-old Ian Craig, nerves shattered by the weight of expectation, is almost certain to miss the First Test after a string of low scores — while England captain Len Hutton may also be doubtful after a painful blow to the arm.</p>
+
+        <a href="/articles/the-herald/1953/1953-06-09-craig-wont-be-on-the-field/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/ian-craig/" class="link-secondary">Ian Craig</a>,
+              
+              <a href="/topic/len-hutton/" class="link-secondary">Len Hutton</a>,
+              
+              <a href="/topic/keith-miller/" class="link-secondary">Keith Miller</a>,
+              
+              <a href="/topic/richie-benaud/" class="link-secondary">Richie Benaud</a>,
+              
+              <a href="/topic/ray-lindwall/" class="link-secondary">Ray Lindwall</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-06-13-he-finds-recording-absolute-hell/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“He Finds Recording &#39;Absolute Hell&#39;”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-06-13">13 Jun 1953</time>
+        </p>
+
+        <p>Keith Dunstan profiles Melbourne pianist Noel Mewton-Wood, now 30 and one of the world&#39;s top-ranking pianists, whose career began at 17 when Sir Thomas Beecham heard him play for two hours and immediately invited him to perform with the London Philharmonic.</p>
+
+        <a href="/articles/the-herald/1953/1953-06-13-he-finds-recording-absolute-hell/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/music/" class="link-secondary">Music</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/noel-mewton-wood/" class="link-secondary">Noel Mewton-Wood</a>,
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-06-13-lind-wall-shatters-englands-hopes/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Lindwall Shatters England&#39;s Hopes”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-06-13">13 Jun 1953</time>
+        </p>
+
+        <p>Dispatches from multiple correspondents — Arlott, Bradman, O&#39;Reilly and Dunstan — capture the drama of the First Test at Trent Bridge, where England collapse after briefly looking like winners, with Ray Lindwall and Alec Bedser both bowling magnificently.</p>
+
+        <a href="/articles/the-herald/1953/1953-06-13-lind-wall-shatters-englands-hopes/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/ray-lindwall/" class="link-secondary">Ray Lindwall</a>,
+              
+              <a href="/topic/alec-bedser/" class="link-secondary">Alec Bedser</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>,
+              
+              <a href="/topic/len-hutton/" class="link-secondary">Len Hutton</a>,
+              
+              <a href="/topic/denis-compton/" class="link-secondary">Denis Compton</a>,
+              
+              <a href="/topic/tom-graveney/" class="link-secondary">Tom Graveney</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-06-17-wicket-cover-rule-spoiled-test/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Wicket Cover Rule Spoiled Test”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-06-17">17 Jun 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Trent Bridge after rain ruins the First Test, explaining why playing to a finish is impractical and why England&#39;s cricket diehards resist calls to cover the entire wicket between play.</p>
+
+        <a href="/articles/the-herald/1953/1953-06-17-wicket-cover-rule-spoiled-test/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-06-25-second-test-chances-5050bradnab-back-page-langley-and-ring-picked/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Second Test: Chances 50-50 — Langley and Ring Picked”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-06-25">25 Jun 1953</time>
+        </p>
+
+        <p>The Australian team for the Second Test at Lord&#39;s is announced, with Gil Langley replacing Don Tallon as wicket-keeper and Doug Ring coming in for Jack Hill — while Keith Dunstan cables a defence of Hassett&#39;s relaxed approach to managing the touring side.</p>
+
+        <a href="/articles/the-herald/1953/1953-06-25-second-test-chances-5050bradnab-back-page-langley-and-ring-picked/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>,
+              
+              <a href="/topic/arthur-morris/" class="link-secondary">Arthur Morris</a>,
+              
+              <a href="/topic/keith-miller/" class="link-secondary">Keith Miller</a>,
+              
+              <a href="/topic/neil-harvey/" class="link-secondary">Neil Harvey</a>,
+              
+              <a href="/topic/graeme-hole/" class="link-secondary">Graeme Hole</a>,
+              
+              <a href="/topic/gil-langley/" class="link-secondary">Gil Langley</a>,
+              
+              <a href="/topic/doug-ring/" class="link-secondary">Doug Ring</a>,
+              
+              <a href="/topic/don-tallon/" class="link-secondary">Don Tallon</a>,
+              
+              <a href="/topic/jack-hill/" class="link-secondary">Jack Hill</a>,
+              
+              <a href="/topic/ray-lindwall/" class="link-secondary">Ray Lindwall</a>,
+              
+              <a href="/topic/alan-davidson/" class="link-secondary">Alan Davidson</a>,
+              
+              <a href="/topic/bill-johnston/" class="link-secondary">Bill Johnston</a>,
+              
+              <a href="/topic/lord&#39;s/" class="link-secondary">Lord&#39;s</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-07-04-nerve-war-has-got-ian-craig-down/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Nerve War Has Got Ian Craig Down”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-07-04">04 Jul 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Bristol on the case of 18-year-old Ian Craig, whose innings against Gloucestershire again ends cheaply — and asks whether the crushing weight of advance publicity is permanently damaging the young batsman&#39;s confidence.</p>
+
+        <a href="/articles/the-herald/1953/1953-07-04-nerve-war-has-got-ian-craig-down/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/ian-craig/" class="link-secondary">Ian Craig</a>,
+              
+              <a href="/topic/richie-benaud/" class="link-secondary">Richie Benaud</a>,
+              
+              <a href="/topic/arthur-morris/" class="link-secondary">Arthur Morris</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-07-06-exile-could-walk-into-team/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“&#39;Exile&#39; Could Walk Into Team”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-07-06">06 Jul 1953</time>
+        </p>
+
+        <p>Reporting from Northampton, Dunstan watches former Australian Test spinner George Tribe take five Australian wickets for Northamptonshire — and reflects on the good life that keeps him in county cricket rather than returning home.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-07-06-exile-could-walk-into-team/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/neil-harvey/" class="link-secondary">Neil Harvey</a>,
+              
+              <a href="/topic/arthur-morris/" class="link-secondary">Arthur Morris</a>,
+              
+              <a href="/topic/george-tribe/" class="link-secondary">George Tribe</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-07-07-archer-looks-set-for-test/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Archer Looks Set for Test”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-07-07">07 Jul 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Northampton, where 19-year-old Ron Archer takes seven wickets in the first innings and smashes a vital 58 with the bat — cementing his place for the Third Test as Bill Johnston&#39;s injury puts him out of contention.</p>
+
+        <a href="/articles/the-herald/1953/1953-07-07-archer-looks-set-for-test/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/ron-archer/" class="link-secondary">Ron Archer</a>,
+              
+              <a href="/topic/bill-johnston/" class="link-secondary">Bill Johnston</a>,
+              
+              <a href="/topic/fred-trueman/" class="link-secondary">Fred Trueman</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-07-10-what-a-game-this-cricket/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“What a Game, This Cricket!”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-07-10">10 Jul 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Manchester&#39;s Old Trafford on a rain-plagued Third Test day, where the misfortunes pile up — a ball runs back to hit Arthur Morris&#39;s wicket, Jim Laker pulls a muscle before bowling a ball, and Godfrey Evans drops an easy catch off Neil Harvey — yet Harvey and Graeme Hole&#39;s unbeaten 103-run partnership keeps Australia alive.</p>
+
+        <a href="/articles/the-herald/1953/1953-07-10-what-a-game-this-cricket/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/arthur-morris/" class="link-secondary">Arthur Morris</a>,
+              
+              <a href="/topic/keith-miller/" class="link-secondary">Keith Miller</a>,
+              
+              <a href="/topic/neil-harvey/" class="link-secondary">Neil Harvey</a>,
+              
+              <a href="/topic/graeme-hole/" class="link-secondary">Graeme Hole</a>,
+              
+              <a href="/topic/godfrey-evans/" class="link-secondary">Godfrey Evans</a>,
+              
+              <a href="/topic/jim-laker/" class="link-secondary">Jim Laker</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>,
+              
+              <a href="/topic/alec-bedser/" class="link-secondary">Alec Bedser</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-07-11-harveys-missed-no-chances-test-fine-now-but-rain-likely/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Harvey&#39;s Missed No Chances: Test Fine Now but Rain Likely”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-07-11">11 Jul 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from rain-drenched Old Trafford — the most wretched place on earth in a downpour — where play is repeatedly suspended as Australia&#39;s Third Test match threatens to add to a long list of Manchester draws; Neil Harvey reaches 105 not out overnight.</p>
+
+        <a href="/articles/the-herald/1953/1953-07-11-harveys-missed-no-chances-test-fine-now-but-rain-likely/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/neil-harvey/" class="link-secondary">Neil Harvey</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-07-25-in-england-hes-alec-the-great/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“In England He&#39;s Alec the Great”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-07-25">25 Jul 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Leeds as Alec Bedser&#39;s 6/95 breaks Clarrie Grimmett&#39;s record of 216 Test wickets to become the greatest wicket-taker in Test cricket history — though the Yorkshire crowd, only interested in their own men, barely notices.</p>
+
+        <a href="/articles/the-herald/1953/1953-07-25-in-england-hes-alec-the-great/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/alec-bedser/" class="link-secondary">Alec Bedser</a>,
+              
+              <a href="/topic/ron-archer/" class="link-secondary">Ron Archer</a>,
+              
+              <a href="/topic/gil-langley/" class="link-secondary">Gil Langley</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-07-28-england-seem-too-slow-to-win/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“England Seem Too Slow to Win”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-07-28">28 Jul 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from Leeds on another rain-interrupted day at the Fourth Test, where England&#39;s painfully slow scoring rate — 28 runs an hour — has severely damaged their hopes of winning, with Edrich taking 243 minutes for 64 and Compton 235 minutes for 60.</p>
+
+        <a href="/articles/the-herald/1953/1953-07-28-england-seem-too-slow-to-win/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/bill-edrich/" class="link-secondary">Bill Edrich</a>,
+              
+              <a href="/topic/denis-compton/" class="link-secondary">Denis Compton</a>,
+              
+              <a href="/topic/willie-watson/" class="link-secondary">Willie Watson</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-08-08-chesters-illness-was-timely/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Chester&#39;s Illness Was Timely”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-08-08">08 Aug 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from London that Australian skipper Lindsay Hassett has formally protested against umpire Frank Chester&#39;s decisions — and that Chester&#39;s illness, which will keep him out of the Fifth Test, provides a timely way out of an awkward dispute.</p>
+
+        <a href="/articles/the-herald/1953/1953-08-08-chesters-illness-was-timely/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-08-19-whole-country-is-test-happy-but-theres-one-still-small-voice/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Whole Country Is Test Happy — But There&#39;s One Still, Small Voice”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-08-19">19 Aug 1953</time>
+        </p>
+
+        <p>Dispatches from London as all England seethes with excitement after Australia&#39;s collapse for 162 at The Oval — the country has forgotten the Cold War, Korea and Churchill&#39;s return to Cabinet, and the entire nation is on the eve of reclaiming the Ashes.</p>
+
+        <a href="/articles/the-herald/1953/1953-08-19-whole-country-is-test-happy-but-theres-one-still-small-voice/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/ray-lindwall/" class="link-secondary">Ray Lindwall</a>,
+              
+              <a href="/topic/keith-miller/" class="link-secondary">Keith Miller</a>,
+              
+              <a href="/topic/bill-johnston/" class="link-secondary">Bill Johnston</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>,
+              
+              <a href="/topic/graeme-hole/" class="link-secondary">Graeme Hole</a>,
+              
+              <a href="/topic/neil-harvey/" class="link-secondary">Neil Harvey</a>,
+              
+              <a href="/topic/arthur-morris/" class="link-secondary">Arthur Morris</a>,
+              
+              <a href="/topic/jim-laker/" class="link-secondary">Jim Laker</a>,
+              
+              <a href="/topic/tony-lock/" class="link-secondary">Tony Lock</a>,
+              
+              <a href="/topic/doug-ring/" class="link-secondary">Doug Ring</a>,
+              
+              <a href="/topic/richie-benaud/" class="link-secondary">Richie Benaud</a>,
+              
+              <a href="/topic/jack-hill/" class="link-secondary">Jack Hill</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-herald/1953/1953-08-20-the-bitter-end-just-a-little/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Bitter End — Just a Little”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-08-20">20 Aug 1953</time>
+        </p>
+
+        <p>Keith Dunstan reports from The Oval as England wins the Fifth Test and reclaims the Ashes — with Denis Compton hitting the winning stroke and 30,000 spectators storming the field, while Australians clap without feeling much like clapping.</p>
+
+        <a href="/articles/the-herald/1953/1953-08-20-the-bitter-end-just-a-little/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/denis-compton/" class="link-secondary">Denis Compton</a>,
+              
+              <a href="/topic/lindsay-hassett/" class="link-secondary">Lindsay Hassett</a>,
+              
+              <a href="/topic/arthur-morris/" class="link-secondary">Arthur Morris</a>,
+              
+              <a href="/topic/bill-edrich/" class="link-secondary">Bill Edrich</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-sun-news-pictorial/1953/1953-10-23-give-em-muck-theatre/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“&quot;Give &#39;em Muck&quot; — Theatre”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-10-23">23 Oct 1953</time>
+        </p>
+
+        <p>From London, Keith Dunstan laments that T.S. Eliot&#39;s new play The Confidential Clerk — already hailed as a masterwork and snapped up by five New York theatres — has no prospect of reaching Australia, as a touring buyer explains what Melbourne audiences will and won&#39;t accept.</p>
+
+        <a href="/articles/the-sun-news-pictorial/1953/1953-10-23-give-em-muck-theatre/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/theatre/" class="link-secondary">Theatre</a>,
+              
+              <a href="/topic/t.s.-eliot/" class="link-secondary">T.S. Eliot</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/arts/" class="link-secondary">Arts</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1953/1953-12-23-where-the-davis-cup-will-be-decided-the-biggest-bathtub-in-the-world/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Where the Davis Cup Will Be Decided — The Biggest Bath-Tub in the World”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1953-12-23">23 Dec 1953</time>
+        </p>
+
+        <p>Reporting from Melbourne, Dunstan visits the new Kooyong tennis stadium — the largest in the world with room for 17,500 — and assesses the meticulous preparations for the Davis Cup challenge including a charm school for 150 young usherettes.</p>
+
+        <a href="/articles/the-courier-mail/1953/1953-12-23-where-the-davis-cup-will-be-decided-the-biggest-bathtub-in-the-world/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/tennis/" class="link-secondary">Tennis</a>,
+              
+              <a href="/topic/davis-cup/" class="link-secondary">Davis Cup</a>,
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-01-06-the-australian-accent-letters-to-the-editor/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Australian Accent — Letters to the Editor”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-01-06">06 Jan 1954</time>
+        </p>
+
+        <p>Reader responses to Keith Dunstan&#39;s earlier article on the Australian accent, with correspondents debating whether the accent is comparable to cockney, defending country speech, and discussing unrelated topics including the McKay tartan, racehorse speeds, and Mt Coot-tha&#39;s history.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-01-06-the-australian-accent-letters-to-the-editor/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/language/" class="link-secondary">Language</a>,
+              
+              <a href="/topic/letters-to-the-editor/" class="link-secondary">Letters to the Editor</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/brisbane/" class="link-secondary">Brisbane</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-01-07-the-queen-here-in-nine-weeks-its-time-we-got-busy/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“The Queen Here in Nine Weeks — It&#39;s Time We Got Busy”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-01-07">07 Jan 1954</time>
+        </p>
+
+        <p>Dunstan drives the route of the Royal Procession through Brisbane and urges residents to decorate their houses and gardens before the Queen&#39;s arrival on 9 March — drawing comparisons with the enthusiastic Londoners who decorated every house for the Coronation.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-01-07-the-queen-here-in-nine-weeks-its-time-we-got-busy/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/queen-elizabeth-ii/" class="link-secondary">Queen Elizabeth II</a>,
+              
+              <a href="/topic/royal-visit/" class="link-secondary">Royal Visit</a>,
+              
+              <a href="/topic/brisbane/" class="link-secondary">Brisbane</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-01-08-melbourne-steps-out-a-theatre-that-will-warm-the-bottles/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Melbourne Steps Out — A Theatre That Will Warm the Bottles”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-01-08">08 Jan 1954</time>
+        </p>
+
+        <p>Dunstan reports on Australia&#39;s first American-style drive-in theatre opening at Burwood, Melbourne, and the country&#39;s first motel on the Hume Highway — examining how car culture is reshaping Australian leisure.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-01-08-melbourne-steps-out-a-theatre-that-will-warm-the-bottles/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/cinema/" class="link-secondary">Cinema</a>,
+              
+              <a href="/topic/motor-cars/" class="link-secondary">Motor Cars</a>,
+              
+              <a href="/topic/american-influence/" class="link-secondary">American Influence</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-01-14-an-englishman-looks-at-england-britains-only-chancean-export-trade-in/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“An Englishman Looks at England — &#39;Britain&#39;s Only Chance: an Export Trade in Humans&#39;”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-01-14">14 Jan 1954</time>
+        </p>
+
+        <p>Dunstan reviews physicist Fred Hoyle&#39;s alarming book &quot;A Decade of Decision,&quot; which argues that Britain can only escape economic collapse by exporting 30 million of its population to the dominions — with seven million destined for Australia.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-01-14-an-englishman-looks-at-england-britains-only-chancean-export-trade-in/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/economics/" class="link-secondary">Economics</a>,
+              
+              <a href="/topic/immigration/" class="link-secondary">Immigration</a>,
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-01-27-our-transport-muddle2-itll-cost-big-money-to-put-things-right/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Our Transport Muddle — It&#39;ll Cost Big Money to Put Things Right”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-01-27">27 Jan 1954</time>
+        </p>
+
+        <p>Dunstan surveys Australia&#39;s transport crisis — underfunded roads, restrictive interstate freight regulations, and the bitter battle between railways and road hauliers — concluding that until vast sums are spent, the muddle will only worsen.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-01-27-our-transport-muddle2-itll-cost-big-money-to-put-things-right/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/transport/" class="link-secondary">Transport</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/roads/" class="link-secondary">Roads</a>,
+              
+              <a href="/topic/railways/" class="link-secondary">Railways</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-03-10-it-was-a-relaxed-uninhibited-welcome-march-9-the-day-that-went-without/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“It Was a Relaxed, Uninhibited Welcome — March 9: The Day That Went Without a Hitch”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-03-10">10 Mar 1954</time>
+        </p>
+
+        <p>Dunstan reports on Brisbane&#39;s joyful reception of Queen Elizabeth II and the Duke of Edinburgh — 500,000 people lining the route, the Queen looking enchanting in pale blue, and the whole city joining in the National Anthem at the Exhibition Grounds.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-03-10-it-was-a-relaxed-uninhibited-welcome-march-9-the-day-that-went-without/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/queen-elizabeth-ii/" class="link-secondary">Queen Elizabeth II</a>,
+              
+              <a href="/topic/royal-visit/" class="link-secondary">Royal Visit</a>,
+              
+              <a href="/topic/brisbane/" class="link-secondary">Brisbane</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-05-12-during-the-last-test-series-bill-johnston-sent-a-note-to-the-bowler/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“During the Last Test Series, Bill Johnston Sent a Note to the Bowler”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-05-12">12 May 1954</time>
+        </p>
+
+        <p>Dunstan reviews Jack Fingleton&#39;s &quot;The Ashes Crown the Year&quot; — a book about the 1953 Australian tour of England — including the famous story of Bill Johnston&#39;s note preserving his miraculous batting average, and Fingleton&#39;s pessimistic assessment of Australian cricket&#39;s future.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-05-12-during-the-last-test-series-bill-johnston-sent-a-note-to-the-bowler/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/bill-johnston/" class="link-secondary">Bill Johnston</a>,
+              
+              <a href="/topic/jack-fingleton/" class="link-secondary">Jack Fingleton</a>,
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-05-22-some-men-have-a-passion-for-the-pure-sporting-car-they-dont-like-ducoe/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Some Men Have a Passion for the Pure Sporting Car — They Don&#39;t Like Ducoed Whales”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-05-22">22 May 1954</time>
+        </p>
+
+        <p>Dunstan visits the Queensland Motor Sporting Club at Strathpine and profiles the growing world of motor sport in Queensland — from hand-built specials and vintage car enthusiasts to the forthcoming Redex reliability trial circumnavigating Australia.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-05-22-some-men-have-a-passion-for-the-pure-sporting-car-they-dont-like-ducoe/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/motor-cars/" class="link-secondary">Motor Cars</a>,
+              
+              <a href="/topic/motor-sport/" class="link-secondary">Motor Sport</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/brisbane/" class="link-secondary">Brisbane</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-06-22-tea-experts-are-horrified-its-truepeople-dont-know-how-to-boil-water/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Tea Experts Are Horrified — It&#39;s True, People Don&#39;t Know How to Boil Water”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-06-22">22 Jun 1954</time>
+        </p>
+
+        <p>Wandering into London&#39;s Tea Bureau, Dunstan is taught the correct way to brew tea — and discovers that Queenslanders, who drink more tea than anyone else in Australia, are just as bad at making it as the British.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-06-22-tea-experts-are-horrified-its-truepeople-dont-know-how-to-boil-water/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/food-and-drink/" class="link-secondary">Food and Drink</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-07-03-wimbledon-theres-something-about-the-atmosphere/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“Wimbledon — There&#39;s Something About the Atmosphere”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-07-03">03 Jul 1954</time>
+        </p>
+
+        <p>Dunstan surveys the history, atmosphere and social rituals of Wimbledon as the 1954 championship concludes — from Lew Hoad&#39;s shock loss to the Royal Box etiquette, the fleet of limousines, and the origins of the game in 1874 as &quot;Sphairistike.&quot;</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-07-03-wimbledon-theres-something-about-the-atmosphere/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/tennis/" class="link-secondary">Tennis</a>,
+              
+              <a href="/topic/wimbledon/" class="link-secondary">Wimbledon</a>,
+              
+              <a href="/topic/united-kingdom/" class="link-secondary">United Kingdom</a>,
+              
+              <a href="/topic/london/" class="link-secondary">London</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/lew-hoad/" class="link-secondary">Lew Hoad</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-08-11-his-war-dance-worried-the-englishmen/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“His &#39;War Dance&#39; Worried the Englishmen”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-08-11">11 Aug 1954</time>
+        </p>
+
+        <p>Dunstan reviews Ray Lindwall&#39;s book &quot;Flying Stumps&quot; ahead of the English cricket team&#39;s tour of Australia — examining Lindwall&#39;s pre-bowling ritual that unnerved English batsmen, his famous note from Bill Johnston, and his views on Fred Trueman and the upcoming Ashes series.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-08-11-his-war-dance-worried-the-englishmen/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/cricket/" class="link-secondary">Cricket</a>,
+              
+              <a href="/topic/ashes/" class="link-secondary">Ashes</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/england/" class="link-secondary">England</a>,
+              
+              <a href="/topic/ray-lindwall/" class="link-secondary">Ray Lindwall</a>,
+              
+              <a href="/topic/fred-trueman/" class="link-secondary">Fred Trueman</a>,
+              
+              <a href="/topic/books/" class="link-secondary">Books</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/the-courier-mail/1954/1954-09-22-they-prefer-old-bombs-to-blondes/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“They Prefer &#39;Old Bombs&#39; to Blondes”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1954-09-22">22 Sep 1954</time>
+        </p>
+
+        <p>Dunstan surveys the growing craze for vintage cars in Brisbane — from conservative Queenslanders who keep their old Fords running for 30 years to passionate enthusiasts who go into raptures over Bentleys — and profiles American chemist Dr Schlumbohm, who thinks modern car design is so wrong that we need to start all over again.</p>
+
+        <a href="/articles/the-courier-mail/1954/1954-09-22-they-prefer-old-bombs-to-blondes/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/motor-cars/" class="link-secondary">Motor Cars</a>,
+              
+              <a href="/topic/brisbane/" class="link-secondary">Brisbane</a>,
+              
+              <a href="/topic/queensland/" class="link-secondary">Queensland</a>,
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/united-states-of-america/" class="link-secondary">United States of America</a>
+          </p>
+        
+      </div>
+    
+      <div class="py-4 border-bottom">
+        <a href="/articles/readers-digest/1974/how-to-enjoy-hot-christmases/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“How to enjoy hot Christmases”</h3></a>
+        <p class="text-muted small mb-2">Published
+          <time datetime="1974-12-01">01 Dec 1974</time>
+        </p>
+
+        <p>Keith Dunstan champions the Australian summer Christmas — turkey in 40-degree heat, camping Christmases at Rosebud on Port Phillip Bay, outback celebrations at remote cattle stations, a lighthouse keeper&#39;s wild Christmas morning — against those who would rather serve cold chicken and Riesling.</p>
+
+        <a href="/articles/readers-digest/1974/how-to-enjoy-hot-christmases/" class="link-fancy">Read more...</a>
+
+        
+        
+          <p class="small text-muted mt-3 mb-0">
+            Related topics:
+              
+              <a href="/topic/australia/" class="link-secondary">Australia</a>,
+              
+              <a href="/topic/christmas/" class="link-secondary">Christmas</a>,
+              
+              <a href="/topic/henry-lawson/" class="link-secondary">Henry Lawson</a>,
+              
+              <a href="/topic/mawson-station/" class="link-secondary">Mawson Station</a>,
+              
+              <a href="/topic/melbourne/" class="link-secondary">Melbourne</a>,
+              
+              <a href="/topic/mornington-peninsula/" class="link-secondary">Mornington Peninsula</a>,
+              
+              <a href="/topic/rosebud/" class="link-secondary">Rosebud</a>,
+              
+              <a href="/topic/tourism/" class="link-secondary">Tourism</a>,
+              
+              <a href="/topic/victoria-river-downs/" class="link-secondary">Victoria River Downs</a>,
+              
+              <a href="/topic/wilson&#39;s-promontory/" class="link-secondary">Wilson&#39;s Promontory</a>
+          </p>
+        
+      </div>
+    
       <div class="py-4 border-bottom">
         <a href="/articles/bulletin/1977/1977-12-03-batmans-melbourne-how-not-to-go-bonkers-at-election-time/" class="text-decoration-none text-dark"><h3 class="h4 mb-1">“How not to go bonkers at election time”</h3></a>
         <p class="text-muted small mb-2">Published

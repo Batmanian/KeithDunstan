@@ -1,0 +1,1 @@
+../../../../vault/articles/the-courier-mail/1953/1953-05-13-bananabender-shocked-the-oval.md

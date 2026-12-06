@@ -1,0 +1,1 @@
+../../../../vault/articles/the-sun-news-pictorial/1950/1950-03-18-the-suns-daily-feature-page-horse-factory-stars-rival-hollywoods.md

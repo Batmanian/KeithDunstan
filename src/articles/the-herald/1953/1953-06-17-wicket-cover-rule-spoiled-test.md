@@ -1,0 +1,1 @@
+../../../../vault/articles/the-herald/1953/1953-06-17-wicket-cover-rule-spoiled-test.md
